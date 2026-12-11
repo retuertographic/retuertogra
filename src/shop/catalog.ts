@@ -55,7 +55,7 @@ export const products: Product[] = [
   // Graphic design
   { id: "brand-identity", category: "design", price: { kind: "quote" }, primaryCta: "quote", image: `${ASSET_BASE}/project-branding.webp` },
   // Maintenance & support
-  { id: "web-maintenance", category: "maintenance", price: { kind: "from", amount: 99 }, primaryCta: "quote", image: `${ASSET_BASE}/catalog-web-maintenance.webp`, featured: true },
+  { id: "web-maintenance", category: "maintenance", price: { kind: "from", amount: 99, period: "month" }, primaryCta: "quote", image: `${ASSET_BASE}/catalog-web-maintenance.webp`, featured: true },
   {
     id: "data-protection",
     category: "maintenance",

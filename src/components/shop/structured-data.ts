@@ -56,9 +56,13 @@ export function serviceJsonLd(locale: Locale, route: Extract<ShopRoute, { type: 
         priceCurrency: "EUR",
         price,
         url: product.woo ? wooProductUrl(product.woo[0].slug) : url,
-        ...(product.price.kind === "from" && {
-          priceSpecification: { "@type": "PriceSpecification", minPrice: price, priceCurrency: "EUR" },
-        }),
+        // Catalogue prices include taxes.
+        priceSpecification: {
+          "@type": "PriceSpecification",
+          ...(product.price.kind === "from" ? { minPrice: price } : { price }),
+          priceCurrency: "EUR",
+          valueAddedTaxIncluded: true,
+        },
       },
     }),
   };

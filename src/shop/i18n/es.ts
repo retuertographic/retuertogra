@@ -28,6 +28,7 @@ export const es: ShopCopy = {
       perMonth: "/mes",
       perYear: "/año",
       wooNote: "La compra y el pago se completan en nuestra tienda WooCommerce.",
+      taxNote: "Impuestos incluidos.",
     },
     sections: {
       problem: "Qué problema resuelve",
@@ -662,8 +663,7 @@ export const es: ShopCopy = {
         "Soporte técnico.",
       ],
       audience: "Empresas con una web en funcionamiento que quieren olvidarse de la parte técnica.",
-      // TODO(confirmar): indicar si el precio es mensual, anual o por intervención, y si incluye impuestos.
-      notes: ["Precio orientativo. Te confirmamos la periodicidad y el alcance exacto en la propuesta."],
+      notes: ["Cuota mensual con impuestos incluidos. Te confirmamos el alcance exacto en la propuesta."],
     },
     "data-protection": {
       slug: "plataforma-proteccion-datos",
@@ -678,7 +678,6 @@ export const es: ShopCopy = {
       ],
       audience: "Autónomos, comercios y pymes que tratan datos personales de clientes o empleados.",
       priceLabels: ["Primer año", "Años sucesivos"],
-      // TODO(confirmar): qué incluye exactamente, qué queda fuera y si los precios incluyen impuestos.
       notes: ["Te detallamos qué incluye el servicio, qué queda fuera y los impuestos aplicables antes de la contratación."],
     },
   },

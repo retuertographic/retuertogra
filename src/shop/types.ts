@@ -128,6 +128,8 @@ export type ShopUi = {
     perMonth: string;
     perYear: string;
     wooNote: string;
+    /** Shown under every price: catalogue prices include taxes. */
+    taxNote: string;
   };
   sections: {
     problem: string;

@@ -29,6 +29,7 @@ export const de: ShopCopy = {
       perMonth: "/Monat",
       perYear: "/Jahr",
       wooNote: "Kauf und Bezahlung werden in unserem WooCommerce-Shop abgeschlossen.",
+      taxNote: "Inklusive Steuern.",
     },
     sections: {
       problem: "Welches Problem es löst",
@@ -662,7 +663,7 @@ export const de: ShopCopy = {
         "Technischer Support.",
       ],
       audience: "Unternehmen mit einer laufenden Website, die sich nicht um die Technik kümmern möchten.",
-      notes: ["Richtpreis. Abrechnungszeitraum und genauen Umfang bestätigen wir im Angebot."],
+      notes: ["Monatlicher Betrag inklusive Steuern. Den genauen Umfang bestätigen wir im Angebot."],
     },
     "data-protection": {
       slug: "datenschutz-plattform",

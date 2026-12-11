@@ -28,6 +28,7 @@ export const en: ShopCopy = {
       perMonth: "/month",
       perYear: "/year",
       wooNote: "Purchase and payment are completed in our WooCommerce shop.",
+      taxNote: "Taxes included.",
     },
     sections: {
       problem: "The problem it solves",
@@ -661,7 +662,7 @@ export const en: ShopCopy = {
         "Technical support.",
       ],
       audience: "Companies with a live website that want to forget about the technical side.",
-      notes: ["Guide price. We'll confirm the billing period and exact scope in the proposal."],
+      notes: ["Monthly fee, taxes included. We'll confirm the exact scope in the proposal."],
     },
     "data-protection": {
       slug: "data-protection-platform",

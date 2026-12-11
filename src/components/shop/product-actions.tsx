@@ -41,6 +41,8 @@ export function ProductActions({ locale, product }: { locale: Locale; product: P
         </dl>
       )}
 
+      {price.kind !== "quote" && <p className="mt-2 font-figtree text-xs text-muted">{ui.price.taxNote}</p>}
+
       {price.kind === "quote" && (
         <>
           <p className="mt-3 font-poppins text-2xl font-bold text-ink">{ui.price.quote}</p>
