@@ -31,7 +31,7 @@ function header(): string[] {
   return [
     `# ${BUSINESS.name}`,
     "",
-    "> Especialistas en marketing y tecnologías de la información (MKT&IT Specialists) en Santa Cruz de Tenerife (Canarias, España). Su valor diferencial es la personalización: cada proyecto parte del negocio, el público y la forma de trabajar del cliente. Fusionan tecnología y marketing (webs, apps, automatizaciones con IA, diseño, vídeo y campañas) para que la comunicación de cada organización venda, informe y dé soporte. Trabajan con empresas de Canarias y del resto de España en español, inglés y alemán.",
+    "> Especialistas en marketing y tecnologías de la información (MKT&IT Specialists) en Santa Cruz de Tenerife (Canarias, España). Su valor diferencial es la personalización: cada proyecto parte del negocio, el público y la forma de trabajar del cliente. Fusionan tecnología y marketing (webs, apps, automatizaciones con IA, diseño, vídeo y campañas) para que la comunicación de cada organización venda, informe y dé soporte. Su lema es «Conectando experiencias»: la experiencia de vender, de informarse, de recibir soporte y de comunicarse, con conocimiento de los modelos de negocio de muchos sectores, poniéndose en el lugar de los clientes de sus clientes y con un diseño visual que conecta. Trabajan con empresas de Canarias y del resto de España en español, inglés y alemán.",
     "",
     `- Dirección: ${BUSINESS.address.street}, ${BUSINESS.address.postalCode} ${BUSINESS.address.city}, España`,
     "- Horario: lunes a viernes, 9:00–15:00",

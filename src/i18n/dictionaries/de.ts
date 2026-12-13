@@ -13,8 +13,9 @@ export const de: Dictionary = {
   },
   header: { switchTo: "Wechseln zu", cart: "Zum Onlineshop", toggleMenu: "Menü umschalten" },
   footer: {
+    slogan: "Erlebnisse verbinden",
     about:
-      "Unser Ziel ist es, wertvolle Inhalte zu schaffen, die Sie im privaten und beruflichen Alltag nutzen können.",
+      "Wir verbinden das Erlebnis des Verkaufens, Informierens, Unterstützens und Kommunizierens. Wir kennen viele Branchen, denken wie Ihre Kunden und achten auf das Visuelle: Was nicht ins Auge fällt, verbindet nicht.",
     shop: { label: "Shop", href: shopHref("de") },
     information: "Informationen",
     infoLinks: legalFooterLinks("de"),

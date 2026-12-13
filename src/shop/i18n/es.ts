@@ -70,7 +70,7 @@ export const es: ShopCopy = {
     viewAllServices: "Ver todos los servicios",
     viewCatalog: "Ver catálogo completo",
     featuredEyebrow: "Más solicitados",
-    ctaEyebrow: "Hablemos",
+    ctaEyebrow: "Conectando experiencias · Hablemos",
     steps: {
       title: "Cómo trabajamos",
       items: [
@@ -94,7 +94,7 @@ export const es: ShopCopy = {
       metaTitle: "Tienda de servicios digitales | Retuerto Graphic Design",
       metaDescription:
         "Automatizaciones con IA, aplicaciones web y móviles, desarrollo web, marketing, diseño gráfico y mantenimiento. Servicios listos para contratar y proyectos a medida.",
-      eyebrow: "Marketing y tecnología",
+      eyebrow: "Conectando experiencias",
       titleLead: "Tecnología y marketing",
       titleAccent: "a la medida de tu negocio",
       intro:
@@ -107,6 +107,19 @@ export const es: ShopCopy = {
           { label: "Qué hacemos", title: "Fusionamos tecnología y marketing", body: "Webs, aplicaciones, automatizaciones con IA, diseño, vídeo y campañas que trabajan juntos para que la comunicación de tu organización venda, informe y dé soporte de la mejor manera posible." },
           { label: "Quién somos", title: "Retuerto Graphic Design", body: "Especialistas en marketing y tecnologías de la información en Santa Cruz de Tenerife. Trabajamos en español, inglés y alemán para que tu público se sienta identificado con tu mensaje y le hables a quien te quiere escuchar." },
         ],
+      },
+      experience: {
+        eyebrow: "Qué significa para nosotros",
+        title: "Conectando experiencias",
+        intro:
+          "La experiencia de vender, la de informarse, la de recibir soporte y la de comunicarse. Los entornos digitales son muchas veces una traslación de lo que hacemos en la vida real: cuanto más prácticos y humanos seamos, mejor conectaremos, sea cual sea el canal.",
+        items: [
+          { title: "Conocemos tu sector", body: "Hemos trabajado en sectores muy distintos y entendemos sus modelos de negocio y de monetización. Partimos de cómo funciona y gana dinero tu organización, no de una idea genérica." },
+          { title: "Pensamos como tus clientes", body: "Nos ponemos en los pies de los clientes de nuestros clientes y de las personas que tratan con tu organización, para hablar a quien te quiere escuchar y a quien quieres que te escuche." },
+          { title: "Si no entra por los ojos, no conecta", body: "Acompañamos cada mensaje con un diseño gráfico y visual a la altura: atractivo, que sorprenda y que haga que la experiencia se recuerde." },
+          { title: "Prácticos y humanos en cualquier canal", body: "Diseñamos cada interacción como si fuera cara a cara: clara, cercana y útil, ya sea en la web, en una app, por WhatsApp o por correo." },
+        ],
+        link: "Sectores en los que trabajamos",
       },
       categoriesTitle: "Categorías",
       categoriesIntro: "Encuentra el servicio que necesita tu empresa.",

@@ -11,8 +11,9 @@ export const en: Dictionary = {
   },
   header: { switchTo: "Switch to", cart: "Go to the online shop", toggleMenu: "Toggle menu" },
   footer: {
+    slogan: "Connecting experiences",
     about:
-      "Our goal is to create insightful and content that you can put to work in personal and professional life.",
+      "We connect the experience of selling, informing, supporting and communicating. We know many sectors, we think like your customers and we care about the visuals: if it doesn't catch the eye, it doesn't connect.",
     shop: { label: "Shop", href: shopHref("en") },
     information: "Information",
     infoLinks: legalFooterLinks("en"),

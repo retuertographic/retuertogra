@@ -42,7 +42,7 @@ export function siteGraphJsonLd(locale: Locale) {
         name: BUSINESS.name,
         url: absolute(siteHref(locale)),
         description: dictionaries[locale].meta.description,
-        slogan: AUTHOR.jobTitle,
+        slogan: dictionaries[locale].footer.slogan,
         logo: { "@type": "ImageObject", url: absolute(`${ASSET_BASE}/logo.png`), width: 310, height: 98 },
         image: absolute(DEFAULT_OG_IMAGE),
         email: BUSINESS.email,

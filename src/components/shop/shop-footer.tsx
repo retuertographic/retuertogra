@@ -36,7 +36,8 @@ export function ShopFooter({ locale, alternates }: { locale: Locale; alternates:
           <a href={siteHref(locale)} aria-label="Retuerto Graphic Design">
             <Image src={`${ASSET_BASE}/logo.png`} alt="Retuerto Graphic Design" width={310} height={98} className="h-auto w-[150px]" />
           </a>
-          <p className={cn(link, "mt-5 max-w-[320px] hover:text-muted")}>{footer.about}</p>
+          <p className="mt-5 font-poppins text-[17px] font-semibold text-brand-dark">{footer.slogan}</p>
+          <p className={cn(link, "mt-2 max-w-[320px] hover:text-muted")}>{footer.about}</p>
           {socials.length > 0 && (
             <ul className="mt-6 flex gap-2.5">
               {socials.map(({ network, url }) => {

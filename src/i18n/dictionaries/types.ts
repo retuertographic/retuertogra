@@ -7,6 +7,7 @@ export type Dictionary = {
   meta: { title: string; description: string };
   header: { switchTo: string; cart: string; toggleMenu: string };
   footer: {
+    slogan: string;
     about: string;
     shop: { label: string; href: string };
     information: string;

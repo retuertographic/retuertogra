@@ -181,6 +181,7 @@ export type ShopPageCopy = {
     titleAccent: string;
     intro: string;
     /** Why · What · Who block under the hero (positioning: personalisation). */
+    experience: { eyebrow: string; title: string; intro: string; items: { title: string; body: string }[]; link: string };
     pillars: { eyebrow: string; title: string; items: { label: string; title: string; body: string }[] };
     categoriesTitle: string;
     categoriesIntro: string;

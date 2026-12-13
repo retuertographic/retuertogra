@@ -71,7 +71,7 @@ export const de: ShopCopy = {
     viewAllServices: "Alle Leistungen ansehen",
     viewCatalog: "Gesamten Katalog ansehen",
     featuredEyebrow: "Besonders gefragt",
-    ctaEyebrow: "Sprechen wir",
+    ctaEyebrow: "Erlebnisse verbinden · Sprechen wir",
     steps: {
       title: "So arbeiten wir",
       items: [
@@ -95,7 +95,7 @@ export const de: ShopCopy = {
       metaTitle: "Shop für digitale Leistungen | Retuerto Graphic Design",
       metaDescription:
         "KI-Automatisierung, Web- und Mobile-Apps, Webentwicklung, Marketing, Grafikdesign und Wartung. Sofort buchbare Leistungen und individuelle Projekte.",
-      eyebrow: "Marketing & Technologie",
+      eyebrow: "Erlebnisse verbinden",
       titleLead: "Technologie und Marketing",
       titleAccent: "maßgeschneidert für Ihr Unternehmen",
       intro:
@@ -108,6 +108,19 @@ export const de: ShopCopy = {
           { label: "Was wir tun", title: "Wir verbinden Technologie und Marketing", body: "Websites, Apps, KI-Automatisierungen, Design, Video und Kampagnen, die zusammenwirken, damit die Kommunikation Ihrer Organisation bestmöglich verkauft, informiert und unterstützt." },
           { label: "Wer wir sind", title: "Retuerto Graphic Design", body: "Spezialisten für Marketing und Informationstechnologie in Santa Cruz de Teneriffa. Wir arbeiten auf Spanisch, Englisch und Deutsch, damit sich Ihre Zielgruppe mit Ihrer Botschaft identifiziert und Sie die Menschen ansprechen, die Ihnen zuhören wollen." },
         ],
+      },
+      experience: {
+        eyebrow: "Was das für uns bedeutet",
+        title: "Erlebnisse verbinden",
+        intro:
+          "Das Erlebnis des Verkaufens, des Sich-Informierens, des Supports und der Kommunikation. Digitale Umgebungen sind oft eine Übertragung dessen, was wir im echten Leben tun: Je praktischer und menschlicher wir sind, desto besser verbinden wir – unabhängig vom Kanal.",
+        items: [
+          { title: "Wir kennen Ihre Branche", body: "Wir haben in sehr unterschiedlichen Branchen gearbeitet und verstehen deren Geschäfts- und Monetarisierungsmodelle. Wir gehen davon aus, wie Ihr Unternehmen funktioniert und Geld verdient, nicht von einer Standardidee." },
+          { title: "Wir denken wie Ihre Kunden", body: "Wir versetzen uns in die Lage der Kunden unserer Kunden und aller Menschen, die mit Ihrem Unternehmen zu tun haben – um die anzusprechen, die zuhören wollen, und die, von denen Sie gehört werden möchten." },
+          { title: "Was nicht ins Auge fällt, verbindet nicht", body: "Jede Botschaft begleiten wir mit passendem Grafik- und Visual-Design: attraktiv, überraschend und einprägsam." },
+          { title: "Praktisch und menschlich auf jedem Kanal", body: "Wir gestalten jede Interaktion, als fände sie von Angesicht zu Angesicht statt: klar, nahbar und nützlich – ob auf der Website, in einer App, per WhatsApp oder per E-Mail." },
+        ],
+        link: "Branchen, in denen wir arbeiten",
       },
       categoriesTitle: "Kategorien",
       categoriesIntro: "Finden Sie die Leistung, die Ihr Unternehmen braucht.",

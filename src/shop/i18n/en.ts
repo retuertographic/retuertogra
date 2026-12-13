@@ -70,7 +70,7 @@ export const en: ShopCopy = {
     viewAllServices: "View all services",
     viewCatalog: "View full catalogue",
     featuredEyebrow: "Most requested",
-    ctaEyebrow: "Let's talk",
+    ctaEyebrow: "Connecting experiences · Let's talk",
     steps: {
       title: "How we work",
       items: [
@@ -94,7 +94,7 @@ export const en: ShopCopy = {
       metaTitle: "Digital services shop | Retuerto Graphic Design",
       metaDescription:
         "AI automation, web and mobile apps, web development, marketing, graphic design and maintenance. Ready-to-order services and tailored projects.",
-      eyebrow: "Marketing & technology",
+      eyebrow: "Connecting experiences",
       titleLead: "Technology and marketing",
       titleAccent: "tailored to your business",
       intro:
@@ -107,6 +107,19 @@ export const en: ShopCopy = {
           { label: "What we do", title: "We fuse technology and marketing", body: "Websites, apps, AI automations, design, video and campaigns that work together so your organisation's communication sells, informs and supports in the best possible way." },
           { label: "Who we are", title: "Retuerto Graphic Design", body: "Marketing and information technology specialists in Santa Cruz de Tenerife. We work in Spanish, English and German so your audience identifies with your message and you speak to the people who want to listen." },
         ],
+      },
+      experience: {
+        eyebrow: "What it means to us",
+        title: "Connecting experiences",
+        intro:
+          "The experience of selling, of finding information, of getting support and of communicating. Digital environments are often a translation of what we do in real life: the more practical and human we are, the better we connect, whatever the channel.",
+        items: [
+          { title: "We know your sector", body: "We've worked across very different sectors and understand their business and monetisation models. We start from how your organisation works and makes money, not from a generic idea." },
+          { title: "We think like your customers", body: "We put ourselves in the shoes of our clients' customers and of everyone who deals with your organisation, to speak to those who want to listen and to those you want listening." },
+          { title: "If it doesn't catch the eye, it doesn't connect", body: "Every message comes with graphic and visual design to match: attractive, surprising and memorable." },
+          { title: "Practical and human on every channel", body: "We design each interaction as if it were face to face: clear, approachable and useful, whether on the web, in an app, on WhatsApp or by email." },
+        ],
+        link: "Sectors we work in",
       },
       categoriesTitle: "Categories",
       categoriesIntro: "Find the service your business needs.",

@@ -1,5 +1,6 @@
 import Image from "next/image";
-import { ArrowRight, CalendarDays, CircleCheck, FileText, Layers, Target, Users } from "lucide-react";
+import { ArrowRight, Briefcase, CalendarDays, CircleCheck, Eye, FileText, HeartHandshake, Layers, MessagesSquare, Target, Users } from "lucide-react";
+import { industriesHref } from "@/industries/routes";
 import { ASSET_BASE } from "@/config/site";
 import type { Locale } from "@/i18n/config";
 import { cn } from "@/lib/utils";
@@ -149,7 +150,6 @@ function Steps({ locale }: { locale: Locale }) {
   );
 }
 
-/** Final CTA (spec #11): dark rounded block with the green circle motif. */
 const pillarIcons = [Target, Layers, Users];
 
 /** Why · What · Who: the studio's positioning (personalisation), right under the hero. */
@@ -182,6 +182,46 @@ function Pillars({ locale }: { locale: Locale }) {
   );
 }
 
+const experienceIcons = [Briefcase, HeartHandshake, Eye, MessagesSquare];
+
+/** "Conectando experiencias": what the slogan means, so it never reads as an empty phrase. */
+function Experience({ locale }: { locale: Locale }) {
+  const { experience } = shopCopy[locale].pages.home;
+  return (
+    <section className="pb-12 min-[1025px]:pb-20" aria-labelledby="experience-title">
+      <Container>
+        <div className="relative overflow-hidden rounded-[28px] bg-surface px-6 py-10 min-[1025px]:px-14 min-[1025px]:py-16">
+          <span aria-hidden="true" className="absolute -right-24 -top-24 size-64 rounded-full bg-brand-soft min-[1025px]:-right-16 min-[1025px]:-top-40 min-[1025px]:size-[420px]" />
+          <div className="relative max-w-[760px]">
+            <Eyebrow>{experience.eyebrow}</Eyebrow>
+            <h2 id="experience-title" className={cn(text.h2, "mt-3")}>
+              {experience.title}
+            </h2>
+            <p className={cn(text.body, "mt-4")}>{experience.intro}</p>
+          </div>
+          <ul className="relative mt-8 grid gap-6 min-[640px]:grid-cols-2 min-[1025px]:mt-12 min-[1025px]:grid-cols-4">
+            {experience.items.map((item, i) => {
+              const Icon = experienceIcons[i] ?? Eye;
+              return (
+                <li key={item.title}>
+                  <Icon className="size-7 text-brand-dark" strokeWidth={1.6} aria-hidden="true" />
+                  <h3 className={cn(text.h3, "mt-3 text-[18px]")}>{item.title}</h3>
+                  <p className={cn(text.small, "mt-2")}>{item.body}</p>
+                </li>
+              );
+            })}
+          </ul>
+          <a href={industriesHref(locale)} className="relative mt-8 inline-flex items-center gap-2 font-figtree text-[15px] font-semibold text-brand-dark hover:text-ink">
+            {experience.link}
+            <ArrowRight className="size-4" aria-hidden="true" />
+          </a>
+        </div>
+      </Container>
+    </section>
+  );
+}
+
+/** Final CTA (spec #11): dark rounded block with the green circle motif. */
 export function ShopCta({ locale }: { locale: Locale }) {
   const { ui, pages } = shopCopy[locale];
   return (
@@ -222,6 +262,7 @@ export function ShopHomePage({ locale, beforeCta }: { locale: Locale; beforeCta?
     <>
       <Hero locale={locale} />
       <Pillars locale={locale} />
+      <Experience locale={locale} />
       <JsonLd
         data={itemListJsonLd(
           t.featuredTitle,

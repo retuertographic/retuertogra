@@ -16,8 +16,9 @@ export const es: Dictionary = {
     toggleMenu: "Menú conmutador hamburguesa",
   },
   footer: {
+    slogan: "Conectando experiencias",
     about:
-      "Nuestro objetivo es crear contenido valioso y útil que lo puedas aplicar en tu empresa y objetivos profesionales",
+      "Conectamos la experiencia de vender, informar, dar soporte y comunicar. Conocemos muchos sectores, pensamos como tus clientes y cuidamos lo visual: si no entra por los ojos, no conecta.",
     shop: { label: "Tienda", href: shopHref("es") },
     information: "Información",
     infoLinks: legalFooterLinks("es"),
