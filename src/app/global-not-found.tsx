@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { fontVariables } from "@/components/layout/fonts";
+import { LiveChat } from "@/components/layout/live-chat";
 import { siteHref } from "@/i18n/routing";
 import "./globals.css";
 
@@ -19,6 +20,7 @@ export default function GlobalNotFound() {
         >
           Home
         </a>
+        <LiveChat />
       </body>
     </html>
   );
