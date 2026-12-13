@@ -2,6 +2,7 @@
 id: canarygps-informes
 title: "Fahrtenverlauf und Berichte: so nutzen Sie die Daten richtig"
 description: Wie Sie Fahrtenverlauf, Warnmeldungen und Berichte eines Ortungssystems nutzen, um Routen zu planen, Kunden besser zu bedienen und Entscheidungen auf Datenbasis zu treffen.
+summary: Nutzen Sie Fahrtenverlauf und Berichte, um wiederkehrende Routen, Fahrzeiten, stillstehende Objekte und tatsächliche Ankunftszeiten zu erkennen. Benennen Sie eine Person, die die Berichte regelmäßig prüft, wählen Sie drei oder vier Kennzahlen und vergleichen Sie Zeiträume. Verwenden Sie die Daten nur für den Zweck, über den Sie die Belegschaft informiert haben.
 date: 2026-03-20
 category: geo
 product: canarygps

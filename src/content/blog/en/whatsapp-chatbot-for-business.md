@@ -2,6 +2,7 @@
 id: chatbot-whatsapp
 title: A WhatsApp chatbot for your business: what it can and can't do
 description: What a WhatsApp chatbot connected to a CRM solves, which tasks are best left to a person and how to launch it without losing the personal touch.
+summary: A WhatsApp chatbot can answer frequent questions instantly, collect request details, sort conversations, reply out of hours and hand over to a person with full context. Delicate complaints, price negotiations and unusual cases need a human. Connected to a CRM through the WhatsApp Business platform, every conversation is logged so no opportunity gets lost.
 date: 2026-10-27
 category: automation
 product: whatsapp-chatbot

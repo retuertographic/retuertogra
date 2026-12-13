@@ -2,6 +2,7 @@
 id: campanas-cuando-invertir
 title: "Digitale Werbung für kleine Unternehmen: wann sie sinnvoll ist und wie Sie beginnen"
 description: Wann sich Anzeigen bei Google, Meta, TikTok oder LinkedIn lohnen, was vor dem Start bereitstehen sollte und wie Sie die Plattform wählen, die zu Ihrem Unternehmen passt.
+summary: Digitale Werbung ist sinnvoll, wenn Sie ein klares Angebot haben, eingehende Anfragen bearbeiten und die Ergebnisse messen können. Vorher sollten eine schnelle Zielseite, ein einfacher Kontaktweg, ein konkretes Ziel und ein Testbudget bereitstehen. Beginnen Sie mit der passendsten Plattform, etwa Google Ads bei gezielter Suche, und erweitern Sie mit Daten.
 date: 2026-05-16
 category: marketing
 product: ad-campaigns

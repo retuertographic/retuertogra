@@ -2,6 +2,7 @@
 id: marca-colores
 title: "Brand colours and typefaces: how to choose them for a small business"
 description: Practical criteria for choosing a brand's colour palette and typefaces, with attention to legibility, consistency and use on screen and in print.
+summary: Choose a primary colour, one or two secondary colours and neutrals, check their contrast and set RGB, hexadecimal, CMYK and, if needed, Pantone equivalents. For typefaces, two families are usually enough: one for headings and a legible one for body text, with the right licence, characters and weights. Record every decision in the brand guidelines.
 date: 2026-06-30
 category: design
 product: brand-identity

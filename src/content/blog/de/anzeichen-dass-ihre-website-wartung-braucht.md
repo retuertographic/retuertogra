@@ -2,6 +2,7 @@
 id: mantenimiento-senales
 title: Sieben Anzeichen, dass Ihre Website dringend Wartung braucht
 description: Die häufigsten Symptome einer vernachlässigten Website, was meist dahintersteckt und was Sie zuerst prüfen sollten, um größere Probleme zu vermeiden.
+summary: Typische Anzeichen sind lange Ladezeiten, Formulare, die nicht ankommen, Sicherheitswarnungen im Browser, ausstehende Updates, eine schlechte Darstellung auf dem Handy, veraltete Inhalte und Unklarheit über die letzte Sicherung. Erkennen Sie mehrere davon, beginnen Sie mit einer vollständigen Datensicherung und spielen Sie danach die Sicherheitsupdates ein.
 date: 2026-07-14
 category: maintenance
 product: web-maintenance

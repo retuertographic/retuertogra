@@ -2,6 +2,7 @@
 id: marca-renovar-logo
 title: Wann Sie das Logo Ihres Unternehmens erneuern sollten (und wann nicht)
 description: Die Anzeichen, dass Ihr Logo eine Auffrischung braucht, der Unterschied zwischen Überarbeiten und Neugestalten und wie Sie umstellen, ohne den erarbeiteten Wiedererkennungswert zu verlieren.
+summary: Eine Erneuerung lohnt sich, wenn Ihr Logo in kleiner Größe unleserlich wird, nicht zu heutigen Medien passt, Ihr Unternehmen nicht mehr abbildet, verwechselt wird oder die Originaldateien fehlen. Ist das Logo bekannt und das Problem technisch, genügt meist eine Überarbeitung. Eine Neugestaltung ist sinnvoll, wenn die Marke das Unternehmen nicht mehr repräsentiert.
 date: 2026-08-11
 category: design
 product: brand-identity

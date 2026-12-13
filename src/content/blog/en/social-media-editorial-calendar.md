@@ -2,6 +2,7 @@
 id: redes-calendario-editorial
 title: "A social media editorial calendar: how to plan a month of content"
 description: How to organise your business posts in a simple editorial calendar, which topics to include, how often to post and how to avoid running out of ideas halfway through the month.
+summary: An editorial calendar is a shared table of planned posts with date, network, topic, format and owner. To plan a month, set two or three goals, choose four or five recurring topics, mark key dates, pick a frequency you can sustain, spread topics across the weeks and prepare material in advance. Leave free slots and review results each month.
 date: 2026-06-15
 category: marketing
 product: social-content

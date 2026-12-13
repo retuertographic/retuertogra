@@ -2,6 +2,7 @@
 id: incidencias-gestion-municipal
 title: "Bürgermeldungen in der Gemeinde: von der Meldung bis zur Lösung"
 description: Wie Sie Meldungen von Bürgern ordnen, von der defekten Straßenlaterne bis zum Schlagloch, damit sie mit Foto und Standort eintreffen und niemand den Überblick über den Stand verliert.
+summary: Eine gut bearbeitete Bürgermeldung durchläuft vier Phasen, nämlich Meldung mit Foto und Standort, Einordnung in eine Kategorie mit zuständiger Person, Bearbeitung mit aktualisiertem Status sowie Abschluss mit Benachrichtigung des Bürgers. Bereiten Sie dafür wenige verständliche Kategorien, klare Zuständigkeiten, einfache Status und einen Datenschutzhinweis vor.
 date: 2026-06-09
 category: apps
 product: citizen-incidents

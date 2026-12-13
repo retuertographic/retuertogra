@@ -2,6 +2,7 @@
 id: mantenimiento-senales
 title: Siete señales de que tu web necesita mantenimiento urgente
 description: Los síntomas más habituales de una web descuidada, qué suele haber detrás de cada uno y qué revisar primero para evitar problemas mayores.
+summary: Tu web necesita mantenimiento urgente si tarda en cargar, los formularios no llegan, el navegador muestra avisos de seguridad, acumula actualizaciones pendientes, se ve mal en el móvil, tiene contenido desactualizado o no sabes cuándo se hizo la última copia. Empieza por una copia completa, sigue con las actualizaciones y deja la velocidad y el contenido para el final.
 date: 2026-07-14
 category: maintenance
 product: web-maintenance

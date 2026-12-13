@@ -2,6 +2,7 @@
 id: datos-registro-tratamiento
 title: "Record of processing activities: what it is and how to prepare it"
 description: What the record of processing activities required by the GDPR is, what information it must contain and how to prepare it step by step in a small business, with a practical example.
+summary: The record of processing activities is an inventory of what personal data you hold, about whom, what for, who you share it with and how you protect it. The GDPR exemption for under 250 employees is narrow, so most small businesses need one. Prepare it by listing where you collect data, grouping it by purpose and noting storage, suppliers, retention and security.
 date: 2026-04-07
 category: maintenance
 product: data-protection

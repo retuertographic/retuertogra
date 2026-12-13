@@ -2,6 +2,7 @@
 id: marca-colores
 title: "Unternehmensfarben und Schriften: so wählen Sie sie für ein kleines Unternehmen"
 description: Praktische Kriterien für die Wahl der Farbpalette und der Schriften einer Marke, mit Blick auf Lesbarkeit, Einheitlichkeit und den Einsatz am Bildschirm und im Druck.
+summary: Eine Unternehmenspalette besteht meist aus einer Hauptfarbe, ein oder zwei Sekundärfarben und Neutraltönen, mit ausreichendem Kontrast und festgelegten Werten für Bildschirm und Druck. Meist genügen zwei Schriftfamilien, deren Lesbarkeit, Lizenz, Zeichen und Schriftschnitte Sie prüfen sollten. Halten Sie alle Entscheidungen im Markenhandbuch fest.
 date: 2026-06-30
 category: design
 product: brand-identity

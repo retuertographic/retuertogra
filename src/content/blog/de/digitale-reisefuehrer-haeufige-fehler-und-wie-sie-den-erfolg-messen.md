@@ -2,6 +2,7 @@
 id: videoguia-errores
 title: "Digitale Reiseführer: häufige Fehler und wie Sie den Erfolg messen"
 description: Die häufigsten Fehler beim Start eines Reiseführers mit Karte und Videos, wie Sie sie vermeiden und an welchen Kennzahlen Sie erkennen, ob Besucher ihn wirklich nutzen.
+summary: Die häufigsten Fehler sind ein Guide, der nicht für das Smartphone geplant ist, zu lange Videos, nur eine Sprache, ungenaue Standorte und fehlende Zuständigkeit für die Pflege. Den Erfolg messen Sie monatlich mit wenigen Kennzahlen wie Aufrufen, meistbesuchten Orten, Videowiedergaben und genutzten Sprachen, ergänzt durch Rückmeldungen der Besucher.
 date: 2026-02-18
 category: geo
 product: video-guide

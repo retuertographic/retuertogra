@@ -2,6 +2,7 @@
 id: oidococina-fichas
 title: "Rezept- und Produktkarten: was jede enthalten sollte"
 description: Eine Checkliste für visuelle Karten zu Rezepten, gastronomischen Produkten und Leistungen, die auf Anhieb verständlich sind, bei Google gefunden werden und zur Kontaktaufnahme einladen.
+summary: Eine Rezeptkarte braucht einen Titel, wie man danach suchen würde, ein Hauptfoto, Portionen und Zeiten, Zutaten mit Mengen, nummerierte Arbeitsschritte, eine Kategorie und Allergene. Produktkarten zeigen Herkunft, Zutaten und verwandte Rezepte, Leistungskarten vor allem den Umfang. Jede Karte sollte mit einer klaren Handlungsaufforderung und einem kurzen Formular enden.
 date: 2026-04-10
 category: apps
 product: oidococina

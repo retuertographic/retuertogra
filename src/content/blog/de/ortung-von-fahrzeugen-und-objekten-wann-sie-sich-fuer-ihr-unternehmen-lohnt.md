@@ -2,6 +2,7 @@
 id: canarygps-cuando
 title: "Ortung von Fahrzeugen und Objekten: wann sie sich für Ihr Unternehmen lohnt"
 description: Was es bringt zu wissen, wo Ihre Fahrzeuge, Maschinen oder Geräte sind, woran Sie erkennen, dass Sie es brauchen, und welche Fragen Sie vor der Einführung klären sollten.
+summary: Ein Ortungssystem lohnt sich, wenn Sie Zeit verlieren, Ihr Team telefonisch zu erreichen, nicht wissen, welches Fahrzeug einem Kunden am nächsten ist, oder Maschinen auf mehrere Baustellen verteilt sind. Es zeigt Standorte auf der Karte, speichert Fahrten und liefert Berichte. Werden die Fahrzeuge von Mitarbeitenden gefahren, müssen Sie diese klar informieren.
 date: 2026-06-03
 category: geo
 product: canarygps

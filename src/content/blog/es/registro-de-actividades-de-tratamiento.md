@@ -2,6 +2,7 @@
 id: datos-registro-tratamiento
 title: "Registro de actividades de tratamiento: qué es y cómo prepararlo"
 description: Qué es el registro de actividades de tratamiento que pide el RGPD, qué información debe recoger y cómo prepararlo paso a paso en un pequeño negocio, con un ejemplo práctico.
+summary: El registro de actividades de tratamiento es un inventario de qué datos personales tienes, de quién, para qué, con quién los compartes y cómo los proteges, y en la práctica la mayoría de pymes deberían tenerlo. Para prepararlo, lista dónde recoges datos, agrúpalos por finalidad, anota dónde se guardan, proveedores, plazos y medidas de seguridad, y revísalo cada año.
 date: 2026-04-07
 category: maintenance
 product: data-protection

@@ -120,8 +120,8 @@ function caseStudies(full: boolean): string[] {
   });
 }
 
-function articles(): string[] {
-  return allPosts(L).map((p) => link(p.title, p.href, p.description));
+function articles(full: boolean): string[] {
+  return allPosts(L).map((p) => link(p.title, p.href, full && p.summary ? p.summary : p.description));
 }
 
 function moreLinks(): string[] {
@@ -158,7 +158,7 @@ export function buildLlmsTxt(full: boolean): string {
     "",
     "## Blog",
     "",
-    ...articles(),
+    ...articles(full),
     "",
     "## Optional",
     "",

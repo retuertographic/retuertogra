@@ -2,6 +2,7 @@
 id: crm-cuando-lo-necesitas
 title: Cuándo necesita tu negocio un Chat CRM
 description: Qué es un Chat CRM, en qué se diferencia de llevar los clientes en el móvil o en una hoja de cálculo y qué señales indican que ha llegado el momento de usarlo.
+summary: Tu negocio necesita un Chat CRM cuando pierdes el hilo entre chats y correos, varias personas atienden y se pisan, los presupuestos se quedan sin seguimiento o la hoja de cálculo nunca está al día. Un Chat CRM reúne las conversaciones en una bandeja unificada, vincula cada mensaje a la ficha del contacto y añade embudo, tareas y recordatorios.
 date: 2026-06-27
 category: automation
 product: chat-crm

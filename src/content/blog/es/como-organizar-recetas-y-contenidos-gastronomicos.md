@@ -2,6 +2,7 @@
 id: oidococina-organizar-contenidos
 title: Cómo organizar recetas y contenidos gastronómicos sin perder el control
 description: Qué hacer cuando las recetas, los productos y las fotos de un proyecto gastronómico crecen más rápido que tu forma de ordenarlos, y cómo montar una estructura que aguante.
+summary: Si tienes varias versiones de una receta, fotos repartidas en varios móviles o ingredientes escritos de forma distinta, necesitas una estructura. Haz inventario, define pocas categorías, normaliza los ingredientes, decide los campos de cada ficha, centraliza fotos y vídeos y separa quién publica de quién revisa. Empieza probando con diez recetas o productos.
 date: 2026-05-25
 category: apps
 product: oidococina

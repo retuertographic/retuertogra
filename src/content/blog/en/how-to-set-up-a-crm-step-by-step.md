@@ -2,6 +2,7 @@
 id: crm-poner-en-marcha
 title: How to set up a CRM step by step
 description: A practical guide to preparing contacts, sales stages, users and channels before you start using a CRM, without losing information along the way.
+summary: Take stock of where your customer information lives, clean up your contacts before importing them and define a funnel of about five stages that matches how you sell. Set up users and permissions, connect your email and website forms, create a few follow-up rules, train the team briefly and review what's being used after two weeks.
 date: 2026-05-13
 category: automation
 product: chat-crm

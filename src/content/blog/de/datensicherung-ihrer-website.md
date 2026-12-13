@@ -2,6 +2,7 @@
 id: mantenimiento-copias
 title: "Datensicherung Ihrer Website: was, wo und wie oft"
 description: Was eine Datensicherung Ihrer Website enthalten sollte, wo Sie sie am besten aufbewahren, wie oft Sie sie erstellen und wie Sie prüfen, ob sie wirklich funktioniert.
+summary: Eine Sicherung Ihrer Website muss die Dateien und die Datenbank enthalten, und mindestens eine Kopie sollte außerhalb des eigenen Servers liegen. Sichern Sie je nach Änderungshäufigkeit wöchentlich bis mehrmals täglich und immer vor Updates, bewahren Sie mehrere Stände auf und stellen Sie gelegentlich eine Sicherung testweise wieder her.
 date: 2026-08-25
 category: maintenance
 product: web-maintenance

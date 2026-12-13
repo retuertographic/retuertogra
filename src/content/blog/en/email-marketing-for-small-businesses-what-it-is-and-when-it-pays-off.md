@@ -2,6 +2,7 @@
 id: email-que-es
 title: "Email marketing for small businesses: what it is and when it pays off"
 description: What email marketing brings to a small business, which types of send work, when it's worth it and what you need before sending your first campaign.
+summary: Email marketing uses newsletters, promotions, automated emails and customer notices to reach people who agreed to hear from you, a channel no social network controls. It pays off for businesses customers come back to, such as shops, restaurants, clinics or accommodation, provided you have a permission-based list, a goal per campaign and a clear segmentation.
 date: 2026-05-19
 category: marketing
 product: email-marketing

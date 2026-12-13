@@ -2,6 +2,7 @@
 id: marca-colores
 title: "Colores y tipografías corporativas: cómo elegirlos para una pyme"
 description: Criterios prácticos para escoger la paleta de colores y las tipografías de una marca, con atención a la legibilidad, la coherencia y el uso en pantalla e imprenta.
+summary: Elige un color principal, uno o dos secundarios y neutros para textos y fondos, comprueba el contraste y define sus equivalencias para pantalla e imprenta. Con dos familias tipográficas suele bastar: una para títulos y otra muy legible para textos, con licencia adecuada, los caracteres que necesitas y pesos suficientes. Recógelo todo en el manual de marca.
 date: 2026-06-30
 category: design
 product: brand-identity

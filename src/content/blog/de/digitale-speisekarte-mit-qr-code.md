@@ -2,6 +2,7 @@
 id: carta-qr
 title: "Digitale Speisekarte mit QR-Code: was hineingehört und häufige Fehler"
 description: Wie Sie eine digitale Speisekarte gestalten, die sich auf dem Handy gut lesen lässt, welche Informationen nicht fehlen dürfen und welche Fehler Gäste nach der Papierkarte fragen lassen.
+summary: Eine gute digitale Speisekarte ist wie eine kleine Website aufgebaut, nicht wie ein PDF der Papierkarte. Sie braucht klare Kategorien, Name, Beschreibung und aktuellen Preis jedes Gerichts, gut sichtbare Allergene, echte Fotos und bei Bedarf mehrere Sprachen. Typische Fehler sind abweichende Preise und ausverkaufte Gerichte, die weiter angezeigt werden.
 date: 2026-08-18
 category: pos
 product: menu-pos-sync

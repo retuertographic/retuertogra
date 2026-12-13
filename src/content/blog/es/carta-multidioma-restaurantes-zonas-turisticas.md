@@ -2,6 +2,7 @@
 id: carta-multidioma
 title: Carta multidioma para restaurantes en zonas turísticas
 description: Cómo preparar una carta en varios idiomas que los visitantes entiendan, qué idiomas priorizar y cómo mantener todas las versiones actualizadas a la vez.
+summary: Elige los idiomas según tus clientes reales; en muchas zonas turísticas, español, inglés y alemán cubren a gran parte de los visitantes. Traduce explicando los platos, mantén los alérgenos en todos los idiomas y deja elegir el idioma al entrar. Para que todas las versiones estén al día, usa el TPV como única fuente de precios y disponibilidad.
 date: 2026-07-07
 category: pos
 product: menu-pos-sync

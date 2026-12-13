@@ -2,6 +2,7 @@
 id: mantenimiento-web
 title: Was Website-Wartung umfasst und warum Sie sie nicht vergessen sollten
 description: Updates, Datensicherungen, Sicherheit und Formulare: die Aufgaben, die eine Website gesund halten, was passiert, wenn sie liegen bleiben, und wie oft was zu prüfen ist.
+summary: Zur Website-Wartung gehören Sicherheitsupdates für CMS, Theme und Plugins, regelmäßige und getestete Datensicherungen außerhalb des Servers, die Prüfung der Formulare, Fehlerbehebung, Überwachung von Ausfällen und Zertifikat sowie die Pflege der Inhalte. Bleibt sie liegen, wird die Website langsamer, unsicherer und im Ernstfall teuer wiederherzustellen.
 date: 2026-10-06
 category: maintenance
 product: web-maintenance

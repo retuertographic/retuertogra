@@ -2,6 +2,7 @@
 id: email-que-es
 title: "Email marketing para pequeños negocios: qué es y cuándo compensa"
 description: Qué aporta el email marketing a un pequeño negocio, qué tipos de envíos funcionan, en qué casos merece la pena y qué necesitas antes de mandar la primera campaña.
+summary: El email marketing es un canal directo con quien te ha dado permiso para escribirle, y compensa sobre todo en negocios a los que el cliente vuelve, como tiendas, restaurantes, academias, clínicas o alojamientos. Antes de enviar necesitas una lista con consentimiento, un objetivo por campaña, un diseño legible en el móvil y una base de datos segmentada.
 date: 2026-05-19
 category: marketing
 product: email-marketing

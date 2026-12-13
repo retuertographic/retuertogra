@@ -2,6 +2,7 @@
 id: canarygps-cuando
 title: "Vehicle and asset tracking: when it pays off for your business"
 description: What knowing where your vehicles, machinery or equipment are brings you, the signs that you need it and the questions to ask yourself before introducing a tracking system.
+summary: Tracking pays off when you waste time locating your team, don't know which vehicle is nearest a customer, can't give reliable arrival times, struggle to justify hours or journeys, or have equipment spread across sites. The gains are mainly organisational, and when staff drive the vehicles you must inform them clearly and use the data only for the stated purpose.
 date: 2026-06-03
 category: geo
 product: canarygps

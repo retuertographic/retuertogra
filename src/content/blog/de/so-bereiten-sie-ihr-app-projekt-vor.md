@@ -2,6 +2,7 @@
 id: apps-preparar-proyecto
 title: "So bereiten Sie Ihr App-Projekt vor: vom Prototyp bis zur Veröffentlichung"
 description: Die Schritte zur Vorbereitung einer individuellen Anwendung – vom Beschreiben des Ablaufs bis zur Veröffentlichung –, typische Fehler und wie Sie messen, ob sie Wirkung zeigt.
+summary: Beschreiben Sie zuerst den heutigen Ablauf, wählen Sie ein Hauptziel und bestimmen Sie die Nutzerrollen. Sammeln Sie vorhandene Daten und Systeme, prüfen Sie einen Prototyp mit den künftigen Nutzern und entwickeln Sie eine schlanke erste Version, die Sie mit echten Nutzern testen. Messen Sie den Erfolg einen und drei Monate nach der Veröffentlichung.
 date: 2026-03-08
 category: apps
 product: custom-apps

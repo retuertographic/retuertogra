@@ -2,6 +2,7 @@
 id: web-preparar-proyecto
 title: How to prepare your new website project step by step
 description: What to decide and gather before commissioning a new website or rebuilding your current one, with a checklist so the project moves quickly and without surprises.
+summary: Define in one sentence what the website must achieve, think about who visits it and in which languages, and take stock of your current pages, features and logins. Gather copy, photos and logo in advance, separate essential features from those that can wait and, if you're replacing a site, redirect the old addresses so you don't lose traffic.
 date: 2026-05-07
 category: web
 product: custom-website

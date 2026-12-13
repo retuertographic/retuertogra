@@ -2,6 +2,7 @@
 id: chatbot-crm
 title: "From message to sale: how to never lose a WhatsApp enquiry"
 description: What happens to a WhatsApp enquiry after you reply, how to organise it in a CRM and what follow-up to do so it turns into a customer.
+summary: To avoid losing WhatsApp enquiries, connect WhatsApp Business to a CRM so every conversation lands in a shared inbox, is assigned to someone and moves through a simple funnel from new to won or lost. Reply the same day, schedule a reminder a few days after each quote, note why sales are lost and keep the details for future follow-up.
 date: 2026-08-04
 category: automation
 product: whatsapp-chatbot

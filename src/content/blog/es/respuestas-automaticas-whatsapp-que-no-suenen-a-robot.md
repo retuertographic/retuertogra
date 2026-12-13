@@ -2,6 +2,7 @@
 id: chatbot-respuestas
 title: Respuestas automáticas en WhatsApp que no suenan a robot
 description: Cómo redactar los mensajes de un chatbot de WhatsApp para que resulten cercanos, útiles y fieles al tono de tu negocio, con ejemplos y errores que conviene evitar.
+summary: Para que tu chatbot no suene a robot, parte de las preguntas reales de tus clientes, escribe mensajes de dos o tres frases con una sola pregunta, ofrece tres o cuatro opciones claras, usa el tono de tu negocio y di que es un asistente automático. Prevé siempre la salida hacia una persona, no prometas plazos cerrados y revisa conversaciones cada semana.
 date: 2026-09-15
 category: automation
 product: whatsapp-chatbot

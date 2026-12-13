@@ -2,6 +2,7 @@
 id: incidencias-gestion-municipal
 title: "Incidencias ciudadanas en un ayuntamiento: del aviso a la solución"
 description: Cómo ordenar las incidencias que comunican los vecinos, desde una farola fundida hasta un bache, para que lleguen con foto y ubicación y nadie pierda la pista de su estado.
+summary: Para pasar del aviso a la solución, cada incidencia debe recorrer cuatro fases: comunicación con fotos y ubicación, clasificación por categoría y responsable, actuación con registro de lo hecho y cierre con aviso al vecino. Antes de lanzar la aplicación, prepara pocas categorías, responsables con sustitutos, estados compartidos, un texto de privacidad y un plan de difusión.
 date: 2026-06-09
 category: apps
 product: citizen-incidents

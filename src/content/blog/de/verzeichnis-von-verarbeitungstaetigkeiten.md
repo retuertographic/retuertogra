@@ -2,6 +2,7 @@
 id: datos-registro-tratamiento
 title: "Verzeichnis von Verarbeitungstätigkeiten: was es ist und wie Sie es erstellen"
 description: Was das von der DSGVO geforderte Verzeichnis von Verarbeitungstätigkeiten ist, welche Angaben es enthalten muss und wie Sie es in einem kleinen Unternehmen Schritt für Schritt erstellen – mit Beispiel.
+summary: Das Verzeichnis von Verarbeitungstätigkeiten ist eine Bestandsaufnahme, welche personenbezogenen Daten Ihr Unternehmen wofür nutzt, an wen es sie weitergibt und wie es sie schützt. Die Ausnahme für kleine Organisationen ist sehr eng, daher sollten die meisten KMU eines führen. Listen Sie alle Datenerhebungen auf, gruppieren Sie sie nach Zweck und prüfen Sie es jährlich.
 date: 2026-04-07
 category: maintenance
 product: data-protection

@@ -2,6 +2,7 @@
 id: videoguia-preparar-contenidos
 title: How to prepare videos and routes for a digital tourist guide
 description: A step-by-step guide to choosing the places, filming short videos, writing the profiles and translating the content of a geolocated tourist guide before it goes live.
+summary: Choose the places that add something and group them by route or type, then film short, subtitled videos designed for mobile. Write practical profiles, decide the languages and have translations reviewed, walk at least one route with your phone to check locations and loading, and promote the guide on your website, social media and QR signs.
 date: 2026-04-19
 category: geo
 product: video-guide

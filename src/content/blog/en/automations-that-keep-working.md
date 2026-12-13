@@ -2,6 +2,7 @@
 id: integraciones-mantener
 title: "Automations that keep working: common mistakes and how to maintain them"
 description: Why an integration that used to work can stop working, which mistakes to avoid when automating processes and a simple checklist to keep them up to date.
+summary: Automations stop working when a connected tool changes its API, a field is renamed or an authorising account expires. To keep them running, set up failure alerts, name someone in charge, use company accounts, document each integration, add automations one at a time, avoid loops and run a short checklist every month.
 date: 2026-03-14
 category: automation
 product: system-integrations

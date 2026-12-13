@@ -2,6 +2,7 @@
 id: integraciones-paso-a-paso
 title: How to plan an integration between apps, step by step
 description: A simple guide to choosing the first process to connect, describing what should happen and gathering what you need before integrating your tools.
+summary: Start with the single process that takes most time or causes most errors, describe how it's done today and write the rule as a when-then sentence. List each tool, its plan, admin access and API or webhooks, define which fields travel, agree what happens if something fails, test with real cases and document the result.
 date: 2026-04-13
 category: automation
 product: system-integrations

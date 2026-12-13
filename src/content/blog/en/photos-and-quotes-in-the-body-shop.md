@@ -2,6 +2,7 @@
 id: taller-fotos-presupuestos
 title: "Photos and quotes in the body shop: how to document every repair"
 description: A practical guide to photographing vehicles, preparing clear quotes and keeping a tidy repair history in a body and paint shop.
+summary: Photograph each vehicle at intake, during the repair and at handover, always in the same order and with even light, linking every photo to the vehicle straight away. Make quotes that can be understood without phoning, separating bodywork, paint and parts, keep approvals recorded and add every closed repair to the vehicle's history, away from personal phones.
 date: 2026-05-10
 category: apps
 product: bodyshop-app

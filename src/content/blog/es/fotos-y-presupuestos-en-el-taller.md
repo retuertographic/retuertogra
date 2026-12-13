@@ -2,6 +2,7 @@
 id: taller-fotos-presupuestos
 title: "Fotos y presupuestos en el taller: cómo documentar cada reparación"
 description: Una guía práctica para fotografiar los vehículos, preparar presupuestos claros y guardar el historial de reparaciones de forma ordenada en un taller de chapa y pintura.
+summary: Fotografía el vehículo a la recepción, durante la reparación y a la entrega, siempre en el mismo orden y asociando cada foto al coche en el momento. Prepara presupuestos que separen chapa, pintura y piezas, con fotos, plazo y condiciones, vincúlalos a la reparación y suma cada trabajo cerrado al historial del vehículo.
 date: 2026-05-10
 category: apps
 product: bodyshop-app

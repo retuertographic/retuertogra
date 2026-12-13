@@ -2,6 +2,7 @@
 id: crm-errores-y-resultados
 title: Errores al usar un CRM y cómo saber si funciona
 description: Los fallos más habituales al empezar a trabajar con un CRM en una pequeña empresa y los indicadores sencillos que te dicen si está dando resultado.
+summary: Los errores más habituales con un CRM son usarlo solo a medias, montar un embudo demasiado complicado, no cerrar las oportunidades perdidas, dejar fichas vacías, ignorar los recordatorios y dar acceso a todo a todos. Para saber si funciona, revisa cada mes consultas por canal, tiempo de primera respuesta, presupuestos aceptados y motivos de pérdida.
 date: 2026-03-29
 category: automation
 product: chat-crm

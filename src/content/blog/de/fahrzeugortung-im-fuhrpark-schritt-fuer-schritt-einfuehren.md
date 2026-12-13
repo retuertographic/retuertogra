@@ -2,6 +2,7 @@
 id: canarygps-implantar
 title: Fahrzeugortung im Fuhrpark Schritt für Schritt einführen
 description: Ein praktischer Leitfaden zur Einführung eines Ortungssystems für Fahrzeuge oder Objekte: Ziel, Bestandsliste, Zugriffsrechte, Information der Belegschaft, Warnmeldungen und erste Wochen.
+summary: Formulieren Sie zuerst Ihr Ziel in einem Satz und erstellen Sie eine Bestandsliste der Fahrzeuge und Objekte mit klaren Namen. Legen Sie fest, wer was sieht, informieren Sie die Belegschaft transparent und starten Sie mit zwei oder drei Warnmeldungen. Testen Sie einige Wochen mit einem Teil des Fuhrparks und überprüfen Sie das System nach einem Monat.
 date: 2026-05-04
 category: geo
 product: canarygps

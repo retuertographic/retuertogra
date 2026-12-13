@@ -2,6 +2,7 @@
 id: redes-errores-medir
 title: "Social Media für Unternehmen: häufige Fehler und Erfolgsmessung"
 description: Die häufigsten Fehler in den sozialen Netzwerken eines Unternehmens, wie Sie sie beheben und welche Zahlen Sie monatlich prüfen sollten, um zu wissen, ob sich Ihr Auftritt lohnt.
+summary: Häufige Fehler sind Beiträge ohne Ziel, zu viele halb gepflegte Profile, lange Pausen, nur werbliche Inhalte, unbeantwortete Nachrichten und der alleinige Blick auf Likes. Prüfen Sie monatlich Reichweite, Interaktion, Klicks auf Ihre Website, eingegangene Anfragen und zuordenbare Verkäufe, und vergleichen Sie die Werte Monat für Monat.
 date: 2026-02-15
 category: marketing
 product: social-content

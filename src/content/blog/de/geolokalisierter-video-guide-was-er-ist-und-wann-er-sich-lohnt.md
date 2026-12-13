@@ -2,6 +2,7 @@
 id: videoguia-que-es
 title: "Geolokalisierter Video-Guide: was er ist und wann er sich lohnt"
 description: Was ein digitaler Guide ist, der Videos, Orte und Karte verbindet, welches Problem er im Tourismus löst und wann er sich für Gemeinden, Museen oder Tourismusunternehmen lohnt.
+summary: Ein geolokalisierter Video-Guide ist ein digitaler Guide für das Smartphone, der Videos, Orte und nützliche Informationen auf einer interaktiven Karte verbindet und über ein Admin-Dashboard gepflegt wird. Er lohnt sich für Gemeinden, Naturparks, Museen und Tourismusunternehmen, wenn mehrere Punkte über ein Gebiet verteilt sind und es audiovisuelle Inhalte zu erzählen gibt.
 date: 2026-06-18
 category: geo
 product: video-guide

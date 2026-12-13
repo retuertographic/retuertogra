@@ -2,6 +2,7 @@
 id: manual-de-marca
 title: What brand guidelines should include for a small business
 description: The essential parts of brand guidelines, how they keep your image consistent across every medium and when they are worth creating.
+summary: Brand guidelines should include the logo and its versions, clear space and minimum size, brand colours with screen and print codes, typefaces with fallbacks, examples of incorrect use and applications such as stationery, social media, signage or vehicles. For a small business, a clear document with visual examples and the right logo files is usually enough.
 date: 2026-09-22
 category: design
 product: brand-identity

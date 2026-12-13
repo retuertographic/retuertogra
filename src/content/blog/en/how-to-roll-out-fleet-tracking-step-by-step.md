@@ -2,6 +2,7 @@
 id: canarygps-implantar
 title: How to roll out fleet tracking step by step
 description: A practical guide to introducing a vehicle or asset tracking system: goal, inventory, permissions, informing staff, alerts and the first few weeks of use.
+summary: Write your main goal in one sentence, take an inventory of vehicles and assets with clear names and decide who sees what. Inform the people who drive the vehicles about what is tracked and why, as the GDPR requires, start with two or three alerts, pilot with part of the fleet and review permissions, alerts and reports after a month.
 date: 2026-05-04
 category: geo
 product: canarygps

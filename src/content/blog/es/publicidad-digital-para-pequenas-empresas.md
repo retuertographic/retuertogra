@@ -2,6 +2,7 @@
 id: campanas-cuando-invertir
 title: "Publicidad digital para pequeñas empresas: cuándo tiene sentido y por dónde empezar"
 description: Cuándo merece la pena invertir en anuncios en Google, Meta, TikTok o LinkedIn, qué necesitas tener listo antes de empezar y cómo elegir la plataforma que encaja con tu negocio.
+summary: La publicidad digital tiene sentido si tienes un producto o servicio claro, buscas resultados a corto plazo y puedes atender y medir lo que llegue. Antes prepara una web o landing page, una forma sencilla de contactar, la medición y un presupuesto de prueba. Empieza por una plataforma: Google si ya te buscan; Meta, TikTok o LinkedIn según tu público.
 date: 2026-05-16
 category: marketing
 product: ad-campaigns

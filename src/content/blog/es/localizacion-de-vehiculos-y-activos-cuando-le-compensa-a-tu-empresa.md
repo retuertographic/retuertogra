@@ -2,6 +2,7 @@
 id: canarygps-cuando
 title: "Localización de vehículos y activos: cuándo le compensa a tu empresa"
 description: Qué aporta saber dónde están tus vehículos, máquinas o equipos, qué señales indican que lo necesitas y qué preguntas hacerte antes de implantar un sistema de localización.
+summary: Un sistema de localización te compensa si pierdes tiempo llamando a tu equipo para asignar avisos, no sabes qué vehículo está más cerca, no puedes dar horas de llegada fiables o tienes maquinaria repartida en varias obras. Antes de decidir, define qué quieres localizar, quién consultará los datos y qué alertas e informes necesitas, e informa con claridad a la plantilla.
 date: 2026-06-03
 category: geo
 product: canarygps

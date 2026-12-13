@@ -2,6 +2,7 @@
 id: facturas-errores
 title: Errores al automatizar facturas y cómo revisar los resultados
 description: Los fallos más frecuentes al automatizar la lectura de facturas y albaranes y una forma sencilla de comprobar cada mes que los datos son fiables.
+summary: Los fallos más frecuentes son ignorar los avisos de revisión, no comprobar nunca una muestra, cambiar la hoja de destino sin avisar, tener varios puntos de entrada y no vigilar los cambios de proveedor. Cada mes, revisa los avisos pendientes, compara unos documentos al azar con lo volcado y anota documentos procesados, revisiones, errores y horas dedicadas.
 date: 2026-02-27
 category: automation
 product: invoice-automation

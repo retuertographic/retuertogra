@@ -2,6 +2,7 @@
 id: canarygps-informes
 title: "Route history and reports: how to get the most out of them"
 description: How to use the route history, alerts and reports of a tracking system to plan routes, serve customers better and make decisions based on data.
+summary: Use route history and reports to spot repeated routes, travel time versus work time, idle assets, actual arrival times and use outside hours or areas. Appoint someone to review them regularly, track three or four indicators, compare periods and share conclusions with the team. Avoid too many alerts and never use the data for a purpose you didn't communicate.
 date: 2026-03-20
 category: geo
 product: canarygps

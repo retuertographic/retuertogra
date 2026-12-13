@@ -2,6 +2,7 @@
 id: campanas-medir-resultados
 title: "Wie Sie messen, ob Ihre Werbung funktioniert: wichtige Kennzahlen und Fehler, die jeden Kunden verteuern"
 description: Welche Zahlen zeigen, ob Ihre Kampagnen bei Google, Meta, TikTok oder LinkedIn Kunden bringen, wie Sie berechnen, ob sie sich lohnen, und welche Fehler jeden Verkauf teurer machen.
+summary: Entscheidend sind Conversions, Kosten pro Conversion und abgeschlossene Verkäufe, während Impressionen und Klicks vor allem helfen, die Anzeige zu verbessern. Um zu prüfen, ob sich die Werbung lohnt, vergleichen Sie Ihre gesamten Ausgaben mit dem, was die tatsächlich gewonnenen Kunden einbringen. Prüfen Sie die Zahlen wöchentlich und monatlich gründlicher.
 date: 2026-05-01
 category: marketing
 product: ad-campaigns

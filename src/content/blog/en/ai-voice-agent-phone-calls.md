@@ -2,6 +2,7 @@
 id: agente-voz
 title: AI voice agent: answer every call without overloading your team
 description: What an AI voice agent is, which businesses it suits, which phone tasks it can take on and what to prepare before switching it on.
+summary: An AI voice agent is a phone assistant that holds natural conversations to give basic information, book appointments, take details, transfer calls and log each one in your CRM. It suits businesses with many similar calls, such as clinics, garages and restaurants, and needs a list of usual questions, transfer rules and calendar access before going live.
 date: 2026-10-20
 category: automation
 product: voice-agent

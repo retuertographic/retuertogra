@@ -2,6 +2,7 @@
 id: marca-renovar-logo
 title: Cuándo renovar el logotipo de tu empresa (y cuándo no)
 description: Las señales que indican que tu logotipo necesita una actualización, la diferencia entre retocar y rediseñar, y cómo hacer el cambio sin perder el reconocimiento ganado.
+summary: Conviene renovar el logotipo si no funciona en pequeño, no se adapta a los soportes actuales, tu negocio ha cambiado, se confunde con otro o no tienes los archivos originales. Si es conocido y el problema es técnico, basta con un retoque; el rediseño completo tiene sentido cuando la marca ya no te representa. Cambia todos los soportes a la vez.
 date: 2026-08-11
 category: design
 product: brand-identity

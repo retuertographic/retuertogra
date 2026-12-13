@@ -2,6 +2,7 @@
 id: taller-digitalizar
 title: "Digitalising a body and paint shop: where to start"
 description: What changes when a body and paint shop moves away from paper and scattered messages, what to digitalise first and how to do it without stopping day-to-day work.
+summary: Start by digitalising the vehicle and customer record, then the repair status, the photos, the quotes and finally deliveries and courtesy vehicles. To avoid stopping the shop, begin with new cars, put one person in charge of digital intake, use a phone or tablet on the shop floor and review weekly. Then track time to handover and customer calls about their car.
 date: 2026-06-24
 category: apps
 product: bodyshop-app

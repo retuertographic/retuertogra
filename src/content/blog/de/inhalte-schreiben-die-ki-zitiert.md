@@ -2,6 +2,7 @@
 id: geo-contenidos
 title: Wie Sie Inhalte schreiben, die künstliche Intelligenz zitieren kann
 description: Praktische GEO-Richtlinien für Leistungsseiten, häufige Fragen und Artikel, die KI-Assistenten verstehen und in ihren Antworten verwenden.
+summary: Beginnen Sie jede Seite und jeden Abschnitt mit einem Satz, der die Hauptfrage direkt beantwortet, und erklären Sie die Einzelheiten danach. Behandeln Sie ein Thema pro Seite, nutzen Sie aussagekräftige Überschriften, Listen und kurze Absätze und machen Sie konkrete, überprüfbare Angaben. Zeigen Sie klar, wer hinter dem Inhalt steht.
 date: 2026-07-21
 category: marketing
 product: seo-geo-llmo

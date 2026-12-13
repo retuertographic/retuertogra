@@ -2,6 +2,7 @@
 id: videoguia-que-es
 title: "Geolocated video guide: what it is and when it makes sense"
 description: What a digital guide that brings together videos, places and a map is, what problem it solves in tourism and when it pays off for a council, a museum or a tourism business.
+summary: A geolocated video guide is a mobile guide that links videos, places and useful information on an interactive map, with routes, several languages and an admin dashboard. It makes sense for councils, tourist offices, natural sites, museums and tourism businesses with several points spread across an area; with only one or two places, a good website is probably enough.
 date: 2026-06-18
 category: geo
 product: video-guide

@@ -2,6 +2,7 @@
 id: agente-voz
 title: "KI-Sprachagent: jeden Anruf annehmen, ohne das Team zu überlasten"
 description: Was ein KI-Sprachagent ist, für welche Unternehmen er sich eignet, welche Telefonaufgaben er übernehmen kann und was vor dem Start vorzubereiten ist.
+summary: Ein KI-Sprachagent ist ein Telefonassistent, der versteht, was Anrufer sagen, und mit natürlicher Stimme antwortet. Er gibt Grundinformationen, vergibt Termine, nimmt Daten auf, leitet bei Bedarf an einen Menschen weiter und fasst jeden Anruf zusammen. Am besten eignet er sich für Unternehmen mit vielen ähnlichen Anrufen, etwa Praxen, Werkstätten oder Restaurants.
 date: 2026-10-20
 category: automation
 product: voice-agent

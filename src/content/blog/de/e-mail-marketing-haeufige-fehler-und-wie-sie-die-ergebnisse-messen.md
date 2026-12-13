@@ -2,6 +2,7 @@
 id: email-errores
 title: "E-Mail-Marketing: häufige Fehler und wie Sie die Ergebnisse messen"
 description: Die häufigsten Fehler kleiner Unternehmen bei E-Mail-Kampagnen und welche Kennzahlen Sie nach jedem Versand prüfen sollten, um zu sehen, ob Ihr E-Mail-Marketing wirkt.
+summary: Häufige Fehler sind Listen ohne Einwilligung, fehlende Segmentierung, unklare Betreffzeilen, zu viele Botschaften in einer E-Mail und eine fehlende Authentifizierung der Absender-Domain. Prüfen Sie nach jedem Versand Zustellung, Klicks, Abmeldungen und Bounces. Achten Sie vor allem auf Conversions, da die Öffnungsrate immer ungenauer wird.
 date: 2026-03-05
 category: marketing
 product: email-marketing

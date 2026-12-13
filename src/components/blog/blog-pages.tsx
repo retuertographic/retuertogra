@@ -3,7 +3,7 @@ import Image from "next/image";
 import { ArrowRight, BookOpen } from "lucide-react";
 import { allPosts, getPost, postAlternates, postMetas } from "@/blog/content";
 import { blogHref, blogUi, glossaryAlternates, glossaryHref } from "@/blog/registry";
-import { SITE_ORIGIN } from "@/config/site";
+import { AUTHOR, SITE_ORIGIN } from "@/config/site";
 import { getTerm, glossaryByLetter } from "@/glossary/terms";
 import { type Locale, localeConfig, locales } from "@/i18n/config";
 import { siteHref } from "@/i18n/routing";
@@ -13,7 +13,7 @@ import { shopCopy } from "@/shop/i18n";
 import { shopRouteHref } from "@/shop/routes";
 import { Breadcrumbs, type Crumb } from "@/components/shop/breadcrumbs";
 import { JsonLd } from "@/components/shop/json-ld";
-import { orgRef, previewImage } from "@/components/shop/structured-data";
+import { authorRef, orgRef, previewImage } from "@/components/shop/structured-data";
 import { priceLine } from "@/components/shop/price";
 import { ShopCta } from "@/components/shop/shop-home";
 import { ContactShareBlock } from "@/components/contact/contact-share-block";
@@ -22,6 +22,7 @@ import { BlogBrowser } from "./blog-browser";
 import { formatDate, postCardData } from "./card-data";
 import { GlossaryBrowser } from "./glossary-browser";
 import { PostCard } from "./post-card";
+import { photoAlt } from "@/content/image-alts";
 
 const absolute = (href: string) => (href.startsWith("http") ? href : `${SITE_ORIGIN}${href}`);
 
@@ -154,12 +155,18 @@ export function BlogIndexPage({ locale }: { locale: Locale }) {
           name: `${ui.title} · Retuerto Graphic Design`,
           url: absolute(blogHref(locale)),
           inLanguage: locale,
-          blogPost: posts.map((p) => ({ "@type": "BlogPosting", headline: p.title, url: absolute(p.href), datePublished: p.date })),
+          blogPost: posts.map((p) => ({ "@type": "BlogPosting", headline: p.title, url: absolute(p.href), datePublished: p.date, ...(p.image && { image: absolute(p.image) }), author: authorRef(locale) })),
         }}
       />
     </>
   );
 }
+
+const byline: Record<Locale, { by: string; summary: string }> = {
+  es: { by: "Por", summary: "En resumen" },
+  en: { by: "By", summary: "In short" },
+  de: { by: "Von", summary: "Kurz gesagt" },
+};
 
 export function ArticlePage({ locale, slug }: { locale: Locale; slug: string }) {
   const ui = blogUi[locale];
@@ -191,6 +198,8 @@ export function ArticlePage({ locale, slug }: { locale: Locale; slug: string }) 
             <h1 className={cn(text.h1, "mt-3 min-[1025px]:text-[48px] min-[1025px]:leading-[1.1]")}>{post.title}</h1>
             <p className={cn(text.body, "mt-5")}>{post.description}</p>
             <p className="mt-5 font-figtree text-sm text-muted">
+              {byline[locale].by} <span className="font-semibold text-ink">{AUTHOR.name}</span> · {AUTHOR.jobTitle}
+              <br />
               {ui.updated} <time dateTime={post.date}>{formatDate(locale, post.date)}</time> · {card.minutesLabel}
             </p>
           </div>
@@ -201,7 +210,7 @@ export function ArticlePage({ locale, slug }: { locale: Locale; slug: string }) 
         <Container>
           <div className="relative aspect-[16/9] overflow-hidden rounded-[20px] border border-line min-[1025px]:aspect-[21/8]">
             {post.image ? (
-              <Image src={post.image} alt="" fill priority sizes="(min-width: 1200px) 1152px, 100vw" className="object-cover" />
+              <Image src={post.image} alt={photoAlt(post.image, locale)} fill priority sizes="(min-width: 1200px) 1152px, 100vw" className="object-cover" />
             ) : (
               <div className="flex size-full items-center justify-center bg-[radial-gradient(circle_at_30%_20%,#a6d46a_0%,var(--brand)_45%,var(--brand-dark)_100%)] text-white">
                 <span className="flex size-24 items-center justify-center rounded-full bg-white/15 ring-1 ring-white/30">
@@ -213,6 +222,12 @@ export function ArticlePage({ locale, slug }: { locale: Locale; slug: string }) 
 
           <div className="mt-10 grid gap-10 min-[1025px]:mt-14 min-[1025px]:grid-cols-[minmax(0,1fr)_320px] min-[1025px]:gap-16">
             <div className="min-w-0">
+              {post.summary && (
+                <aside aria-label={byline[locale].summary} className="mb-8 rounded-[20px] border-l-4 border-brand bg-brand-soft p-5 min-[1025px]:p-6">
+                  <p className="font-figtree text-xs font-bold uppercase tracking-[0.12em] text-brand-dark">{byline[locale].summary}</p>
+                  <p className="mt-2 font-figtree text-[16px] leading-[1.6] text-ink min-[1025px]:text-[17px]">{post.summary}</p>
+                </aside>
+              )}
               {post.headings.length >= 3 && (
                 <details className="mb-8 rounded-[20px] border border-line p-4 min-[1025px]:hidden">
                   <summary className="cursor-pointer font-poppins text-base font-semibold text-ink">{ui.toc}</summary>
@@ -290,8 +305,26 @@ export function ArticlePage({ locale, slug }: { locale: Locale; slug: string }) 
           inLanguage: locale,
           mainEntityOfPage: absolute(post.href),
           ...(post.image ? { image: absolute(post.image) } : {}),
-          author: orgRef,
+          ...(post.summary && { abstract: post.summary }),
+          articleSection: card.categoryLabel,
+          author: authorRef(locale),
           publisher: orgRef,
+          ...(product && {
+            about: {
+              "@type": "Service",
+              name: productCopy[product.id].name,
+              url: absolute(shopRouteHref(locale, { type: "product", id: product.id })),
+              provider: orgRef,
+            },
+          }),
+          ...(glossaryTerms.length > 0 && {
+            keywords: glossaryTerms.map((id) => getTerm(id)!.text[locale].term).join(", "),
+            mentions: glossaryTerms.map((id) => ({
+              "@type": "DefinedTerm",
+              name: getTerm(id)!.text[locale].term,
+              url: absolute(glossaryHref(locale, id)),
+            })),
+          }),
         }}
       />
     </>

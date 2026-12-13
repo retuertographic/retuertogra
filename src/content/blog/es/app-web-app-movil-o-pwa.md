@@ -2,6 +2,7 @@
 id: apps-web-movil-pwa
 title: "App web, app móvil o PWA: cuál elegir para tu negocio"
 description: Diferencias prácticas entre una aplicación web, una app móvil y una PWA, explicadas sin tecnicismos, con una tabla comparativa y criterios para decidir cuál encaja con tu proyecto.
+summary: Una app web se usa desde el navegador y encaja en paneles y herramientas de oficina; una app móvil se instala desde la tienda y conviene si el uso diario en el teléfono es intensivo; una PWA da experiencia de app sin depender de las tiendas. Decide según quién la usa y dónde, qué funciones necesitas y cuánto mantenimiento puedes asumir.
 date: 2026-04-22
 category: apps
 product: custom-apps

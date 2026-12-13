@@ -2,6 +2,7 @@
 id: voz-reservas
 title: Reservas y citas por teléfono con IA: cómo prepararlo según tu negocio
 description: Qué necesita un agente de voz para gestionar reservas y citas en una clínica, un taller o un restaurante, y cómo diseñar la conversación para evitar errores.
+summary: En cualquier negocio, el agente necesita acceso a la agenda real, reglas de duración y márgenes, pocos datos que pedir, confirmación en voz alta y por mensaje, y criterios para pasar a una persona. En clínicas importa el tipo de cita y el profesional; en talleres, la matrícula y la carga de trabajo; y en restaurantes, comensales, turnos y capacidad real.
 date: 2026-09-08
 category: automation
 product: voice-agent

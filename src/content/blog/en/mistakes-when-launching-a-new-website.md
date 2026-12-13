@@ -2,6 +2,7 @@
 id: web-errores-lanzamiento
 title: Mistakes when launching a new website and how to measure results
 description: The most common slip-ups when publishing a new website, a launch-day checklist and the indicators worth reviewing to find out whether your website is delivering results.
+summary: The usual launch mistakes are untested forms, missing redirects, checking only on a computer, no SSL certificate, placeholder text, no measurement and assuming the site is finished. On launch day, test every form, check Android, iPhone and computer, confirm redirects, then review requests, search visits, speed and most-visited pages every month.
 date: 2026-02-21
 category: web
 product: custom-website

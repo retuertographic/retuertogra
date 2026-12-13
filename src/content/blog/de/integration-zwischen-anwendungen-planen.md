@@ -2,6 +2,7 @@
 id: integraciones-paso-a-paso
 title: Eine Integration zwischen Anwendungen Schritt für Schritt planen
 description: Ein einfacher Leitfaden, wie Sie den ersten Ablauf zum Verbinden auswählen, beschreiben, was passieren soll, und alles Nötige zusammentragen, bevor Sie Ihre Tools integrieren.
+summary: Wählen Sie zum Start einen einzigen Ablauf, beschreiben Sie, wie er heute läuft, und formulieren Sie die Regel als Wenn-dann-Satz. Listen Sie die beteiligten Tools mit Zugängen auf, legen Sie fest, welche Daten übertragen werden und was bei einem Fehler passiert. Testen Sie mit echten Fällen und dokumentieren Sie das Ergebnis schriftlich.
 date: 2026-04-13
 category: automation
 product: system-integrations

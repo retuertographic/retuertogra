@@ -2,6 +2,7 @@
 id: chatbot-whatsapp
 title: "WhatsApp-Chatbot für Ihr Unternehmen: was er kann und was nicht"
 description: Was ein mit dem CRM verbundener WhatsApp-Chatbot löst, welche Aufgaben besser bei einem Menschen bleiben und wie Sie ihn einführen, ohne den persönlichen Kontakt zu verlieren.
+summary: Ein WhatsApp-Chatbot beantwortet häufige Fragen sofort, erfasst die Angaben einer Anfrage, ordnet Gespräche ein, antwortet außerhalb der Geschäftszeiten und übergibt bei Bedarf an einen Menschen. Heikle Reklamationen, Preisverhandlungen und ungewöhnliche Fälle sollten beim Team bleiben. Mit einem CRM verbunden, geht keine Anfrage verloren.
 date: 2026-10-27
 category: automation
 product: whatsapp-chatbot

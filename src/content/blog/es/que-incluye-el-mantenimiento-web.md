@@ -2,6 +2,7 @@
 id: mantenimiento-web
 title: Qué incluye el mantenimiento web y por qué no conviene olvidarlo
 description: Actualizaciones, copias de seguridad, seguridad y formularios: las tareas que mantienen una web sana, qué pasa cuando se abandonan y cada cuánto revisar cada cosa.
+summary: El mantenimiento web incluye actualizaciones de seguridad del CMS, el tema y los plugins, copias de seguridad fuera del servidor, revisión de formularios, corrección de errores, monitorización y contenidos al día. Si se abandona, la web se vuelve lenta, aparecen avisos de seguridad y un fallo sin copia reciente puede costar más que años de mantenimiento.
 date: 2026-10-06
 category: maintenance
 product: web-maintenance

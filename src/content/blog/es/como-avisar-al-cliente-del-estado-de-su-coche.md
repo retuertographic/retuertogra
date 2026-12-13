@@ -2,6 +2,7 @@
 id: taller-comunicacion-cliente
 title: Cómo avisar al cliente del estado de su coche sin colapsar el teléfono
 description: Qué avisos espera el cliente de un taller, en qué momentos enviarlos y cómo organizar entregas, recogidas y vehículos de cortesía para que el teléfono deje de sonar sin parar.
+summary: Avisa al cliente en los cinco momentos que le importan: recepción confirmada, presupuesto listo, reparación en marcha, imprevisto o ampliación y coche listo para entregar. Redacta mensajes breves, con fecha y sin tecnicismos, desde una cuenta de empresa, y organiza franjas de entrega y vehículos de cortesía para que el teléfono deje de sonar.
 date: 2026-03-26
 category: apps
 product: bodyshop-app

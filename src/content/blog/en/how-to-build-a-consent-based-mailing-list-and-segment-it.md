@@ -2,6 +2,7 @@
 id: email-lista
 title: How to build a consent-based mailing list and segment it
 description: A step-by-step guide to gaining subscribers lawfully, asking for consent properly, organising your database into segments and keeping it clean over time.
+summary: Give people a clear reason to subscribe, ask for consent with an unticked box and clear wording, keep a record of each sign-up and ideally use double opt-in. Make unsubscribing easy, ask only for the data you need, segment by language, contact type, interests or activity, and remove bouncing or long-inactive addresses to keep the list clean.
 date: 2026-04-04
 category: marketing
 product: email-marketing

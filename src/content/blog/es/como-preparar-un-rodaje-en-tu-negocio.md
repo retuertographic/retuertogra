@@ -2,6 +2,7 @@
 id: video-preparar-rodaje
 title: "Cómo preparar un rodaje en tu negocio: lista de comprobación"
 description: Qué decidir antes de grabar un vídeo en tus instalaciones, cómo preparar el espacio y a las personas que salen, y qué revisar el día del rodaje para aprovechar al máximo la jornada.
+summary: Antes del rodaje, fija el objetivo, piensa dónde se verá el vídeo, escribe una lista de planos y prepara cuatro o cinco preguntas para las entrevistas. Ordena el espacio, aprovecha la mejor luz y evita ruidos, decide quién sale y pide su autorización, y ten el día del rodaje a alguien del equipo que conozca el negocio y resuelva dudas.
 date: 2026-04-01
 category: marketing
 product: video-production

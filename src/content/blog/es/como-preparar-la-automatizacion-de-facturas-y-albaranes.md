@@ -2,6 +2,7 @@
 id: facturas-preparar
 title: Cómo preparar la automatización de facturas y albaranes
 description: Los pasos para dejar listos tus documentos, tus hojas de cálculo y tus reglas de revisión antes de automatizar la lectura de facturas y albaranes.
+summary: Reúne una muestra de facturas y albaranes reales, incluidos los problemáticos, decide qué datos necesitas y define el destino y su formato, ya sea Excel, CSV o tu programa de gestión. Fija un único punto de entrada, establece reglas de revisión con un responsable, prueba con unas semanas de documentos reales y limita el acceso a los datos.
 date: 2026-04-28
 category: automation
 product: invoice-automation

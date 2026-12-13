@@ -2,6 +2,7 @@
 id: videoguia-preparar-contenidos
 title: So bereiten Sie Videos und Routen für einen digitalen Reiseführer vor
 description: Schritt für Schritt Orte auswählen, kurze Videos drehen, Ortsprofile schreiben und Inhalte übersetzen, bevor Sie einen geolokalisierten Reiseführer veröffentlichen.
+summary: Wählen Sie die Orte sorgfältig aus und gruppieren Sie sie nach Routen oder Art, mit genauem Standort und Zugang. Drehen Sie kurze, mobiltaugliche Videos mit Untertiteln, schreiben Sie Ortsprofile mit praktischen Angaben und lassen Sie Übersetzungen von einem Menschen prüfen. Gehen Sie vor der Veröffentlichung mindestens eine Route vor Ort ab.
 date: 2026-04-19
 category: geo
 product: video-guide

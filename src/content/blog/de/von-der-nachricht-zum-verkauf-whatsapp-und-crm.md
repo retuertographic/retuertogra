@@ -2,6 +2,7 @@
 id: chatbot-crm
 title: "Von der Nachricht zum Verkauf: so geht keine WhatsApp-Anfrage verloren"
 description: Was mit einer WhatsApp-Anfrage nach der ersten Antwort geschieht, wie Sie sie in einem CRM organisieren und wie Sie nachfassen, damit daraus ein Kunde wird.
+summary: Behandeln Sie jede WhatsApp-Anfrage als Beginn eines Prozesses und erfassen Sie sie in einem CRM, das mit WhatsApp Business verbunden ist. Dort sehen Sie alle Gespräche, weisen sie zu, markieren den Stand und planen Erinnerungen. Antworten Sie am selben Tag, fassen Sie einige Tage nach einem Angebot nach und notieren Sie bei Absagen den Grund.
 date: 2026-08-04
 category: automation
 product: whatsapp-chatbot

@@ -2,6 +2,7 @@
 id: videoguia-que-es
 title: "Guía de vídeos geolocalizada: qué es y cuándo tiene sentido"
 description: Qué es una guía digital que une vídeos, lugares y mapa, qué problema resuelve en turismo y en qué casos le compensa a un ayuntamiento, un museo o una empresa turística.
+summary: Una guía de vídeos geolocalizada se consulta desde el móvil y une vídeos, lugares e información útil sobre un mapa interactivo, con rutas, varios idiomas y un panel de administración. Tiene sentido para ayuntamientos, espacios naturales, museos y empresas turísticas con varios puntos repartidos por un territorio; con uno o dos lugares suele bastar una buena web.
 date: 2026-06-18
 category: geo
 product: video-guide

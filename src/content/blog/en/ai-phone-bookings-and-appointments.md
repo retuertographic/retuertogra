@@ -2,6 +2,7 @@
 id: voz-reservas
 title: "Phone bookings and appointments with AI: how to set it up for your business"
 description: What a voice agent needs to handle bookings and appointments in a clinic, a garage or a restaurant, and how to design the conversation to avoid mistakes.
+summary: To set up AI phone bookings, connect the voice agent to your real diary, define clear rules for service length, gaps and notice, ask only for essential details and have it confirm the day, time and service out loud. Plan when it hands over to a person, adapt it to your sector and run test calls with your team before opening it to customers.
 date: 2026-09-08
 category: automation
 product: voice-agent

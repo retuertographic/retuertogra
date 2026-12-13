@@ -2,6 +2,7 @@
 id: geo-contenidos
 title: How to write content that artificial intelligence can cite
 description: Practical GEO guidelines for writing service pages, FAQs and articles that AI assistants can understand and use in their answers.
+summary: To get cited by AI assistants, open each page and section with a direct answer, keep one topic per page, use descriptive headings, lists, tables and short paragraphs, and give specific, verifiable facts. Make clear who you are, write genuine FAQs and keep technical SEO, Core Web Vitals and responsive design in good shape, then check regularly whether assistants mention you.
 date: 2026-07-21
 category: marketing
 product: seo-geo-llmo

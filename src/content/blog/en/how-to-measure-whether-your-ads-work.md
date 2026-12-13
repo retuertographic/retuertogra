@@ -2,6 +2,7 @@
 id: campanas-medir-resultados
 title: "How to measure whether your digital ads work: key data and mistakes that make each customer cost more"
 description: Which figures to check to know whether your Google, Meta, TikTok or LinkedIn campaigns bring in customers, how to work out whether they pay off and which common mistakes push up the cost of each sale.
+summary: Track impressions, clicks, conversions, cost per conversion and closed sales, then compare what the real customers from a campaign bring in with everything you invested. Costs rise when conversions aren't tracked, traffic goes to the home page, targeting is too broad, one ad covers the whole journey, campaigns change daily, replies are late or creatives go stale.
 date: 2026-05-01
 category: marketing
 product: ad-campaigns

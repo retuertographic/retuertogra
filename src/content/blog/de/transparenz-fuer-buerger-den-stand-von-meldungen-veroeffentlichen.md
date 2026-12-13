@@ -2,6 +2,7 @@
 id: incidencias-transparencia
 title: "Transparenz für Bürger: den Stand von Meldungen veröffentlichen"
 description: Warum es sich lohnt, Meldungen und durchgeführte Maßnahmen öffentlich zu zeigen, was Sie veröffentlichen sollten und was nicht, und wie Neuigkeiten die Kommunikation mit den Bürgern verbessern.
+summary: Wer den Stand von Meldungen und die durchgeführten Maßnahmen veröffentlicht, reduziert Doppelmeldungen und Nachfragen am Telefon und stärkt das Vertrauen der Bürger. Zeigen Sie Kategorie, Ort, Status und eine kurze Zusammenfassung der Maßnahme, aber keine Kontaktdaten der meldenden Person, keine erkennbaren Personen und keine internen Kommentare.
 date: 2026-02-24
 category: apps
 product: citizen-incidents

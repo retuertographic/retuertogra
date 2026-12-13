@@ -2,6 +2,7 @@
 id: voz-llamadas-perdidas
 title: "Missed calls: how to find out how many you have and what they cost you"
 description: A simple method for measuring the calls your business doesn't answer, estimating the opportunities lost and deciding whether a voice agent is worth it.
+summary: Get two or three weeks of call logs from your provider or phones, group the unanswered calls by time of day and estimate what share were opportunities from a sample of answered calls. Multiply by your usual conversion rate and average sale value to put a value on the loss, then decide between reorganising shifts or a voice agent and measure again.
 date: 2026-07-28
 category: automation
 product: voice-agent

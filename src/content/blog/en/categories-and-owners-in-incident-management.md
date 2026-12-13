@@ -2,6 +2,7 @@
 id: incidencias-categorias
 title: "Categories and owners: how to organise incident management"
 description: A step-by-step guide to defining categories, owners and statuses for citizen incident reports, so each report reaches the person who should resolve it and nothing is forgotten.
+summary: Start with a few clearly named categories, such as street lighting or roads, and give each one a main owner and a deputy. Agree what each status means, log every change and notify the resident, prepare template replies for frequent cases and review every month which categories collect the most reports and take longest to resolve.
 date: 2026-04-25
 category: apps
 product: citizen-incidents

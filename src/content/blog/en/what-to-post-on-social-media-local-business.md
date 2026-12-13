@@ -2,6 +2,7 @@
 id: redes-que-publicar
 title: What to post on a local business's social media
 description: Content ideas for the social media of a shop, restaurant or service business, and how to adapt each post for Instagram, Facebook, TikTok, YouTube, LinkedIn and Google.
+summary: A local business can post its product or service up close, its processes, its team, answers to frequent questions, customer reviews, news and seasons, and its surroundings. Adapt each piece to the network, choose only the ones your customers use, open each post with what matters, include a specific call to action and keep visuals consistent with your brand.
 date: 2026-04-16
 category: marketing
 product: social-content

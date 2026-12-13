@@ -2,6 +2,7 @@
 id: redes-que-publicar
 title: Qué publicar en las redes sociales de un negocio local
 description: Ideas de contenido para las redes de un comercio, restaurante o empresa de servicios, y cómo adaptar cada publicación a Instagram, Facebook, TikTok, YouTube, LinkedIn y Google.
+summary: Publica tu producto o servicio de cerca, el proceso de trabajo, el equipo, respuestas a preguntas frecuentes, opiniones de clientes con su permiso, novedades y tu entorno. Adapta cada pieza a la red y elige solo las que usan tus clientes; empieza el texto por lo importante, incluye una llamada a la acción y mantén la misma imagen de marca.
 date: 2026-04-16
 category: marketing
 product: social-content

@@ -2,6 +2,7 @@
 id: email-lista
 title: Eine E-Mail-Liste mit Einwilligung aufbauen und segmentieren
 description: Schritt für Schritt rechtskonform Abonnenten gewinnen, die Einwilligung richtig einholen, die Kontaktdatenbank in Segmente gliedern und dauerhaft sauber halten.
+summary: Geben Sie Interessierten einen klaren Grund zum Abonnieren und holen Sie die Einwilligung mit einem nicht angekreuzten Kästchen, verständlichem Text und Dokumentation ein, am besten per Double-Opt-in. Fragen Sie nur die nötigen Daten ab, gliedern Sie die Kontakte etwa nach Sprache, Interessen oder Aktivität und entfernen Sie regelmäßig unzustellbare Adressen.
 date: 2026-04-04
 category: marketing
 product: email-marketing

@@ -2,6 +2,7 @@
 id: carta-multidioma
 title: Mehrsprachige Speisekarte für Restaurants in Urlaubsregionen
 description: Wie Sie eine Speisekarte in mehreren Sprachen erstellen, die Urlauber verstehen, welche Sprachen Vorrang haben und wie Sie alle Fassungen gleichzeitig aktuell halten.
+summary: Wählen Sie die Sprachen nach Ihren tatsächlichen Gästen aus, denn drei gut übersetzte Sprachen sind besser als sieben mit Fehlern. Erklären Sie typische Gerichte, statt ihre Namen zu übersetzen, geben Sie die Allergene in allen Sprachen gleich genau an und lassen Sie den Gast seine Sprache wählen. Eine einzige Datenquelle im Kassensystem hält alle Fassungen aktuell.
 date: 2026-07-07
 category: pos
 product: menu-pos-sync

@@ -2,6 +2,7 @@
 id: seo-perfil-google
 title: "Unternehmensprofil bei Google: ein Leitfaden für lokale Unternehmen"
 description: Wie Sie Ihr Unternehmensprofil bei Google vervollständigen und pflegen, um in Suchen in der Nähe und in Google Maps zu erscheinen, und welche Fehler Sichtbarkeit kosten.
+summary: Vervollständigen Sie Ihr Unternehmensprofil bei Google mit dem echten Namen, einer genauen Hauptkategorie sowie Adresse, Telefon und Öffnungszeiten, die überall identisch sind. Eigene Fotos, beschriebene Leistungen, regelmäßige Beiträge und Antworten auf alle Bewertungen machen den Unterschied. Vermeiden Sie doppelte Einträge und veraltete Öffnungszeiten.
 date: 2026-09-01
 category: marketing
 product: seo-geo-llmo

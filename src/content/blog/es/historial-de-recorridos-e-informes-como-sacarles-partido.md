@@ -2,6 +2,7 @@
 id: canarygps-informes
 title: "Historial de recorridos e informes: cómo sacarles partido"
 description: Cómo usar el historial de recorridos, las alertas y los informes de un sistema de localización para planificar rutas, atender mejor a los clientes y decidir con datos.
+summary: Saca partido al historial y a los informes nombrando un responsable que los revise con una frecuencia fija, eligiendo tres o cuatro indicadores y comparando periodos, como temporada alta y baja. Exporta los datos para cruzarlos con la facturación, no acumules informes sin mirarlos ni actives demasiadas alertas, y usa los datos solo para la finalidad comunicada.
 date: 2026-03-20
 category: geo
 product: canarygps

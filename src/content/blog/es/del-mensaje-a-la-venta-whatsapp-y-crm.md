@@ -2,6 +2,7 @@
 id: chatbot-crm
 title: Del mensaje a la venta: cómo no perder ninguna consulta de WhatsApp
 description: Qué ocurre con una consulta de WhatsApp después de responderla, cómo organizarla en un CRM y qué seguimiento hacer para que se convierta en cliente.
+summary: Para no perder consultas de WhatsApp, trata cada conversación como el inicio de un proceso: conéctala a un CRM, asigna un responsable y marca su estado en un embudo de cuatro o cinco etapas. Responde el mismo día, programa un recordatorio pocos días después de enviar el presupuesto y anota el motivo cuando el cliente dice que no.
 date: 2026-08-04
 category: automation
 product: whatsapp-chatbot

@@ -2,6 +2,7 @@
 id: campanas-cuando-invertir
 title: "Digital advertising for small businesses: when it makes sense and where to start"
 description: When it's worth investing in ads on Google, Meta, TikTok or LinkedIn, what you need in place before starting and how to choose the platform that suits your business.
+summary: Advertising makes sense when you have a clear offer, want short-term results, can handle the enquiries and can measure them. Before starting, prepare a destination page, an easy contact method, measurement, a specific goal and a test budget. Choose Google Ads when people already search for you, Meta or TikTok to reach audiences and LinkedIn for businesses, then start small.
 date: 2026-05-16
 category: marketing
 product: ad-campaigns

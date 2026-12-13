@@ -2,6 +2,7 @@
 id: web-errores-lanzamiento
 title: Fehler beim Start einer neuen Website und wie Sie den Erfolg messen
 description: Die häufigsten Fehler bei der Veröffentlichung einer neuen Website, eine Checkliste für den Starttag und die Kennzahlen, an denen Sie erkennen, ob Ihre Website Ergebnisse bringt.
+summary: Typische Fehler beim Start sind ungetestete Formulare, fehlende Weiterleitungen alter Adressen, eine nur am Computer geprüfte Darstellung, Sicherheitswarnungen und fehlende Messwerkzeuge. Messen Sie den Erfolg monatlich an wenigen Kennzahlen wie Anfragen, Besuchen über Suchmaschinen, Geschwindigkeit sowie meistbesuchten Seiten und Ausstiegen.
 date: 2026-02-21
 category: web
 product: custom-website

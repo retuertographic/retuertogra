@@ -2,6 +2,7 @@
 id: email-que-es
 title: "E-Mail-Marketing für kleine Unternehmen: was es ist und wann es sich lohnt"
 description: Was E-Mail-Marketing einem kleinen Unternehmen bringt, welche Versandarten funktionieren, wann es sich lohnt und was Sie vor der ersten Kampagne brauchen.
+summary: E-Mail-Marketing nutzt den direkten Draht zu Menschen, die Ihnen ihre Adresse mit Einwilligung gegeben haben, für Newsletter, Aktionen und automatische Nachrichten. Es lohnt sich besonders für Unternehmen mit wiederkehrenden Kunden oder saisonalem Geschäft. Sie brauchen eine Liste mit Einwilligung, ein Ziel pro Kampagne und ein für das Smartphone lesbares Design.
 date: 2026-05-19
 category: marketing
 product: email-marketing

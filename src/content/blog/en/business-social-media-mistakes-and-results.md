@@ -2,6 +2,7 @@
 id: redes-errores-medir
 title: "Business social media: common mistakes and how to measure results"
 description: The most common mistakes on a business's social media, how to fix them and which figures to review each month to know whether your social presence is delivering results.
+summary: The usual mistakes are posting without a goal, being on too many networks, disappearing for weeks, only talking about yourself, careless visuals, not replying, leaving out a call to action and only looking at likes. Measure reach, engagement, clicks, messages and attributable sales once a month, and compare trends rather than isolated figures.
 date: 2026-02-15
 category: marketing
 product: social-content

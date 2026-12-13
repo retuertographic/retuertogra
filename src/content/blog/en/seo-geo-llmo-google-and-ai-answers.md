@@ -2,6 +2,7 @@
 id: seo-geo-llmo
 title: "SEO, GEO and LLMO: how to appear on Google and in AI answers"
 description: The difference between SEO, GEO and LLMO, why AI assistants are changing the way people search and what a small business can do today to stay visible.
+summary: SEO is the technical and content work to rank in search results, GEO gets AI engines to use and cite your content, and LLMO makes sure language models have correct, consistent information about your business. Start by matching your details everywhere, giving each main service a page, answering real customer questions, asking for reviews and measuring.
 date: 2026-10-13
 category: marketing
 product: seo-geo-llmo

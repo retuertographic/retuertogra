@@ -2,6 +2,7 @@
 id: crm-poner-en-marcha
 title: Ein CRM Schritt für Schritt einführen
 description: Ein praktischer Leitfaden, wie Sie Kontakte, Verkaufsstufen, Benutzer und Kanäle vorbereiten, bevor Sie ein CRM nutzen – ohne dabei Informationen zu verlieren.
+summary: Erfassen Sie zuerst, wo Ihre Kundeninformationen heute liegen, und bereinigen Sie die Kontakte vor dem Import. Legen Sie dann wenige Verkaufsstufen fest, richten Sie Benutzer und Rechte ein, binden Sie E-Mail und Formulare an und vereinbaren Sie einfache Regeln für die Nachverfolgung. Nach zwei Wochen prüfen Sie, was genutzt wird und was fehlt.
 date: 2026-05-13
 category: automation
 product: chat-crm

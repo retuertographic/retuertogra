@@ -2,6 +2,7 @@
 id: carta-qr
 title: "A digital QR code menu: what it should include and common mistakes"
 description: How to design a digital menu that reads well on a mobile, what information it must include and which mistakes make customers ask for the paper menu.
+summary: A good digital menu works like a small mobile website, with clear categories, a name, description and price for every dish, visible allergens, real photos, languages and practical information. Avoid uploading a PDF of the paper menu, showing prices that differ from the POS, listing sold-out dishes or using heavy images, and always keep some printed menus to hand.
 date: 2026-08-18
 category: pos
 product: menu-pos-sync

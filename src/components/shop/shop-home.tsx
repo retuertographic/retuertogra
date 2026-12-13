@@ -9,7 +9,9 @@ import { shopRouteHref } from "@/shop/routes";
 import { categoryCardData, productCardData, solutionGroupsData } from "./card-data";
 import { meetingHref, quoteHref, whatsappHref } from "./links";
 import { priceLine } from "./price";
+import { JsonLd } from "./json-ld";
 import { ShopCatalog } from "./shop-catalog";
+import { itemListJsonLd } from "./structured-data";
 import { btn, card, Container, Eyebrow, PhotoThumb, text, WhatsAppIcon } from "./ui";
 
 /** Floating price cards next to the hero photo. */
@@ -188,6 +190,12 @@ export function ShopHomePage({ locale, beforeCta }: { locale: Locale; beforeCta?
   return (
     <>
       <Hero locale={locale} />
+      <JsonLd
+        data={itemListJsonLd(
+          t.featuredTitle,
+          categories.map((c) => ({ name: categoryCopy[c.id].name, url: shopRouteHref(locale, { type: "category", id: c.id }), image: c.image })),
+        )}
+      />
       <ShopCatalog
         copy={{
           search: ui.search,

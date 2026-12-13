@@ -2,6 +2,7 @@
 id: taller-fotos-presupuestos
 title: "Fotos und Kostenvoranschläge in der Werkstatt: so dokumentieren Sie jede Reparatur"
 description: Ein praktischer Leitfaden, wie Sie Fahrzeuge fotografieren, verständliche Kostenvoranschläge erstellen und die Reparaturhistorie in einer Karosseriewerkstatt geordnet führen.
+summary: Fotografieren Sie jedes Fahrzeug bei der Annahme, während der Reparatur und bei der Übergabe, immer in derselben Reihenfolge und mit sofortiger Zuordnung zum Fahrzeug. Ein guter Kostenvoranschlag beschreibt jede Arbeit getrennt nach Karosserie, Lack und Teilen und bleibt nach der Freigabe mit der Reparatur und der Fahrzeughistorie verknüpft.
 date: 2026-05-10
 category: apps
 product: bodyshop-app

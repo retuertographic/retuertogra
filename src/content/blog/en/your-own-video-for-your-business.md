@@ -2,6 +2,7 @@
 id: video-propio-empresa
 title: "Your own video for your business: what to film and how to use it"
 description: Which kinds of video a small business can film on its own premises, what each one is for and when it's worth investing in a professional shoot.
+summary: A small business can film four main types of video on its premises: interviews, products, spaces and processes, used on the website, social media, campaigns and in sales. A phone is fine for everyday content, but a professional shoot makes sense when you're redoing your website, investing in advertising or want material that represents you for months.
 date: 2026-05-31
 category: marketing
 product: video-production

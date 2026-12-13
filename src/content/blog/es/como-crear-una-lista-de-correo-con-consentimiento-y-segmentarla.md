@@ -2,6 +2,7 @@
 id: email-lista
 title: Cómo crear una lista de correo con consentimiento y segmentarla
 description: Paso a paso para conseguir suscriptores de forma legal, pedir bien el consentimiento, organizar la base de datos por segmentos y mantenerla limpia con el tiempo.
+summary: Da un motivo para suscribirse y pide el consentimiento con una casilla sin marcar y un texto claro, separado de otras condiciones, guardando registro de cada alta; el doble opt-in evita direcciones erróneas. Facilita la baja, pide solo los datos necesarios, segmenta por idioma, tipo de contacto, intereses o actividad y limpia la lista de rebotes.
 date: 2026-04-04
 category: marketing
 product: email-marketing

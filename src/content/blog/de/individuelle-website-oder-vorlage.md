@@ -2,6 +2,7 @@
 id: web-medida-o-plantilla
 title: "Individuelle Website oder Vorlage: was passt zu Ihrem Unternehmen?"
 description: Was eine individuelle Website von einer Vorlagen-Website unterscheidet, wann eine einfache Lösung genügt und wann sich eine auf Ihr Unternehmen zugeschnittene Entwicklung lohnt.
+summary: Eine Vorlage genügt für einen einfachen Auftritt mit selten wechselnden Inhalten und ohne Abläufe wie Reservierungen. Eine individuelle Website lohnt sich, wenn sie verkauft oder Kunden gewinnt, eigene Funktionen braucht, mit anderen Werkzeugen verbunden sein muss oder die Vorlage Sie bereits ausbremst. Dann ist sie mittelfristig meist die vernünftigere Investition.
 date: 2026-06-06
 category: web
 product: custom-website

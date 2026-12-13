@@ -2,6 +2,7 @@
 id: carta-tpv
 title: "Digitale Speisekarte mit dem Kassensystem synchronisieren: ein Preis, alle Kanäle"
 description: Wie Sie verhindern, dass Website, digitale Speisekarte und Kasse Ihres Restaurants unterschiedliche Preise zeigen, welche Vorteile die Synchronisierung bringt und was Sie zum Start brauchen.
+summary: Wenn Sie Ihre Speisekarte mit dem Kassensystem synchronisieren, wird die Kasse zur einzigen Quelle. Sie ändern einen Preis einmal, und er erscheint auf der Website und in der digitalen Karte. So vermeiden Sie Abweichungen zwischen dem, was Gäste sehen und bezahlen, und ausverkaufte Gerichte verschwinden von selbst aus der Karte.
 date: 2026-09-29
 category: pos
 product: menu-pos-sync

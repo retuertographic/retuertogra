@@ -2,6 +2,7 @@
 id: datos-obligaciones-basicas
 title: "Protección de datos para pymes y autónomos: las obligaciones básicas"
 description: Qué exigen el RGPD y la LOPDGDD a un pequeño negocio que trata datos de clientes o empleados, explicado en lenguaje claro y con una lista de comprobación para empezar.
+summary: Si tratas datos de clientes o empleados, el RGPD y la LOPDGDD te obligan aunque seas autónomo: necesitas una base legal para cada uso, informar a las personas, llevar el registro de actividades de tratamiento, firmar contratos con tus encargados, aplicar medidas de seguridad, atender sus derechos en un mes y notificar las brechas a la AEPD en 72 horas.
 date: 2026-05-22
 category: maintenance
 product: data-protection

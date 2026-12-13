@@ -2,6 +2,7 @@
 id: manual-de-marca
 title: Was ein Markenhandbuch für kleine Unternehmen enthalten sollte
 description: Die wesentlichen Teile eines Markenhandbuchs, wie es Ihr Erscheinungsbild auf allen Medien einheitlich hält und wann es sich lohnt.
+summary: Ein Markenhandbuch sollte das Logo mit seinen Varianten, Schutzzone und Mindestgröße, die Unternehmensfarben mit Werten für Bildschirm und Druck, die Schriften, Beispiele für Fehlanwendungen und typische Anwendungen enthalten. Für kleine Unternehmen genügt meist ein klares Dokument mit Bildbeispielen und den Logodateien in den richtigen Formaten.
 date: 2026-09-22
 category: design
 product: brand-identity

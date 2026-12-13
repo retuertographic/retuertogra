@@ -2,6 +2,7 @@
 id: taller-digitalizar
 title: "Karosseriewerkstatt digitalisieren: wo Sie anfangen sollten"
 description: Was sich ändert, wenn eine Karosserie- und Lackierwerkstatt Papier und verstreute Nachrichten hinter sich lässt, was Sie zuerst digitalisieren sollten und wie das ohne Stillstand gelingt.
+summary: Beginnen Sie mit den Fahrzeug- und Kundendaten, danach folgen der Reparaturstatus mit wenigen klaren Stufen, die Fotos sowie Kostenvoranschläge und erledigte Arbeiten. Um den Umstieg ohne Stillstand zu schaffen, starten Sie nur mit neuen Fahrzeugen, benennen eine verantwortliche Person und nutzen Smartphone oder Tablet direkt in der Halle.
 date: 2026-06-24
 category: apps
 product: bodyshop-app

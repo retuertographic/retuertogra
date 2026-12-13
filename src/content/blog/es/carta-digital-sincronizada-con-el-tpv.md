@@ -2,6 +2,7 @@
 id: carta-tpv
 title: Carta digital sincronizada con el TPV: un precio, todos los canales
 description: Cómo evitar que la web, la carta digital y el TPV de tu restaurante muestren precios distintos, qué ventajas tiene sincronizarlos y qué necesitas para empezar.
+summary: Sincronizar la carta con el TPV evita que la web, la carta digital y la caja muestren precios distintos: cambias el precio una vez en el TPV y llega a todos los canales. Para empezar necesitas saber si tu TPV permite exportar productos o conectarse por API, ordenar la carta, tener fotos de calidad y decidir dónde se mostrará.
 date: 2026-09-29
 category: pos
 product: menu-pos-sync

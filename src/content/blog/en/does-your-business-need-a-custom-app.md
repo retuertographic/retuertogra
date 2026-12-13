@@ -2,6 +2,7 @@
 id: apps-cuando-tiene-sentido
 title: Does your business need a custom app? When it makes sense
 description: How to tell whether your company needs its own application or whether an off-the-shelf tool will do, which signs point to it and what to ask yourself before taking the step.
+summary: A custom app makes sense when the same data is typed in several times, nobody knows where a request stands, the team relies on workarounds, each role needs to see different things or work happens away from the office. If a tool on the market already covers your process without changing how you work, that is usually the sensible choice.
 date: 2026-06-21
 category: apps
 product: custom-apps

@@ -2,6 +2,7 @@
 id: videoguia-preparar-contenidos
 title: Cómo preparar vídeos y rutas para una guía turística digital
 description: Paso a paso para elegir los lugares, grabar vídeos cortos, escribir las fichas y traducir los contenidos de una guía turística geolocalizada antes de publicarla.
+summary: Elige pocos lugares bien trabajados y agrúpalos por rutas o por tipo, graba vídeos breves con subtítulos pensados para el móvil y escribe fichas con datos prácticos. Traduce fichas y subtítulos con revisión humana, recorre al menos una ruta sobre el terreno antes de publicar y da a conocer la guía en tu web, tus redes y carteles con código QR.
 date: 2026-04-19
 category: geo
 product: video-guide

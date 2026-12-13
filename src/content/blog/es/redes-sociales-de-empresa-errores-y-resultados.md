@@ -2,6 +2,7 @@
 id: redes-errores-medir
 title: "Redes sociales de empresa: errores frecuentes y cómo medir resultados"
 description: Los errores más habituales en las redes sociales de un negocio, cómo corregirlos y qué datos revisar cada mes para saber si tu presencia en redes está dando resultados.
+summary: Los errores más habituales son publicar sin objetivo, estar en todas las redes a la vez, desaparecer durante semanas, hablar solo de ti, descuidar la imagen, no responder y mirar solo los «me gusta». Revisa una vez al mes alcance, interacción, clics a la web, mensajes y llamadas, y reservas o ventas atribuibles, comparando siempre mes a mes.
 date: 2026-02-15
 category: marketing
 product: social-content

@@ -2,6 +2,7 @@
 id: facturas-ia-que-es
 title: "Reading invoices and delivery notes with AI: what it is and when it pays off"
 description: How automatic reading of invoices and delivery notes with artificial intelligence works, what data it extracts, where it sends it and which businesses it suits.
+summary: AI reads invoices and delivery notes in PDF, photo or scanned form, extracts supplier, dates, amounts, taxes and line items, classifies them and sends the data to spreadsheets or your CRM or ERP, alerting you when a check is needed. It pays off when you receive dozens or hundreds of documents and someone spends set hours typing them up.
 date: 2026-06-12
 category: automation
 product: invoice-automation

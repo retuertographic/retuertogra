@@ -2,6 +2,7 @@
 id: video-propio-empresa
 title: "Vídeo propio para tu empresa: qué grabar y para qué usarlo"
 description: Qué tipos de vídeo puede grabar una pequeña empresa en sus propias instalaciones, para qué sirve cada uno y cuándo merece la pena invertir en un rodaje profesional.
+summary: Una pequeña empresa puede grabar entrevistas, productos, espacios y procesos, y usarlos en su web, en redes, en campañas y en ventas. El móvil sirve para el día a día, pero un rodaje profesional compensa si vas a renovar la web, invertir en publicidad, mostrar lo que no se ve en una foto o conseguir material para meses.
 date: 2026-05-31
 category: marketing
 product: video-production

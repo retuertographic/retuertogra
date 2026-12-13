@@ -15,10 +15,11 @@ import { shopCopy } from "@/shop/i18n";
 import { shopRouteHref } from "@/shop/routes";
 import { Breadcrumbs } from "@/components/shop/breadcrumbs";
 import { JsonLd } from "@/components/shop/json-ld";
-import { orgRef, previewImage } from "@/components/shop/structured-data";
+import { authorRef, itemListJsonLd, orgRef, previewImage } from "@/components/shop/structured-data";
 import { ShopCta } from "@/components/shop/shop-home";
 import { ContactShareBlock } from "@/components/contact/contact-share-block";
 import { card, Container, Eyebrow, PhotoThumb, text } from "@/components/shop/ui";
+import { photoAlt } from "@/content/image-alts";
 
 const absolute = (href: string) => (href.startsWith("http") ? href : `${SITE_ORIGIN}${href}`);
 
@@ -132,6 +133,12 @@ export function CasesIndexPage({ locale }: { locale: Locale }) {
         </Container>
       </section>
       <ShopCta locale={locale} />
+      <JsonLd
+        data={itemListJsonLd(
+          ui.title,
+          cases.map((x) => ({ name: `${casesCopy[locale].cases[x.id].client}: ${casesCopy[locale].cases[x.id].title}`, url: casesHref(locale, x.id), image: x.image })),
+        )}
+      />
     </>
   );
 }
@@ -178,7 +185,7 @@ export function CasePage({ locale, id }: { locale: Locale; id: string }) {
               )}
             </div>
             <div className="relative aspect-[4/3] overflow-hidden rounded-[24px]">
-              <Image src={cs.image} alt="" fill priority sizes="(min-width: 1025px) 480px, 100vw" className="object-cover" />
+              <Image src={cs.image} alt={photoAlt(cs.image, locale)} fill priority sizes="(min-width: 1025px) 480px, 100vw" className="object-cover" />
             </div>
           </div>
           {c.metrics && c.metrics.length > 0 && (
@@ -255,8 +262,16 @@ export function CasePage({ locale, id }: { locale: Locale; id: string }) {
           inLanguage: locale,
           mainEntityOfPage: absolute(casesHref(locale, id)),
           image: absolute(cs.image),
-          author: orgRef,
+          articleSection: industryName,
+          author: authorRef(locale),
           publisher: orgRef,
+          about: { "@type": "Organization", name: c.client, ...(cs.url && { url: cs.url }) },
+          mentions: cs.products.map((pid) => ({
+            "@type": "Service",
+            name: productCopy[pid].name,
+            url: absolute(shopRouteHref(locale, { type: "product", id: pid })),
+            provider: orgRef,
+          })),
         }}
       />
     </>

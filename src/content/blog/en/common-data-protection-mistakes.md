@@ -2,6 +2,7 @@
 id: datos-errores-frecuentes
 title: Common data protection mistakes on your website and in your business
 description: The most common slip-ups with personal data in small businesses, from forms and cookies to email and WhatsApp, and how to put them right with simple steps.
+summary: The most common slip-ups are forms without processing information, pre-ticked boxes, cookies without consent, copied legal notices, bulk emails with visible addresses, customer WhatsApp groups, shared passwords, suppliers without a processor agreement and keeping data forever. A quick review of forms, cookie banner, suppliers and access fixes most of them.
 date: 2026-03-23
 category: maintenance
 product: data-protection

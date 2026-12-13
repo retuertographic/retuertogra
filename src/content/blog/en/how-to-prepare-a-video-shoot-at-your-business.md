@@ -2,6 +2,7 @@
 id: video-preparar-rodaje
 title: "How to prepare a video shoot at your business: a checklist"
 description: What to decide before filming on your premises, how to prepare the space and the people on camera, and what to check on the day so you get the most out of the shoot.
+summary: Before filming, set the goal, think about where the video will be seen, write a shot list, prepare open interview questions and gather your brand material. Tidy the space, plan for light and noise, decide who appears and get everyone's permission. On the day, have someone from the team on hand, products ready and time for each interview.
 date: 2026-04-01
 category: marketing
 product: video-production

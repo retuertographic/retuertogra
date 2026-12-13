@@ -2,6 +2,7 @@
 id: redes-calendario-editorial
 title: "Redaktionskalender für Social Media: so planen Sie einen Monat Inhalte"
 description: Wie Sie die Beiträge Ihres Unternehmens in einem einfachen Redaktionskalender organisieren, welche Themen dazugehören, wie oft Sie posten und wie Ihnen die Ideen nicht ausgehen.
+summary: Legen Sie zwei oder drei Ziele und vier oder fünf feste Themen fest, markieren Sie wichtige Termine und wählen Sie eine Frequenz, die Sie durchhalten. Verteilen Sie die Themen auf die Wochen, ordnen Sie jedem Beitrag Datum, Netzwerk, Format und zuständige Person zu und bereiten Sie das Material einige Tage im Voraus vor. Lassen Sie Lücken für Unvorhergesehenes.
 date: 2026-06-15
 category: marketing
 product: social-content

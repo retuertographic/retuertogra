@@ -2,6 +2,7 @@
 id: taller-comunicacion-cliente
 title: How to update customers on their car's status without jamming the phone
 description: Which updates body shop customers expect, when to send them and how to organise deliveries, pick-ups and courtesy vehicles so the phone stops ringing non-stop.
+summary: Send short, specific updates at five key moments: intake confirmed, quote ready, repair under way, a surprise that needs a decision and ready for collection. Use a business account rather than a personal phone, book delivery slots that don't overlap, record courtesy vehicles, and automate notifications as the repair status is updated.
 date: 2026-03-26
 category: apps
 product: bodyshop-app

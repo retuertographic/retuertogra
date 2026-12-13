@@ -2,6 +2,7 @@
 id: oidococina-fotos-redes
 title: "Fotos, Videos und soziale Medien: gastronomische Inhalte geordnet veröffentlichen"
 description: Wie Sie Fotos und Videos eines Gastronomieprojekts verwalten, welche Fehler Sie beim Teilen in sozialen Medien vermeiden sollten und wie Sie messen, welche Inhalte wirken.
+summary: Ordnen Sie Fotos und Videos an einem einzigen Ort, ordnen Sie sie dem jeweiligen Rezept oder Produkt zu und geben Sie ihnen aussagekräftige Namen. Veröffentlichen Sie zuerst die vollständige Karte auf der Website, passen Sie das Material dann für jedes Netzwerk an und verlinken Sie immer zurück. Prüfen Sie monatlich, welche Inhalte Aufrufe und Anfragen bringen.
 date: 2026-03-11
 category: apps
 product: oidococina

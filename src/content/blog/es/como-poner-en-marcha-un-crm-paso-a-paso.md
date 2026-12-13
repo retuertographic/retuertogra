@@ -2,6 +2,7 @@
 id: crm-poner-en-marcha
 title: Cómo poner en marcha un CRM paso a paso
 description: Una guía práctica para preparar contactos, etapas de venta, usuarios y canales antes de empezar a usar un CRM, sin perder información por el camino.
+summary: Antes de usar un CRM, haz inventario de dónde está tu información, limpia los contactos antes de importarlos y define un embudo sencillo, de unas cinco etapas. Después configura usuarios y permisos, conecta el correo y los formularios, crea reglas de seguimiento, como responder cada consulta el mismo día, y revisa con el equipo a las dos semanas.
 date: 2026-05-13
 category: automation
 product: chat-crm

@@ -2,6 +2,7 @@
 id: apps-web-movil-pwa
 title: "Web app, mobile app or PWA: which to choose for your business"
 description: The practical differences between a web application, a mobile app and a PWA, explained without jargon, with a comparison table and criteria to decide which suits your project.
+summary: A web app runs in the browser with nothing to install and suits dashboards and office tools. A mobile app is installed from the stores and suits intensive daily use of the phone's features. A PWA opens in the browser but can be added to the home screen and send notifications. Choose based on who uses it, where, which features you need and how much maintenance you can take on.
 date: 2026-04-22
 category: apps
 product: custom-apps

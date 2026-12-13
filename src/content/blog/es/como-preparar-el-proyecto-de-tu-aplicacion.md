@@ -2,6 +2,7 @@
 id: apps-preparar-proyecto
 title: Cómo preparar el proyecto de tu aplicación, del prototipo a la publicación
 description: Los pasos para preparar una aplicación a medida, desde definir el proceso hasta publicarla, junto con los errores más habituales y cómo medir si está dando resultado.
+summary: Prepara tu aplicación describiendo el proceso actual, eligiendo un objetivo principal, identificando los perfiles de usuario y reuniendo los datos y sistemas existentes. Valida un prototipo con quienes la usarán, desarrolla una primera versión acotada y pruébala con usuarios reales; después mide tiempos, errores y uso real al mes y a los tres meses.
 date: 2026-03-08
 category: apps
 product: custom-apps

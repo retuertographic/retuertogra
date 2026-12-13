@@ -2,6 +2,7 @@
 id: mantenimiento-senales
 title: Seven signs your website needs urgent maintenance
 description: The most common symptoms of a neglected website, what usually lies behind each one and what to check first to avoid bigger problems.
+summary: The seven warning signs are slow loading, form messages that stop arriving, browser security warnings, months without updates, a broken mobile layout, out-of-date content and not knowing when the last backup was made. If you spot several, start with a full backup, then apply security updates, check forms and the certificate, and finally fix speed and content.
 date: 2026-07-14
 category: maintenance
 product: web-maintenance

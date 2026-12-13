@@ -2,6 +2,7 @@
 id: voz-reservas
 title: "Reservierungen und Termine per Telefon mit KI: so bereiten Sie es für Ihr Unternehmen vor"
 description: Was ein Sprachagent braucht, um Reservierungen und Termine in einer Praxis, einer Werkstatt oder einem Restaurant zu verwalten, und wie Sie das Gespräch gestalten, um Fehler zu vermeiden.
+summary: Ein Sprachagent braucht Zugriff auf Ihren echten Kalender, klare Regeln zu Dauer, Puffern und gesperrten Tagen sowie eine kurze Liste der abgefragten Angaben. Er sollte jeden Termin laut bestätigen und festlegen, wann er an einen Menschen übergibt. Testen Sie das Gespräch vor dem Start mit Ihrem Team, indem Sie typische Kunden nachahmen.
 date: 2026-09-08
 category: automation
 product: voice-agent

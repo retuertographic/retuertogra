@@ -2,6 +2,7 @@
 id: crm-cuando-lo-necesitas
 title: When does your business need a chat CRM?
 description: What a chat CRM is, how it differs from keeping customers on your phone or in a spreadsheet, and the signs that tell you it's time to start using one.
+summary: A chat CRM gathers messages from different channels into one inbox linked to each contact's history, with a pipeline, reminders and user permissions. You need one when you lose the thread with customers, several people handle enquiries, quotes are left hanging, the spreadsheet is always out of date or you can't say how many enquiries ended in a sale.
 date: 2026-06-27
 category: automation
 product: chat-crm

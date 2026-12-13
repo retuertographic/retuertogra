@@ -2,6 +2,7 @@
 id: datos-errores-frecuentes
 title: Häufige Datenschutzfehler auf Ihrer Website und im Betrieb
 description: Die häufigsten Versäumnisse im Umgang mit personenbezogenen Daten in kleinen Unternehmen – von Formularen und Cookies bis zu E-Mail und WhatsApp – und wie Sie sie mit einfachen Schritten beheben.
+summary: Die häufigsten Fehler sind Formulare ohne Hinweise zur Verarbeitung, vorangekreuzte Einwilligungsfelder, Cookies ohne Einwilligung, Sammel-E-Mails mit sichtbaren Empfängern, WhatsApp-Gruppen mit Kunden, geteilte Passwörter und Dienstleister ohne Vertrag. Die meisten lassen sich mit einer kurzen Prüfung von Formularen, Cookie-Hinweis, Verträgen und Zugriffsrechten beheben.
 date: 2026-03-23
 category: maintenance
 product: data-protection

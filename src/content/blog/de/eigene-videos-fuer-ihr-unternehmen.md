@@ -2,6 +2,7 @@
 id: video-propio-empresa
 title: "Eigene Videos für Ihr Unternehmen: was Sie filmen und wofür Sie es nutzen"
 description: Welche Arten von Videos ein kleines Unternehmen in den eigenen Räumen drehen kann, wofür sich jede eignet und wann sich eine professionelle Produktion lohnt.
+summary: Ein kleines Unternehmen kann vor Ort vier Arten von Videos drehen, nämlich Interviews, Produkte, Räume und Abläufe. Sie eignen sich für Website, soziale Medien, Kampagnen und Vertrieb. Für den Alltag genügt das Smartphone, eine professionelle Produktion lohnt sich aber, wenn das Video Ihr Unternehmen länger repräsentieren soll oder Sie in Werbung investieren.
 date: 2026-05-31
 category: marketing
 product: video-production

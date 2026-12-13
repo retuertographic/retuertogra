@@ -2,6 +2,7 @@
 id: facturas-ia-que-es
 title: "Leer facturas y albaranes con IA: qué es y cuándo compensa"
 description: Cómo funciona la lectura automática de facturas y albaranes con inteligencia artificial, qué datos extrae, adónde los envía y en qué negocios merece la pena.
+summary: La IA lee facturas y albaranes en PDF, foto o papel escaneado, extrae proveedor, fechas, importes, impuestos y líneas, y vuelca los datos en Excel, CSV o tu CRM o ERP, avisándote cuando un documento necesita revisión. Compensa si recibes decenas o cientos de documentos, alguien dedica horas a transcribirlos y los errores descuadran la contabilidad o el stock.
 date: 2026-06-12
 category: automation
 product: invoice-automation

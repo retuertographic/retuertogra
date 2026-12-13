@@ -2,6 +2,7 @@
 id: chatbot-respuestas
 title: Automatische WhatsApp-Antworten, die nicht nach Roboter klingen
 description: Wie Sie die Nachrichten eines WhatsApp-Chatbots so formulieren, dass sie freundlich, hilfreich und im Ton Ihres Unternehmens wirken, mit Beispielen und Fehlern, die Sie vermeiden sollten.
+summary: Sammeln Sie zuerst die echten Fragen Ihrer Kunden und schreiben Sie dann kurze Nachrichten mit höchstens zwei oder drei Sätzen, nur einer Frage pro Nachricht und wenigen klaren Optionen. Verwenden Sie den Ton Ihres Unternehmens, stellen Sie den Bot ehrlich vor und sehen Sie immer einen Weg zu einem Menschen vor, etwa wenn er zweimal etwas nicht versteht.
 date: 2026-09-15
 category: automation
 product: whatsapp-chatbot

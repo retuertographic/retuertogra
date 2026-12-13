@@ -2,6 +2,7 @@
 id: web-preparar-proyecto
 title: Ihr neues Website-Projekt Schritt für Schritt vorbereiten
 description: Was Sie entscheiden und zusammenstellen sollten, bevor Sie eine neue Website beauftragen oder die bestehende erneuern – mit Checkliste, damit das Projekt zügig und ohne Überraschungen läuft.
+summary: Legen Sie vor dem Start das Hauptziel der Website fest, klären Sie Zielgruppe, Sprachen und Geräte und erfassen Sie, welche Seiten, Funktionen und Zugänge bereits vorhanden sind. Stellen Sie Texte, eigene Fotos und Logo rechtzeitig zusammen, trennen Sie unverzichtbare von optionalen Funktionen und planen Sie Weiterleitungen der alten Adressen ein.
 date: 2026-05-07
 category: web
 product: custom-website

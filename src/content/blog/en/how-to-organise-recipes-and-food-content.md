@@ -2,6 +2,7 @@
 id: oidococina-organizar-contenidos
 title: How to organise recipes and food content without losing control
 description: What to do when the recipes, products and photos of a food project grow faster than your way of organising them, and how to build a structure that lasts.
+summary: Take stock of what you publish, define a few clear categories, give each ingredient a single name and decide which fields every recipe or product card has. Link each photo and video to its card, split who publishes and who reviews, and test the structure first with your ten most visited recipes or products before migrating the rest.
 date: 2026-05-25
 category: apps
 product: oidococina

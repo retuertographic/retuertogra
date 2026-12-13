@@ -2,6 +2,7 @@
 id: incidencias-transparencia
 title: "Transparencia con los vecinos: cómo publicar el estado de las incidencias"
 description: Por qué conviene mostrar públicamente las incidencias y las actuaciones realizadas, qué información publicar y cuál no, y cómo usar las noticias para mejorar la comunicación con la ciudadanía.
+summary: Publica la categoría, la ubicación, el estado y un resumen de lo hecho en cada incidencia, mejor sobre un mapa que funcione en el móvil, pero nunca los datos de quien avisa, fotos con personas o matrículas reconocibles ni comentarios internos. Mantenlo actualizado, explica los descartes, escribe como hablarías con un vecino y avisa al cerrar cada incidencia.
 date: 2026-02-24
 category: apps
 product: citizen-incidents

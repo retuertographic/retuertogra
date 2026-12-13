@@ -2,6 +2,7 @@
 id: datos-obligaciones-basicas
 title: "Data protection for small businesses and freelancers: the basic obligations"
 description: What the GDPR and Spain's LOPDGDD require of a small business that handles customer or employee data, explained in plain language with a checklist to get started.
+summary: Any business or freelancer handling personal data must comply with the GDPR and, in Spain, the LOPDGDD, whatever its size. The basics are having a legal basis, informing people, keeping a record of processing activities, signing contracts with processors, applying security measures, answering rights requests within one month and reporting breaches to the AEPD within 72 hours.
 date: 2026-05-22
 category: maintenance
 product: data-protection

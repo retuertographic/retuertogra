@@ -2,6 +2,7 @@
 id: videoguia-errores
 title: "Guías turísticas digitales: errores frecuentes y cómo medir resultados"
 description: Los fallos más habituales al lanzar una guía turística con mapa y vídeos, cómo evitarlos y qué indicadores mirar para saber si los visitantes la usan de verdad.
+summary: Los fallos más habituales son pensar en el ordenador y no en el móvil, vídeos demasiado largos, un solo idioma, ubicaciones imprecisas, falta de información práctica, no tener responsable y no darla a conocer. Para medir resultados, fija un objetivo y revisa cada mes visitas, lugares consultados, reproducciones, idiomas y clics en servicios, junto con opiniones de visitantes.
 date: 2026-02-18
 category: geo
 product: video-guide

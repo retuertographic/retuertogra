@@ -2,6 +2,7 @@
 id: campanas-preparar-campana
 title: Werbekampagne Schritt für Schritt vorbereiten
 description: Die Schritte zu einer durchdachten Anzeigenkampagne, vom Ziel und der Zielgruppe über Botschaft, Anzeigen und Landingpage bis zur Messung, bevor Sie den ersten Euro ausgeben.
+summary: Legen Sie ein einziges Ziel fest, beschreiben Sie Ihre Zielgruppe und bereiten Sie ein Angebot mit klarer Botschaft und direkter Handlungsaufforderung vor. Gestalten Sie die Anzeigen passend zur Marke und für jedes Format, leiten Sie auf eine passende Landingpage und richten Sie die Messung ein. Starten Sie mit einem Testbudget und passen Sie regelmäßig an.
 date: 2026-03-17
 category: marketing
 product: ad-campaigns

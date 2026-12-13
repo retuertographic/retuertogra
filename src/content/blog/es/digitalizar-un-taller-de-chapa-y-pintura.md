@@ -2,6 +2,7 @@
 id: taller-digitalizar
 title: "Digitalizar un taller de chapa y pintura: por dónde empezar"
 description: Qué cambia cuando un taller de chapa y pintura deja el papel y los mensajes sueltos, qué conviene digitalizar primero y cómo hacerlo sin parar el trabajo diario.
+summary: Empieza por la ficha del vehículo y del cliente; después, unos pocos estados de reparación claros, las fotos asociadas a cada coche, los presupuestos y trabajos realizados y, por último, entregas y vehículos de cortesía. Aplícalo primero a los coches nuevos, con una persona responsable y el móvil o la tableta en el propio taller.
 date: 2026-06-24
 category: apps
 product: bodyshop-app

@@ -2,6 +2,7 @@
 id: mantenimiento-copias
 title: Copias de seguridad de tu web: qué guardar, dónde y cada cuánto
 description: Qué debe incluir una copia de seguridad de una web, dónde conviene almacenarla, con qué frecuencia hacerla y cómo comprobar que realmente sirve.
+summary: Una copia de seguridad debe incluir los archivos y la base de datos, y guardarse al menos una vez fuera del servidor de la web. Hazla semanal en una web corporativa que cambia poco y diaria o varias veces al día en tiendas o webs con reservas, siempre antes de actualizar; conserva varias fechas y restaura una de vez en cuando para comprobar que sirve.
 date: 2026-08-25
 category: maintenance
 product: web-maintenance

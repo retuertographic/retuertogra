@@ -2,6 +2,7 @@
 id: oidococina-fichas
 title: "Recipe and product cards: what each one should include"
 description: A checklist for creating visual cards for recipes, food products and services that are clear at first glance, can be found on Google and encourage people to get in touch.
+summary: A recipe card needs a searchable title, a main photo, a short description, servings, time and difficulty, ingredients with consistent quantities, numbered steps, a category and allergens. Product and service cards add origin, format, what's included and how to request it, and every card should have a clear call to action, a short form and its own SEO-friendly page.
 date: 2026-04-10
 category: apps
 product: oidococina

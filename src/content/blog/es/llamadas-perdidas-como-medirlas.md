@@ -2,6 +2,7 @@
 id: voz-llamadas-perdidas
 title: Llamadas perdidas: cómo saber cuántas tienes y qué te cuestan
 description: Un método sencillo para medir las llamadas que tu negocio no atiende, estimar las oportunidades que se pierden y decidir si te compensa un agente de voz.
+summary: Pide a tu operador el registro de llamadas de al menos dos o tres semanas, agrupa las no atendidas por franjas horarias y estima qué parte eran oportunidades a partir de una muestra de las atendidas. Multiplica esa cifra por tu porcentaje de conversión y tu venta media para saber qué te cuestan, y vuelve a medir durante el mismo periodo tras cualquier cambio.
 date: 2026-07-28
 category: automation
 product: voice-agent

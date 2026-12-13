@@ -2,6 +2,7 @@
 id: incidencias-transparencia
 title: "Transparency with residents: how to publish the status of incident reports"
 description: Why it pays to show incidents and the actions taken publicly, what to publish and what not to, and how to use news updates to improve communication with citizens.
+summary: Publishing incident status avoids duplicate reports, builds trust and cuts calls asking for updates. Show the category, description, location, current status and a short summary of actions, ideally on a mobile-friendly map, but never the reporter's details, recognisable people, number plates or internal comments. Keep statuses updated and explain every dismissal.
 date: 2026-02-24
 category: apps
 product: citizen-incidents

@@ -2,6 +2,7 @@
 id: email-errores
 title: "Email marketing: common mistakes and how to measure results"
 description: The most common mistakes in small businesses' email campaigns and which indicators to check after each send to find out whether your email marketing is working.
+summary: The usual mistakes are emailing people who didn't ask, sending the same thing to everyone, vague subject lines, too many messages per email, designs that fail on mobile, everything in one image, irregular frequency, skipping tests and neglecting SPF, DKIM and DMARC. After each send, focus on clicks and conversions rather than opens.
 date: 2026-03-05
 category: marketing
 product: email-marketing

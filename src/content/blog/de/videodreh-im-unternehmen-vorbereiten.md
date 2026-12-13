@@ -2,6 +2,7 @@
 id: video-preparar-rodaje
 title: "Videodreh im Unternehmen vorbereiten: eine Checkliste"
 description: Was Sie vor einem Dreh in Ihren Räumen entscheiden sollten, wie Sie Ort und Mitwirkende vorbereiten und was Sie am Drehtag prüfen, um den Tag optimal zu nutzen.
+summary: Legen Sie vor dem Dreh Ziel und Einsatzorte des Videos fest, schreiben Sie eine Einstellungsliste und bereiten Sie vier oder fünf offene Interviewfragen vor. Räumen Sie die Drehorte auf, achten Sie auf Licht und Geräusche und holen Sie die Einwilligung aller Mitwirkenden ein. Am Drehtag sollte eine Person aus Ihrem Team Fragen beantworten können.
 date: 2026-04-01
 category: marketing
 product: video-production

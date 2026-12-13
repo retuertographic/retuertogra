@@ -2,6 +2,7 @@
 id: seo-perfil-google
 title: "Google Business Profile: a guide for local businesses"
 description: How to complete and maintain your Google Business Profile so you appear in nearby searches and on Google Maps, and which mistakes cost you visibility.
+summary: Complete your Google Business Profile with your real business name, an accurate primary category, consistent address, phone and hours, special opening hours and a website link. Then add your own recent photos, services, regular posts and answers, and reply to every review. Avoid duplicate listings and check its views, calls and directions monthly.
 date: 2026-09-01
 category: marketing
 product: seo-geo-llmo

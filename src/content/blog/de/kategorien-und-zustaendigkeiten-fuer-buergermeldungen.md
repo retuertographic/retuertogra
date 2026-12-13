@@ -2,6 +2,7 @@
 id: incidencias-categorias
 title: "Kategorien und Zuständigkeiten: so organisieren Sie die Bearbeitung von Meldungen"
 description: Schritt für Schritt Kategorien, Zuständigkeiten und Status für Bürgermeldungen festlegen, damit jede Meldung bei der richtigen Person landet und nichts vergessen wird.
+summary: Legen Sie wenige, sofort verständliche Kategorien fest und weisen Sie jeder eine verantwortliche Person mit Vertretung zu. Vereinbaren Sie, was jeder Status bedeutet, halten Sie Statusänderungen in der Maßnahmenhistorie fest und benachrichtigen Sie den Bürger. Antwortvorlagen sparen Zeit, und eine monatliche Auswertung zeigt, welche Kategorien unklar sind.
 date: 2026-04-25
 category: apps
 product: citizen-incidents

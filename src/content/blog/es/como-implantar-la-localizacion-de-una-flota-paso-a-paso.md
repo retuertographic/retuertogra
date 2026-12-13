@@ -2,6 +2,7 @@
 id: canarygps-implantar
 title: Cómo implantar la localización de una flota paso a paso
 description: Guía práctica para poner en marcha un sistema de localización de vehículos o activos: objetivo, inventario, permisos, información a la plantilla, alertas y primeras semanas de uso.
+summary: Empieza escribiendo en una frase para qué quieres localizar la flota, haz inventario con nombres claros y decide qué ve cada perfil. Informa a la plantilla de qué se localiza, con qué finalidad y en qué horario, como exige el RGPD; arranca con dos o tres alertas y un grupo pequeño, y revisa permisos, alertas e informes al cabo de un mes.
 date: 2026-05-04
 category: geo
 product: canarygps

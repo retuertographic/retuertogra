@@ -2,6 +2,7 @@
 id: video-un-rodaje-muchos-usos
 title: "One shoot, many uses: getting the most from video on your website, social media and campaigns"
 description: How to get many different pieces from a single day of filming, which formats each channel needs and what to watch when publishing video on your website, social media and ads.
+summary: Plan the shoot for every destination so one day yields a main website video, short single-idea clips, ad pieces, stills and B-roll. Each channel needs its own format, from landscape for the website to vertical for stories and reels. Compress videos for the web, check loading and mobile, add subtitles and end every piece with a clear action.
 date: 2026-03-02
 category: marketing
 product: video-production

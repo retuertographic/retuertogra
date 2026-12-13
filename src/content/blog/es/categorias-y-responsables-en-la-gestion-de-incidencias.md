@@ -2,6 +2,7 @@
 id: incidencias-categorias
 title: "Categorías y responsables: cómo organizar la gestión de incidencias"
 description: Paso a paso para definir las categorías, los responsables y los estados de las incidencias ciudadanas, de forma que cada aviso llegue a quien debe resolverlo y nada quede olvidado.
+summary: Organiza las incidencias con pocas categorías bien nombradas, un responsable principal y un suplente para cada una, y estados con un significado acordado, como recibida, en revisión, en curso, resuelta o descartada. Prepara respuestas tipo para los casos frecuentes y revisa cada mes qué categorías acumulan avisos o reasignaciones.
 date: 2026-04-25
 category: apps
 product: citizen-incidents

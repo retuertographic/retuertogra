@@ -2,6 +2,7 @@
 id: carta-tpv
 title: "A digital menu synced with your POS: one price, every channel"
 description: How to stop your restaurant's website, digital menu and POS from showing different prices, the benefits of syncing them and what you need to get started.
+summary: Syncing makes your POS the single source for prices, names, descriptions and photos, so a change made once reaches the website and the QR digital menu through an integration. It means fewer price mistakes, less updating, sold-out dishes disappearing automatically and menus in several languages. To start, check your POS can connect, tidy up the menu and get good photos.
 date: 2026-09-29
 category: pos
 product: menu-pos-sync

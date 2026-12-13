@@ -2,6 +2,7 @@
 id: redes-calendario-editorial
 title: "Calendario editorial para redes sociales: cómo planificar un mes de contenido"
 description: Cómo organizar las publicaciones de tu negocio en un calendario editorial sencillo, qué temas incluir, cada cuánto publicar y cómo evitar quedarte sin ideas a mitad de mes.
+summary: Para planificar un mes de contenido, define dos o tres objetivos, elige cuatro o cinco temas fijos, marca las fechas importantes y decide una frecuencia que puedas mantener. Después reparte los temas por semanas con su formato y su red, prepara el material con días de margen y revisa al final del mes qué publicaciones funcionaron.
 date: 2026-06-15
 category: marketing
 product: social-content

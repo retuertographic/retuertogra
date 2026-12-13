@@ -2,6 +2,7 @@
 id: web-medida-o-plantilla
 title: "Web a medida o plantilla: qué le conviene a tu empresa"
 description: Qué diferencia una web a medida de una basada en plantilla, en qué casos basta con una solución sencilla y cuándo compensa invertir en un desarrollo pensado para tu negocio.
+summary: Una plantilla puede bastar si solo necesitas una presencia sencilla, con contenido que cambia poco y sin procesos detrás. Una web a medida compensa cuando tu web vende o capta clientes, necesitas funciones propias, debe conectarse con otras herramientas o la plantilla ya te limita con complementos acumulados, lentitud o cambios que rompen otras cosas.
 date: 2026-06-06
 category: web
 product: custom-website

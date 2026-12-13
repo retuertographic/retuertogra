@@ -2,6 +2,7 @@
 id: apps-cuando-tiene-sentido
 title: ¿Necesita tu negocio una aplicación a medida? Cuándo tiene sentido
 description: Cómo saber si tu empresa necesita una aplicación propia o si basta con una herramienta genérica, qué señales lo indican y qué preguntas hacerte antes de dar el paso.
+summary: Tu negocio necesita una aplicación a medida cuando escribes los mismos datos varias veces, nadie sabe en qué punto está una solicitud, trabajas con parches o cada perfil necesita ver cosas distintas. Si una herramienta del mercado cubre tu proceso, suele ser lo más sensato; la aplicación propia compensa cuando el proceso es propio, se repite y los parches cuestan más.
 date: 2026-06-21
 category: apps
 product: custom-apps

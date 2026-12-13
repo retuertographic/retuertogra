@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { ASSET_BASE, BUSINESS, SITE_ORIGIN, SOCIAL_LINKS, mapAddress, wooProductUrl } from "@/config/site";
+import { ASSET_BASE, AUTHOR, BUSINESS, SITE_ORIGIN, SOCIAL_LINKS, mapAddress, wooProductUrl } from "@/config/site";
 import { dictionaries } from "@/i18n/dictionaries";
 import { type Locale, localeConfig } from "@/i18n/config";
 import { siteHref } from "@/i18n/routing";
@@ -15,6 +15,8 @@ export const ORG_ID = `${absolute(siteHref("en"))}#organization`;
 export const WEBSITE_ID = `${absolute(siteHref("en"))}#website`;
 /** Reference to the business, for provider / author / publisher fields. */
 export const orgRef = { "@id": ORG_ID };
+/** Author of articles and cases: the studio itself, named, with its page. */
+export const authorRef = (locale: Locale) => ({ "@type": "Organization", "@id": ORG_ID, name: AUTHOR.name, url: absolute(siteHref(locale)) });
 
 /** Default image for link previews and structured data (1200×630). */
 export const DEFAULT_OG_IMAGE = `${ASSET_BASE}/og-default.jpg`;
@@ -40,6 +42,7 @@ export function siteGraphJsonLd(locale: Locale) {
         name: BUSINESS.name,
         url: absolute(siteHref(locale)),
         description: dictionaries[locale].meta.description,
+        slogan: AUTHOR.jobTitle,
         logo: { "@type": "ImageObject", url: absolute(`${ASSET_BASE}/logo.png`), width: 310, height: 98 },
         image: absolute(DEFAULT_OG_IMAGE),
         email: BUSINESS.email,
@@ -94,6 +97,41 @@ export function serviceJsonLd(locale: Locale, route: Extract<ShopRoute, { type: 
 
   const product = getProduct(route.id);
   const text = copy.products[route.id];
+
+  // Bought online (WooCommerce, fixed price): a Product with one Offer per plan,
+  // so search engines can show the price. Everything else stays a Service.
+  if (product.woo?.length) {
+    return {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      name: text.name,
+      description: text.summary,
+      url,
+      image: absolute(product.image!),
+      sku: product.id,
+      brand: { "@type": "Brand", name: BUSINESS.name },
+      category: copy.categories[product.category].name,
+      inLanguage: locale,
+      offers: product.woo.map((plan, i) => ({
+        "@type": "Offer",
+        name: text.priceLabels?.[i] ?? text.name,
+        sku: plan.slug,
+        url: wooProductUrl(plan.slug),
+        price: plan.amount,
+        priceCurrency: "EUR",
+        availability: "https://schema.org/InStock",
+        seller: orgRef,
+        priceSpecification: {
+          "@type": "UnitPriceSpecification",
+          price: plan.amount,
+          priceCurrency: "EUR",
+          valueAddedTaxIncluded: true,
+          ...(plan.period && { billingDuration: 1, billingIncrement: 1, unitCode: plan.period === "month" ? "MON" : "ANN", referenceQuantity: { "@type": "QuantitativeValue", value: 1, unitCode: plan.period === "month" ? "MON" : "ANN" } }),
+        },
+      })),
+    };
+  }
+
   const price = lowestPrice(product);
   return {
     "@context": "https://schema.org",
@@ -170,5 +208,22 @@ export function shopMetadata(locale: Locale, route: ShopRoute): Metadata {
       type: "website",
       images: preview.images,
     },
+  };
+}
+
+/** Ordered list of the items a listing page links to (catalog, blog, cases, sectors). */
+export function itemListJsonLd(name: string, items: { name: string; url: string; image?: string }[]) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    name,
+    numberOfItems: items.length,
+    itemListElement: items.map((item, i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      name: item.name,
+      url: absolute(item.url),
+      ...(item.image && { image: absolute(item.image) }),
+    })),
   };
 }

@@ -2,6 +2,7 @@
 id: seo-perfil-google
 title: Perfil de empresa en Google: guía para negocios locales
 description: Cómo completar y mantener tu perfil de empresa en Google para aparecer en las búsquedas cercanas y en Google Maps, y qué errores restan visibilidad.
+summary: Completa tu perfil de empresa con el nombre real del negocio, una categoría principal precisa, dirección, teléfono y horario idénticos a los de tu web y un enlace a ella. Añade fotos propias, servicios, publicaciones periódicas y respuestas a todas las reseñas, evita las fichas duplicadas y revisa cada mes las visitas, llamadas e indicaciones que genera.
 date: 2026-09-01
 category: marketing
 product: seo-geo-llmo

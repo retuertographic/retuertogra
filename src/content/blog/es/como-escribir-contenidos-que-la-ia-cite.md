@@ -2,6 +2,7 @@
 id: geo-contenidos
 title: Cómo escribir contenidos que la inteligencia artificial pueda citar
 description: Pautas prácticas de GEO para redactar páginas de servicio, preguntas frecuentes y artículos que los asistentes de IA entiendan y utilicen en sus respuestas.
+summary: Para que la IA cite tus contenidos, responde primero y explica después, dedica una página a cada tema con títulos descriptivos, listas y párrafos cortos, y da datos concretos como qué incluye un servicio, plazos o zona de trabajo. Deja claro quién eres, escribe preguntas frecuentes reales y cuida la base técnica: velocidad, móvil y rastreo.
 date: 2026-07-21
 category: marketing
 product: seo-geo-llmo

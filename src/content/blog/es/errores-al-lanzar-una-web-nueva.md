@@ -2,6 +2,7 @@
 id: web-errores-lanzamiento
 title: Errores al lanzar una web nueva y cómo medir si funciona
 description: Los fallos más comunes al publicar una web nueva, una lista de comprobación para el día del lanzamiento y los indicadores que conviene revisar para saber si la web está dando resultado.
+summary: Los fallos más comunes al lanzar una web son no probar los formularios, olvidar las redirecciones, revisarla solo en el ordenador, publicar sin SSL, dejar textos de prueba y no activar la medición. Para saber si funciona, revisa cada mes solicitudes, reservas o ventas, visitas desde buscadores, velocidad y páginas más visitadas, y compara con el mes anterior.
 date: 2026-02-21
 category: web
 product: custom-website

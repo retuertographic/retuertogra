@@ -2,6 +2,7 @@
 id: datos-errores-frecuentes
 title: Errores frecuentes de protección de datos en tu web y tu negocio
 description: Los descuidos más habituales con los datos personales en pequeños negocios, desde formularios y cookies hasta correos y WhatsApp, y cómo corregirlos con pasos sencillos.
+summary: Los descuidos más frecuentes son formularios sin información, casillas premarcadas, cookies sin consentimiento, textos legales copiados, correos masivos con los destinatarios a la vista, grupos de WhatsApp con clientes, contraseñas compartidas y proveedores sin contrato. Corrígelos revisando formularios, aviso de cookies, contratos y accesos, y pon fecha a la próxima revisión.
 date: 2026-03-23
 category: maintenance
 product: data-protection

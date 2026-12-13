@@ -2,6 +2,7 @@
 id: web-preparar-proyecto
 title: Cómo preparar el proyecto de tu nueva web paso a paso
 description: Qué decidir y qué reunir antes de encargar una web nueva o renovar la actual, con una lista de comprobación para que el proyecto avance rápido y sin sorpresas.
+summary: Antes de encargar tu web, define en una frase para qué es, piensa en quién la visita y en qué idiomas, y haz inventario de páginas, funciones y accesos a dominio, hosting y correo. Reúne textos, fotos propias y logotipo, separa las funciones imprescindibles de las opcionales y redirige las direcciones antiguas para no perder visitas.
 date: 2026-05-07
 category: web
 product: custom-website

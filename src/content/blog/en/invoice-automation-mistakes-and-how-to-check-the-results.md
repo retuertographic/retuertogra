@@ -2,6 +2,7 @@
 id: facturas-errores
 title: Invoice automation mistakes and how to check the results
 description: The most frequent slip-ups when automating the reading of invoices and delivery notes, and a simple way to check every month that the data is reliable.
+summary: The frequent mistakes are ignoring review alerts, trusting the system without checking, changing the destination spreadsheet without warning, having several entry points and not handling supplier changes. Check the results with a half-hour monthly review: clear pending alerts, compare a random sample with the exported data and track documents, reviews, errors and hours saved.
 date: 2026-02-27
 category: automation
 product: invoice-automation

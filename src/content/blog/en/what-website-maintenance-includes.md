@@ -2,6 +2,7 @@
 id: mantenimiento-web
 title: What website maintenance includes and why you shouldn't skip it
 description: Updates, backups, security and forms: the tasks that keep a website healthy, what happens when they are neglected and how often to check each one.
+summary: Website maintenance covers security updates for the CMS, theme and plugins, regular backups stored off the server and tested, form checks, bug fixing, monitoring of downtime and SSL expiry, and content updates. When it's neglected the site slows down, drops in Google, shows security warnings and can be costly to recover after an attack or hosting failure.
 date: 2026-10-06
 category: maintenance
 product: web-maintenance

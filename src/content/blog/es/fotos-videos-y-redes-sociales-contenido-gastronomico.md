@@ -2,6 +2,7 @@
 id: oidococina-fotos-redes
 title: "Fotos, vídeos y redes sociales: cómo publicar contenido gastronómico con orden"
 description: Cómo gestionar las fotos y los vídeos de un proyecto gastronómico, qué errores evitar al compartirlos en redes sociales y cómo medir qué contenido funciona.
+summary: Guarda fotos y vídeos en un único lugar, asociados a su receta, producto o servicio, con nombres descriptivos, una foto principal coherente por ficha y versiones ligeras para la web. Publica primero la ficha completa en tu web, adapta el material a cada red enlazando siempre a ella y revisa cada mes qué contenidos generan visitas y solicitudes.
 date: 2026-03-11
 category: apps
 product: oidococina

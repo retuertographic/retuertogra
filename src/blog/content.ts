@@ -28,6 +28,8 @@ export type PostMeta = {
   locale: Locale;
   title: string;
   description: string;
+  /** 2–3 sentence direct answer shown at the top ("In short") and used as abstract. */
+  summary?: string;
   date: string;
   category: CategoryId;
   product?: ProductId;
@@ -133,6 +135,7 @@ function render(locale: Locale, slug: string, { data, body }: { data: Record<str
     locale,
     title: data.title,
     description: data.description,
+    summary: data.summary || undefined,
     date: data.date,
     category: data.category as CategoryId,
     product: (data.product || undefined) as ProductId | undefined,

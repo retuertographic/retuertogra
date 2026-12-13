@@ -2,6 +2,7 @@
 id: oidococina-fotos-redes
 title: "Photos, videos and social media: how to publish food content in an orderly way"
 description: How to manage the photos and videos of a food project, which mistakes to avoid when sharing them on social media and how to measure which content works.
+summary: Keep all photos and videos in one place, linked to their recipe, product or service, with meaningful file names, one consistent main photo per card and lightweight web versions. Publish the full card on your website first, adapt the material for each network and link back to it, add captions to videos and track which content brings visits and requests.
 date: 2026-03-11
 category: apps
 product: oidococina

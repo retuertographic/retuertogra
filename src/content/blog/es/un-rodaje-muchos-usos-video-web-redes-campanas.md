@@ -2,6 +2,7 @@
 id: video-un-rodaje-muchos-usos
 title: "Un rodaje, muchos usos: cómo aprovechar el vídeo en web, redes y campañas"
 description: Cómo sacar muchas piezas distintas de una sola jornada de rodaje, qué formatos necesita cada canal y qué cuidar al publicar vídeo en tu web, tus redes sociales y tus anuncios.
+summary: De una sola jornada pueden salir un vídeo principal para la web, varios clips cortos, piezas para anuncios, fotogramas y material de recurso, siempre que grabes pensando en todos los destinos. Cada canal pide su formato, horizontal o vertical; en tu web, comprime el vídeo, cuida la velocidad y el móvil, añade subtítulos y termina con una llamada a la acción.
 date: 2026-03-02
 category: marketing
 product: video-production

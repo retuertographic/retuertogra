@@ -2,6 +2,7 @@
 id: manual-de-marca
 title: Qué debe incluir un manual de marca para una pyme
 description: Las partes imprescindibles de un manual de marca, cómo ayuda a que tu imagen sea coherente en todos los soportes y cuándo merece la pena hacerlo.
+summary: Un manual de marca para una pyme debe incluir el logotipo y sus versiones, el área de seguridad y el tamaño mínimo, los colores con sus códigos para pantalla e imprenta, las tipografías, los usos incorrectos y las aplicaciones en papelería, redes, rótulos o vehículos. Basta un documento claro con ejemplos y los archivos del logotipo en los formatos correctos.
 date: 2026-09-22
 category: design
 product: brand-identity

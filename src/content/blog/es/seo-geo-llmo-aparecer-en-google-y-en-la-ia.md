@@ -2,6 +2,7 @@
 id: seo-geo-llmo
 title: SEO, GEO y LLMO: cómo aparecer en Google y en las respuestas de la IA
 description: Qué diferencia hay entre SEO, GEO y LLMO, por qué los asistentes de inteligencia artificial cambian la forma de buscar y qué puede hacer hoy una pyme para seguir siendo visible.
+summary: El SEO te ayuda a aparecer en los resultados de Google, el GEO a que los asistentes de IA usen y citen tu contenido y el LLMO a que hablen de tu marca con datos correctos. Este mes, revisa que nombre, dirección, teléfono y horario coincidan en todas partes, dedica una página a cada servicio, responde preguntas reales, pide reseñas y mide.
 date: 2026-10-13
 category: marketing
 product: seo-geo-llmo

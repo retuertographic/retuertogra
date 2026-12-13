@@ -2,6 +2,7 @@
 id: taller-comunicacion-cliente
 title: So informieren Sie Kunden über den Stand ihres Fahrzeugs, ohne dass das Telefon ständig klingelt
 description: Welche Nachrichten Werkstattkunden erwarten, wann Sie sie senden sollten und wie Sie Übergaben, Abholungen und Ersatzfahrzeuge so planen, dass das Telefon nicht mehr ununterbrochen klingelt.
+summary: Informieren Sie Ihre Kunden an fünf Etappen, nämlich bei der Annahme, wenn der Kostenvoranschlag fertig ist, bei Beginn der Reparatur, bei Unvorhergesehenem und wenn das Fahrzeug abholbereit ist. Formulieren Sie kurz, konkret und ohne Fachbegriffe, nutzen Sie ein Geschäftskonto statt eines privaten Handys und vergeben Sie feste Übergabezeiten, die sich nicht überschneiden.
 date: 2026-03-26
 category: apps
 product: bodyshop-app

@@ -2,6 +2,7 @@
 id: facturas-errores
 title: Fehler bei der Rechnungsautomatisierung und wie Sie die Ergebnisse prüfen
 description: Die häufigsten Fehler beim automatischen Auslesen von Rechnungen und Lieferscheinen und ein einfacher Weg, jeden Monat zu prüfen, ob die Daten verlässlich sind.
+summary: Die häufigsten Fehler sind ignorierte Prüfhinweise, Vertrauen ohne Stichproben, unangekündigte Änderungen an der Zieltabelle, mehrere Eingangswege und übersehene Lieferantenwechsel. Prüfen Sie monatlich offene Hinweise, vergleichen Sie einige zufällige Dokumente mit den übertragenen Daten und notieren Sie Kennzahlen wie verarbeitete Dokumente und gewonnene Stunden.
 date: 2026-02-27
 category: automation
 product: invoice-automation

@@ -2,6 +2,7 @@
 id: campanas-preparar-campana
 title: Cómo preparar una campaña de publicidad digital paso a paso
 description: Los pasos para preparar una campaña de anuncios con sentido, desde el objetivo y el público hasta el mensaje, las piezas, la página de destino y la medición, antes de invertir el primer euro.
+summary: Prepara la campaña con un único objetivo, una descripción concreta de tu público y una oferta con una razón para actuar ahora y una llamada a la acción directa. Diseña piezas coherentes con tu marca en varios formatos y versiones, envía el tráfico a una landing page específica, configura la medición antes de lanzar y dale tiempo antes de sacar conclusiones.
 date: 2026-03-17
 category: marketing
 product: ad-campaigns

@@ -2,6 +2,7 @@
 id: marca-renovar-logo
 title: When to refresh your company logo (and when not to)
 description: The signs that your logo needs updating, the difference between refining and redesigning, and how to make the change without losing the recognition you've earned.
+summary: Refresh your logo when it doesn't work at small sizes, doesn't adapt to today's formats, no longer represents your business, gets confused with a competitor's or you lack the original files. A refinement keeps the essence and fixes technical issues, while a redesign suits a brand that no longer fits. Update the guidelines and roll out the change everywhere at once.
 date: 2026-08-11
 category: design
 product: brand-identity

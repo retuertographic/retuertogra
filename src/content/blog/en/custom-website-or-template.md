@@ -2,6 +2,7 @@
 id: web-medida-o-plantilla
 title: "Custom website or template: what suits your business"
 description: What sets a custom website apart from one built on a template, when a simple solution is enough and when it pays to invest in development designed around your business.
+summary: A template website is enough for a simple presence with content that rarely changes and no processes behind it. A custom website pays off when your site sells or brings in customers, needs its own features, has to connect with other tools or the template is already holding you back. Decide based on what the website must achieve and who will maintain it.
 date: 2026-06-06
 category: web
 product: custom-website

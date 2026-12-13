@@ -2,6 +2,7 @@
 id: oidococina-organizar-contenidos
 title: Rezepte und gastronomische Inhalte ordnen, ohne den Überblick zu verlieren
 description: Was Sie tun können, wenn Rezepte, Produkte und Fotos eines Gastronomieprojekts schneller wachsen als Ihre Ordnung, und wie Sie eine Struktur aufbauen, die hält.
+summary: Machen Sie eine Bestandsaufnahme Ihrer Inhalte, legen Sie wenige klare Kategorien fest und schreiben Sie jede Zutat immer gleich. Bestimmen Sie die Felder jeder Karte, legen Sie Fotos und Videos zentral beim passenden Rezept ab und trennen Sie Veröffentlichen und Prüfen. Beginnen Sie mit zehn Rezepten oder Produkten, um die Struktur zu testen.
 date: 2026-05-25
 category: apps
 product: oidococina

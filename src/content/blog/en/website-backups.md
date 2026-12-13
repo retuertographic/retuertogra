@@ -2,6 +2,7 @@
 id: mantenimiento-copias
 title: "Website backups: what to keep, where and how often"
 description: What a website backup should include, where it's best stored, how often to make one and how to check that it actually works.
+summary: A complete website backup covers both the files and the database, and at least one copy should be stored outside your hosting server. Back up weekly for rarely updated sites, daily for blogs and daily or more often for shops and booking sites, always before updates. Keep several dated copies, test restores regularly and restrict access to the backups.
 date: 2026-08-25
 category: maintenance
 product: web-maintenance

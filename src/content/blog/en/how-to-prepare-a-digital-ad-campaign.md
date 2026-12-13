@@ -2,6 +2,7 @@
 id: campanas-preparar-campana
 title: How to prepare a digital ad campaign step by step
 description: The steps to prepare an ad campaign that makes sense, from the goal and audience to the message, the creatives, the landing page and measurement, before you spend the first euro.
+summary: Set a single goal, describe who you're targeting and prepare an offer with a clear call to action. Design brand-consistent creatives in several formats and versions, send people to a landing page that matches the ad, set up measurement before launching, start with a test budget you can afford, then review regularly and adjust.
 date: 2026-03-17
 category: marketing
 product: ad-campaigns

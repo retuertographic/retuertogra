@@ -2,6 +2,7 @@
 id: carta-qr
 title: "Carta digital con código QR: qué debe incluir y errores frecuentes"
 description: Cómo diseñar una carta digital que se lea bien en el móvil, qué información no puede faltar y qué errores hacen que los clientes pidan la carta en papel.
+summary: Una carta digital debe tener categorías claras, nombre, descripción y precio actualizados, alérgenos visibles, fotos reales e idiomas si recibes visitantes. Evita subir un PDF de la carta impresa, mostrar precios distintos a los del TPV o platos agotados, y coloca un QR visible y dinámico que se lea bien con la luz real del local.
 date: 2026-08-18
 category: pos
 product: menu-pos-sync

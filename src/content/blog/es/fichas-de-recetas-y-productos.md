@@ -2,6 +2,7 @@
 id: oidococina-fichas
 title: "Fichas de recetas y productos: qué debe incluir cada una"
 description: Una lista de comprobación para crear fichas visuales de recetas, productos y servicios gastronómicos que se entiendan a la primera, se encuentren en Google y animen a contactar.
+summary: Una ficha de receta necesita título claro, foto, descripción breve, raciones, tiempo y dificultad, ingredientes con cantidades, pasos numerados, categoría y alérgenos. La de producto añade origen, formato y recetas relacionadas, y la de servicio, qué incluye y para cuántas personas. Todas deben llevar una llamada a la acción visible y un formulario corto.
 date: 2026-04-10
 category: apps
 product: oidococina

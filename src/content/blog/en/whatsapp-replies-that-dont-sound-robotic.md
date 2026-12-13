@@ -2,6 +2,7 @@
 id: chatbot-respuestas
 title: WhatsApp automatic replies that don't sound robotic
 description: How to write the messages of a WhatsApp chatbot so they feel friendly, useful and true to your business's tone, with examples and mistakes to avoid.
+summary: Base the bot's replies on the real questions customers send you, keep messages to two or three sentences with one question each, offer three or four clear options and use your business's tone. Say it's an automated assistant, give an easy way to reach a person, avoid promising fixed prices or lead times and review real conversations every week.
 date: 2026-09-15
 category: automation
 product: whatsapp-chatbot

@@ -2,6 +2,7 @@
 id: voz-llamadas-perdidas
 title: "Verpasste Anrufe: wie viele es sind und was sie Sie kosten"
 description: Eine einfache Methode, um die Anrufe zu messen, die Ihr Unternehmen nicht annimmt, die verlorenen Chancen abzuschätzen und zu entscheiden, ob sich ein Sprachagent lohnt.
+summary: Besorgen Sie sich das Anrufprotokoll von mindestens zwei bis drei Wochen und ordnen Sie die verpassten Anrufe nach Tageszeit. Schätzen Sie anhand einer Stichprobe, wie viele davon Chancen waren, und multiplizieren Sie sie mit Ihrer Abschlussquote und dem durchschnittlichen Verkaufswert. So erhalten Sie eine Größenordnung, die Sie mit den Kosten einer Lösung vergleichen können.
 date: 2026-07-28
 category: automation
 product: voice-agent

@@ -2,6 +2,7 @@
 id: apps-cuando-tiene-sentido
 title: Braucht Ihr Unternehmen eine individuelle App? Wann es sich lohnt
 description: Woran Sie erkennen, ob Ihr Unternehmen eine eigene Anwendung braucht oder ob ein Standardwerkzeug genügt, welche Anzeichen dafür sprechen und welche Fragen Sie vorab klären sollten.
+summary: Eine individuelle App lohnt sich, wenn Ihr Team dieselben Daten mehrfach erfasst, mit Behelfslösungen arbeitet oder niemand ohne Nachfragen weiß, wo eine Anfrage steht. Erkennen Sie zwei oder mehr solcher Anzeichen, spart eine zugeschnittene Anwendung wahrscheinlich Zeit und Fehler. Deckt ein Standardwerkzeug Ihren Ablauf ab, ist es meist die vernünftigere Wahl.
 date: 2026-06-21
 category: apps
 product: custom-apps

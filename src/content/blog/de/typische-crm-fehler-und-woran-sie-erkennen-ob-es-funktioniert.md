@@ -2,6 +2,7 @@
 id: crm-errores-y-resultados
 title: Typische CRM-Fehler und woran Sie erkennen, ob es funktioniert
 description: Die häufigsten Fehler, wenn ein kleines Unternehmen mit einem CRM zu arbeiten beginnt, und einfache Kennzahlen, die zeigen, ob es Ergebnisse bringt.
+summary: Typische Fehler sind eine nur halbe Nutzung durch das Team, ein zu komplizierter Trichter, nicht abgeschlossene verlorene Verkaufschancen, leere Profile, ignorierte Erinnerungen und zu weite Zugriffsrechte. Ob das CRM funktioniert, zeigen monatlich Anfragen pro Kanal, die Zeit bis zur ersten Antwort, angenommene Angebote und Gründe für Absagen.
 date: 2026-03-29
 category: automation
 product: chat-crm

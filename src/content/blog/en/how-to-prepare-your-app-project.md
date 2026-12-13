@@ -2,6 +2,7 @@
 id: apps-preparar-proyecto
 title: How to prepare your app project, from prototype to launch
 description: The steps to prepare a custom application, from defining the process to launching it, plus the most common mistakes and how to measure whether it's delivering results.
+summary: Describe the current process as it really is, choose one main goal, identify the user roles, gather existing data and systems and validate a prototype with the people who will use it. Build a focused first version, test with real users before launching, and measure time per request, incomplete requests and actual use one and three months later.
 date: 2026-03-08
 category: apps
 product: custom-apps

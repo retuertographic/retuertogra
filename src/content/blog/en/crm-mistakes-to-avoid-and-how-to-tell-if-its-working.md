@@ -2,6 +2,7 @@
 id: crm-errores-y-resultados
 title: CRM mistakes to avoid and how to tell if it's working
 description: The most common slip-ups when a small business starts working with a CRM, and the simple indicators that tell you whether it's delivering results.
+summary: The usual CRM mistakes are using it only halfway, overcomplicating the funnel, leaving lost opportunities open, keeping empty profiles, ignoring reminders and giving everyone access to everything. To tell if it works, review three or four indicators monthly, such as enquiries per channel, time to first reply, quotes accepted and reasons for losing, and watch the trend.
 date: 2026-03-29
 category: automation
 product: chat-crm

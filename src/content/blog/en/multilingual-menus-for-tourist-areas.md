@@ -2,6 +2,7 @@
 id: carta-multidioma
 title: Multilingual menus for restaurants in tourist areas
 description: How to prepare a menu in several languages that visitors understand, which languages to prioritise and how to keep every version up to date at the same time.
+summary: Choose languages based on your real customers, often Spanish, English and German in tourist areas, and translate three well rather than seven badly. Keep traditional dish names with an explanation, translate allergens accurately, avoid unchecked machine translation and let customers pick their language. A single data source in the POS keeps every version's prices aligned.
 date: 2026-07-07
 category: pos
 product: menu-pos-sync

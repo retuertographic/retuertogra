@@ -14,7 +14,7 @@ import { shopCopy } from "@/shop/i18n";
 import { shopRouteHref } from "@/shop/routes";
 import { Breadcrumbs } from "@/components/shop/breadcrumbs";
 import { JsonLd } from "@/components/shop/json-ld";
-import { orgRef, previewImage } from "@/components/shop/structured-data";
+import { itemListJsonLd, orgRef, previewImage } from "@/components/shop/structured-data";
 import { ShopCta } from "@/components/shop/shop-home";
 import { ContactShareBlock } from "@/components/contact/contact-share-block";
 import { FaqSection } from "@/components/faq/faq-section";
@@ -22,6 +22,7 @@ import { isPublishedCase } from "@/cases/status";
 import { industryFaqs } from "@/faq";
 import { card, Container, Eyebrow, PhotoThumb, text } from "@/components/shop/ui";
 import { CaseCards } from "@/components/cases/case-pages";
+import { photoAlt } from "@/content/image-alts";
 
 const absolute = (href: string) => (href.startsWith("http") ? href : `${SITE_ORIGIN}${href}`);
 
@@ -135,6 +136,12 @@ export function IndustriesIndexPage({ locale }: { locale: Locale }) {
         </Container>
       </section>
       <ShopCta locale={locale} />
+      <JsonLd
+        data={itemListJsonLd(
+          ui.title,
+          industries.map((i) => ({ name: industriesCopy[locale].industries[i.id].name, url: industriesHref(locale, i.id), image: i.image })),
+        )}
+      />
     </>
   );
 }
@@ -162,7 +169,7 @@ export function IndustryPage({ locale, id }: { locale: Locale; id: IndustryId })
               <p className={cn(text.body, "mt-5")}>{c.intro}</p>
             </div>
             <div className="relative aspect-[4/3] overflow-hidden rounded-[24px]">
-              <Image src={industry.image} alt="" fill priority sizes="(min-width: 1025px) 480px, 100vw" className="object-cover" />
+              <Image src={industry.image} alt={photoAlt(industry.image, locale)} fill priority sizes="(min-width: 1025px) 480px, 100vw" className="object-cover" />
             </div>
           </div>
         </Container>

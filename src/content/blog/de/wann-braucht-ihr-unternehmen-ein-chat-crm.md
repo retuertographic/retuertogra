@@ -2,6 +2,7 @@
 id: crm-cuando-lo-necesitas
 title: Wann braucht Ihr Unternehmen ein Chat-CRM?
 description: Was ein Chat-CRM ist, worin es sich von Kundendaten im Handy oder in einer Tabelle unterscheidet und an welchen Anzeichen Sie erkennen, dass es Zeit dafür ist.
+summary: Ein Chat-CRM bündelt Nachrichten aus verschiedenen Kanälen in einem gemeinsamen Posteingang und verknüpft sie mit dem Profil jedes Kontakts. Ihr Unternehmen braucht es, wenn Sie den Überblick über Gespräche verlieren, mehrere Personen Anfragen beantworten, Angebote im Sand verlaufen oder Sie nicht sagen können, wie viele Anfragen zu einem Verkauf führen.
 date: 2026-06-27
 category: automation
 product: chat-crm

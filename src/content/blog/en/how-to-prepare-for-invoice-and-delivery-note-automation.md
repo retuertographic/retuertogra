@@ -2,6 +2,7 @@
 id: facturas-preparar
 title: How to prepare for invoice and delivery note automation
 description: The steps to get your documents, spreadsheets and review rules ready before you automate the reading of invoices and delivery notes.
+summary: Gather a representative sample of real invoices and delivery notes, decide which details you need and define where the data goes and in what format. Set a single entry point for documents, choose which cases you always want to review and who handles alerts, trial it with a real period against manual entry and limit access to the data.
 date: 2026-04-28
 category: automation
 product: invoice-automation

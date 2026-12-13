@@ -2,6 +2,7 @@
 id: facturas-preparar
 title: Die Automatisierung von Rechnungen und Lieferscheinen vorbereiten
 description: Die Schritte, mit denen Sie Dokumente, Tabellen und Prüfregeln vorbereiten, bevor Sie das Auslesen von Rechnungen und Lieferscheinen automatisieren.
+summary: Sammeln Sie echte Beispieldokumente, legen Sie fest, welche Angaben Sie brauchen, und bestimmen Sie, wohin und in welchem Format die Daten gelangen sollen. Ordnen Sie den Eingang über einen einzigen Weg, definieren Sie Prüfregeln mit einer zuständigen Person und testen Sie das Auslesen mit den Dokumenten einiger Wochen, bevor Sie es im Alltag einsetzen.
 date: 2026-04-28
 category: automation
 product: invoice-automation

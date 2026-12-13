@@ -2,6 +2,7 @@
 id: campanas-medir-resultados
 title: "Cómo medir si tu publicidad digital funciona: datos clave y errores que encarecen cada cliente"
 description: Qué datos mirar para saber si tus campañas en Google, Meta, TikTok o LinkedIn traen clientes, cómo calcular si compensan y qué errores habituales hacen que cada venta salga más cara.
+summary: Tu publicidad funciona si lo que aportan los clientes que trae supera lo invertido, gestión y diseño incluidos. Mira impresiones y clics para mejorar el anuncio, y conversiones, coste por conversión y ventas cerradas para saber si compensa. Evita no medir conversiones, enviar el tráfico a la portada, segmentar demasiado amplio o responder tarde.
 date: 2026-05-01
 category: marketing
 product: ad-campaigns

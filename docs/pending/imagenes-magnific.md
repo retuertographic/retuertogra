@@ -38,3 +38,18 @@ hoy usa la imagen de fondo del CTA), hospitality (hostelería), tourism
 el archivo): `el-capricho`, `bombay-babu`, `el-puertito` y, cuando se publiquen,
 `ireauto`, `ctr-mecanica`, `braut`, `etiquetas-canarias`. Preferible captura real
 de la web del cliente o foto del negocio con su permiso; si no, foto de stock.
+
+## Fotos que no encajan con su tema (prioridad al sustituir)
+
+- `industries/agriculture`: carretera hacia montañas volcánicas, sin actividad agrícola.
+- `products/menu-pos-sync`: capturas de boletines de correo, no carta ni TPV.
+- `products/seo-geo-llmo`: compra online con tarjeta.
+- `products/video-guide`: arco de roca en la costa.
+
+## Fotos repetidas
+
+Cada sector usa hoy una foto que ya aparece en otra parte (artículo, categoría o
+servicio); `products/system-integrations` repite la de `industries/industry-logistics`.
+
+Los textos alternativos (`src/content/image-alts.ts`) describen la foto actual:
+al sustituir una imagen, actualiza también su entrada en ES/EN/DE.

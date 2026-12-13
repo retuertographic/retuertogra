@@ -16,8 +16,9 @@ import { ProductCard } from "./product-card";
 import { ShopCta } from "./shop-home";
 import { FaqSection } from "@/components/faq/faq-section";
 import { productFaqs } from "@/faq";
-import { serviceJsonLd } from "./structured-data";
+import { itemListJsonLd, serviceJsonLd } from "./structured-data";
 import { btn, card, Container, Eyebrow, Icon, text, WhatsAppIcon } from "./ui";
+import { photoAlt } from "@/content/image-alts";
 
 const home = (locale: Locale): Crumb => ({
   label: shopCopy[locale].ui.breadcrumbHome,
@@ -35,6 +36,15 @@ function PageIntro({ crumbs, eyebrow, title, intro, children }: { crumbs: Crumb[
         {children}
       </Container>
     </section>
+  );
+}
+
+/** ItemList structured data for a set of catalog products. */
+export function productListJsonLd(locale: Locale, name: string, ids: ProductId[]) {
+  const copy = shopCopy[locale].products;
+  return itemListJsonLd(
+    name,
+    ids.map((id) => ({ name: copy[id].name, url: shopRouteHref(locale, { type: "product", id }), image: getProduct(id).image })),
   );
 }
 
@@ -106,7 +116,7 @@ export function CategoryPage({ locale, id }: { locale: Locale; id: CategoryId })
             </div>
             {category.image && (
               <div className="relative mx-auto aspect-square w-full max-w-[440px] overflow-hidden rounded-full ring-[10px] ring-white">
-                <Image src={category.image} alt="" fill className="object-cover" sizes="(min-width: 1025px) 440px, 90vw" />
+                <Image src={category.image} alt={photoAlt(category.image, locale)} fill className="object-cover" sizes="(min-width: 1025px) 440px, 90vw" />
               </div>
             )}
           </div>
@@ -149,6 +159,7 @@ export function CategoryPage({ locale, id }: { locale: Locale; id: CategoryId })
 
       <FormSection locale={locale} whatsappText={ui.whatsappMessage} />
       <JsonLd data={serviceJsonLd(locale, { type: "category", id })} />
+      <JsonLd data={productListJsonLd(locale, t.name, items.map((p) => p.id))} />
     </>
   );
 }
@@ -185,7 +196,7 @@ export function ProductPage({ locale, id }: { locale: Locale; id: ProductId }) {
             <div>
               <div className="relative aspect-[16/9] overflow-hidden rounded-[20px] border border-line">
                 {product.image ? (
-                  <Image src={product.image} alt="" fill className="object-cover" sizes="(min-width: 1025px) 760px, 100vw" />
+                  <Image src={product.image} alt={photoAlt(product.image, locale)} fill className="object-cover" sizes="(min-width: 1025px) 760px, 100vw" />
                 ) : (
                   <div
                     className={cn(
@@ -278,6 +289,7 @@ export function ProductsPage({ locale }: { locale: Locale }) {
       <div className="pt-10 min-[1025px]:pt-0">
         <ShopCta locale={locale} />
       </div>
+      <JsonLd data={productListJsonLd(locale, t.title, groups.flatMap((g) => g.ids))} />
     </>
   );
 }

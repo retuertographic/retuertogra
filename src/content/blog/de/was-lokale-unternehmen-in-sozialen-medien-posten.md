@@ -2,6 +2,7 @@
 id: redes-que-publicar
 title: Was lokale Unternehmen in sozialen Medien posten sollten
 description: Ideen für die sozialen Netzwerke von Geschäften, Restaurants und Dienstleistern und wie Sie jeden Beitrag an Instagram, Facebook, TikTok, YouTube, LinkedIn und Google anpassen.
+summary: Lokale Unternehmen können ihr Produkt aus der Nähe, Arbeitsabläufe, das Team, Antworten auf häufige Fragen, Kundenstimmen, Neuigkeiten und ihre Umgebung zeigen. Passen Sie jeden Beitrag an das jeweilige Netzwerk an und wählen Sie nur die Plattformen, die Ihre Kunden nutzen. Beginnen Sie mit dem Wichtigsten und nennen Sie immer eine konkrete Handlung.
 date: 2026-04-16
 category: marketing
 product: social-content

@@ -2,6 +2,7 @@
 id: video-un-rodaje-muchos-usos
 title: "Ein Dreh, viele Einsatzmöglichkeiten: Videos für Website, soziale Medien und Kampagnen"
 description: Wie Sie aus einem einzigen Drehtag viele verschiedene Clips gewinnen, welche Formate jeder Kanal braucht und worauf Sie bei Videos auf Website, in sozialen Medien und in Anzeigen achten.
+summary: Planen Sie den Dreh von Anfang an für alle Kanäle, dann liefert ein Drehtag ein Hauptvideo für die Website, mehrere Kurzclips, Clips für Anzeigen, Standbilder und Zusatzmaterial. Jeder Kanal braucht sein Format, vom Querformat für die Website bis zum Hochformat für Reels und TikTok. Untertitel und eine klare Handlungsaufforderung machen jeden Clip nützlich.
 date: 2026-03-02
 category: marketing
 product: video-production

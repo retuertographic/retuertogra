@@ -20,6 +20,9 @@ export const SHOP_ORIGIN = process.env.NEXT_PUBLIC_SHOP_ORIGIN ?? "";
 /** Absolute origin for canonical URLs, sitemap and structured data. */
 export const SITE_ORIGIN = process.env.NEXT_PUBLIC_SITE_ORIGIN || "https://retuertographic.github.io";
 
+/** Byline of articles and case studies (the studio signs as a team). */
+export const AUTHOR = { name: "Retuerto Graphic Design", jobTitle: "MKT&IT Specialists" };
+
 export const BUSINESS = {
   name: "Retuerto Graphic Design",
   email: "info@retuertographicdesign.com",

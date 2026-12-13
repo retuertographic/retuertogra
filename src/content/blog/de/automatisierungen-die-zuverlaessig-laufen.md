@@ -2,6 +2,7 @@
 id: integraciones-mantener
 title: "Automatisierungen, die zuverlässig laufen: häufige Fehler und Wartung"
 description: Warum eine Integration, die funktioniert hat, plötzlich ausfallen kann, welche Fehler Sie beim Automatisieren vermeiden sollten und eine einfache Checkliste für die Pflege.
+summary: Automatisierungen fallen meist aus, weil sich die verbundenen Tools ändern, etwa durch eine aktualisierte API, ein umbenanntes Feld oder ein abgelaufenes Passwort. Damit sie zuverlässig laufen, brauchen Sie Fehlerbenachrichtigungen, eine zuständige Person, Firmenkonten und eine kurze Dokumentation. Testen Sie jede wichtige Integration monatlich mit einem echten Vorgang.
 date: 2026-03-14
 category: automation
 product: system-integrations

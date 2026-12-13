@@ -2,6 +2,7 @@
 id: videoguia-errores
 title: "Digital tourist guides: common mistakes and how to measure results"
 description: The most common mistakes when launching a tourist guide with a map and videos, how to avoid them and which indicators show whether visitors are really using it.
+summary: The usual mistakes are designing for the computer instead of the phone, videos that are too long, a single language, inaccurate locations, missing practical information, nobody in charge and no promotion. Measure visits, most viewed places, video plays, languages used and clicks on related services, combine them with visitor feedback and review the guide every season.
 date: 2026-02-18
 category: geo
 product: video-guide

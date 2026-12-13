@@ -2,6 +2,7 @@
 id: email-errores
 title: "Email marketing: errores frecuentes y cómo medir los resultados"
 description: Los fallos más comunes en las campañas de correo de los pequeños negocios y qué indicadores revisar después de cada envío para saber si tu email marketing funciona.
+summary: Los errores más comunes son escribir sin consentimiento, enviar lo mismo a todos, usar asuntos poco claros, meter demasiadas ideas en un correo, diseñar sin pensar en el móvil y no autenticar el dominio. Tras cada envío revisa entrega, apertura, clics, bajas, rebotes y conversiones, sobre todo clics y conversiones, porque la apertura es cada vez menos precisa.
 date: 2026-03-05
 category: marketing
 product: email-marketing

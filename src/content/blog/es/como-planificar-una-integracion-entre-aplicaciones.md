@@ -2,6 +2,7 @@
 id: integraciones-paso-a-paso
 title: Cómo planificar una integración entre aplicaciones paso a paso
 description: Una guía sencilla para elegir el primer proceso que conectar, describir qué debe ocurrir y reunir lo necesario antes de integrar tus herramientas.
+summary: Empieza por un solo proceso, el que más tiempo consume o más errores provoca, y describe cómo se hace hoy para eliminar pasos innecesarios. Formula la regla con «cuando… entonces…», anota herramientas, accesos y qué datos viajan, acuerda quién recibe el aviso si algo falla, prueba con casos reales y documenta el resultado.
 date: 2026-04-13
 category: automation
 product: system-integrations

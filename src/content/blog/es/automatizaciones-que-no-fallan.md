@@ -2,6 +2,7 @@
 id: integraciones-mantener
 title: "Automatizaciones que no fallan: errores comunes y cómo mantenerlas"
 description: Por qué una integración que funcionaba puede dejar de hacerlo, qué errores evitar al automatizar procesos y una lista de revisión sencilla para mantenerlas al día.
+summary: Una automatización deja de funcionar cuando cambian las herramientas que conecta: una API actualizada, un campo renombrado o una contraseña caducada. Para evitarlo, ten avisos de fallo, un responsable, cuentas de empresa y documentación, añade automatizaciones de una en una y haz cada mes una prueba real de las integraciones importantes.
 date: 2026-03-14
 category: automation
 product: system-integrations

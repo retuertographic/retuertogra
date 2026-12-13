@@ -2,6 +2,7 @@
 id: agente-voz
 title: Agente de voz con IA: cómo atender todas las llamadas sin saturar a tu equipo
 description: Qué es un agente de voz con inteligencia artificial, en qué negocios tiene sentido, qué tareas puede asumir al teléfono y qué preparar antes de activarlo.
+summary: Un agente de voz con IA atiende el teléfono con voz natural y mantiene una conversación: da información básica, gestiona reservas y citas, toma datos y deriva a una persona cuando hace falta. Funciona mejor si recibes muchas llamadas parecidas; antes de activarlo prepara las preguntas habituales, las reglas de derivación, el acceso a la agenda y el tono.
 date: 2026-10-20
 category: automation
 product: voice-agent

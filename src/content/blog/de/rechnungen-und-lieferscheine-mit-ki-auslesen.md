@@ -2,6 +2,7 @@
 id: facturas-ia-que-es
 title: "Rechnungen und Lieferscheine mit KI auslesen: was es ist und wann es sich lohnt"
 description: Wie das automatische Auslesen von Rechnungen und Lieferscheinen mit künstlicher Intelligenz funktioniert, welche Daten es erfasst, wohin es sie sendet und für wen es sich eignet.
+summary: Das System liest Rechnungen und Lieferscheine als PDF, Foto oder Scan, erfasst Lieferant, Datum, Beträge, Steuern und Positionen und überträgt sie in Tabellen oder an Ihr CRM oder ERP. Bei Zweifelsfällen gibt es Bescheid. Es lohnt sich, wenn Sie viele Lieferantendokumente erhalten und jemand feste Stunden mit dem Abtippen verbringt.
 date: 2026-06-12
 category: automation
 product: invoice-automation

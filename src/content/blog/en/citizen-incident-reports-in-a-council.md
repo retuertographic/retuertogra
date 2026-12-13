@@ -2,6 +2,7 @@
 id: incidencias-gestion-municipal
 title: "Citizen incident reports in a council: from report to resolution"
 description: How to organise the incidents residents report, from a broken street light to a pothole, so they arrive with a photo and location and nobody loses track of their status.
+summary: A council manages incidents well when each report follows four stages: the resident reports it with photos and location, it is classified and assigned to an owner, the team records the action, and the resident is notified on closure. Before launching an app, prepare clear categories, owners, shared statuses, a privacy notice and a communication plan.
 date: 2026-06-09
 category: apps
 product: citizen-incidents

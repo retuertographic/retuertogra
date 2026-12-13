@@ -2,6 +2,7 @@
 id: datos-obligaciones-basicas
 title: "Datenschutz für KMU und Selbstständige: die grundlegenden Pflichten"
 description: Was DSGVO und das spanische Datenschutzgesetz LOPDGDD von einem kleinen Unternehmen verlangen, das Kunden- oder Mitarbeiterdaten verarbeitet – verständlich erklärt, mit Checkliste für den Einstieg.
+summary: Jedes Unternehmen, das personenbezogene Daten verarbeitet, muss DSGVO und LOPDGDD einhalten, auch Selbstständige. Zu den Grundpflichten gehören eine Rechtsgrundlage, die Information der Betroffenen, ein Verzeichnis von Verarbeitungstätigkeiten, Verträge mit Auftragsverarbeitern, angemessene Sicherheit und die Meldung von Datenschutzverletzungen innerhalb von 72 Stunden.
 date: 2026-05-22
 category: maintenance
 product: data-protection
