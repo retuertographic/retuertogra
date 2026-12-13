@@ -7,6 +7,18 @@ import { categories } from "@/shop/catalog";
 import { shopCopy } from "@/shop/i18n";
 import { shopRouteHref } from "@/shop/routes";
 import type { BlogMenu } from "@/components/shop/shop-header";
+import { casesCopy } from "@/cases/i18n";
+import { casesHref } from "@/cases/routes";
+import { industriesCopy } from "@/industries/i18n";
+import { industriesHref } from "@/industries/routes";
+import { industryIds } from "@/industries/types";
+
+const industriesItem = (locale: Locale): NavItem => ({
+  label: industriesCopy[locale].ui.nav,
+  href: industriesHref(locale),
+  children: industryIds.map((id) => ({ label: industriesCopy[locale].industries[id].name, href: industriesHref(locale, id) })),
+});
+const casesItem = (locale: Locale): NavItem => ({ label: casesCopy[locale].ui.nav, href: casesHref(locale) });
 
 // Navigation partials, shared by every page (home, shop, blog, glossary, legal).
 
@@ -18,12 +30,16 @@ export function siteNav(locale: Locale): NavItem[] {
     {
       label: ui.services,
       href: shopRouteHref(locale, { type: "home" }),
-      children: categories.map((c) => ({
-        label: categoryCopy[c.id].name,
-        href: shopRouteHref(locale, { type: "category", id: c.id }),
-      })),
+      children: [
+        { label: ui.viewCatalog, href: shopRouteHref(locale, { type: "products" }) },
+        ...categories.map((c) => ({
+          label: categoryCopy[c.id].name,
+          href: shopRouteHref(locale, { type: "category", id: c.id }),
+        })),
+      ],
     },
-    { label: ui.products, href: shopRouteHref(locale, { type: "products" }) },
+    industriesItem(locale),
+    casesItem(locale),
     { label: blogUi[locale].blog, href: blogHref(locale) },
     { label: ui.contact, href: shopRouteHref(locale, { type: "contact" }) },
   ];
@@ -47,6 +63,8 @@ export function mainMenu(locale: Locale): NavItem[] {
         })),
       ],
     },
+    industriesItem(locale),
+    casesItem(locale),
     {
       label: blog.blog,
       href: blogHref(locale),

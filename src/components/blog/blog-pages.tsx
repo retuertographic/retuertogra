@@ -15,6 +15,7 @@ import { Breadcrumbs, type Crumb } from "@/components/shop/breadcrumbs";
 import { JsonLd } from "@/components/shop/json-ld";
 import { priceLine } from "@/components/shop/price";
 import { ShopCta } from "@/components/shop/shop-home";
+import { ContactShareBlock } from "@/components/contact/contact-share-block";
 import { btn, Container, Eyebrow, Icon, text } from "@/components/shop/ui";
 import { BlogBrowser } from "./blog-browser";
 import { formatDate, postCardData } from "./card-data";
@@ -275,9 +276,7 @@ export function ArticlePage({ locale, slug }: { locale: Locale; slug: string }) 
           </Container>
         </section>
       )}
-      <div className="pt-10 min-[1025px]:pt-24">
-        <ShopCta locale={locale} />
-      </div>
+      <ContactShareBlock locale={locale} path={post.href} title={post.title} />
       <JsonLd
         data={{
           "@context": "https://schema.org",

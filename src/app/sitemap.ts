@@ -4,6 +4,10 @@ import { type Locale, locales } from "@/i18n/config";
 import { siteHref } from "@/i18n/routing";
 import { allPosts, postAlternates } from "@/blog/content";
 import { blogHref, glossaryAlternates } from "@/blog/registry";
+import { cases } from "@/cases/catalog";
+import { casesAlternates } from "@/cases/routes";
+import { industriesAlternates } from "@/industries/routes";
+import { industryIds } from "@/industries/types";
 import { legalAlternates, legalDocIds } from "@/legal/registry";
 import { allShopRoutes, shopAlternates } from "@/shop/routes";
 
@@ -28,6 +32,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...entries(Object.fromEntries(locales.map((l) => [l, blogHref(l)])) as Record<Locale, string>, 0.7),
     ...allPosts("es").flatMap((p) => entries(postAlternates(p.id), 0.6)),
     ...entries(glossaryAlternates(), 0.5),
+    ...entries(industriesAlternates(), 0.8),
+    ...industryIds.flatMap((id) => entries(industriesAlternates(id), 0.7)),
+    ...entries(casesAlternates(), 0.7),
+    ...cases.flatMap((c) => entries(casesAlternates(c.id), 0.6)),
     ...legalDocIds.flatMap((id) => entries(legalAlternates(id), id === "faq" ? 0.5 : 0.3)),
     ...allShopRoutes().flatMap((route) =>
       entries(shopAlternates(route), route.type === "home" ? 0.9 : route.type === "product" ? 0.7 : 0.8),

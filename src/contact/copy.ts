@@ -39,7 +39,16 @@ export type BookingCopy = {
   waTime: string;
 };
 
-export type ContactCopy = { fields: FieldsCopy; booking: BookingCopy; waContactTitle: string };
+export type ShareBlockCopy = {
+  title: string;
+  intro: string;
+  share: string;
+  copyLink: string;
+  copied: string;
+  more: string;
+};
+
+export type ContactCopy = { fields: FieldsCopy; booking: BookingCopy; waContactTitle: string; block: ShareBlockCopy };
 
 const copy: Record<Locale, ContactCopy> = {
   es: {
@@ -76,6 +85,14 @@ const copy: Record<Locale, ContactCopy> = {
       waTime: "Hora",
     },
     waContactTitle: "Solicitud de contacto",
+    block: {
+      title: "¿Hablamos de tu proyecto?",
+      intro: "Déjanos tus datos y te respondemos por WhatsApp. Sin compromiso.",
+      share: "Compartir",
+      copyLink: "Copiar enlace",
+      copied: "Enlace copiado",
+      more: "Más opciones",
+    },
   },
   en: {
     fields: {
@@ -111,6 +128,14 @@ const copy: Record<Locale, ContactCopy> = {
       waTime: "Time",
     },
     waContactTitle: "Contact request",
+    block: {
+      title: "Shall we talk about your project?",
+      intro: "Leave your details and we will reply on WhatsApp. No obligation.",
+      share: "Share",
+      copyLink: "Copy link",
+      copied: "Link copied",
+      more: "More options",
+    },
   },
   de: {
     fields: {
@@ -146,6 +171,14 @@ const copy: Record<Locale, ContactCopy> = {
       waTime: "Uhrzeit",
     },
     waContactTitle: "Kontaktanfrage",
+    block: {
+      title: "Sprechen wir über Ihr Projekt?",
+      intro: "Hinterlassen Sie Ihre Daten, wir antworten per WhatsApp. Unverbindlich.",
+      share: "Teilen",
+      copyLink: "Link kopieren",
+      copied: "Link kopiert",
+      more: "Weitere Optionen",
+    },
   },
 };
 

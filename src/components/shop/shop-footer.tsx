@@ -5,6 +5,10 @@ import { type Locale, locales } from "@/i18n/config";
 import { dictionaries } from "@/i18n/dictionaries";
 import { type Alternates, siteHref } from "@/i18n/routing";
 import { blogHref, blogUi, glossaryHref } from "@/blog/registry";
+import { casesCopy } from "@/cases/i18n";
+import { casesHref } from "@/cases/routes";
+import { industriesCopy } from "@/industries/i18n";
+import { industriesHref } from "@/industries/routes";
 import { cn } from "@/lib/utils";
 import { categories } from "@/shop/catalog";
 import { shopCopy } from "@/shop/i18n";
@@ -70,6 +74,8 @@ export function ShopFooter({ locale, alternates }: { locale: Locale; alternates:
           <h2 className={heading}>{footer.information}</h2>
           <ul className="mt-4 space-y-2">
             {[
+              { label: industriesCopy[locale].ui.nav, href: industriesHref(locale) },
+              { label: casesCopy[locale].ui.nav, href: casesHref(locale) },
               { label: blogUi[locale].blog, href: blogHref(locale) },
               { label: blogUi[locale].glossary.name, href: glossaryHref(locale) },
               ...footer.infoLinks,

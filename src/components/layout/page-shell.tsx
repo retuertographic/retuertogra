@@ -12,8 +12,11 @@ import { shopRouteHref } from "@/shop/routes";
 import { BookingDialog } from "@/components/contact/booking-dialog";
 import { consentCopy } from "@/consent/copy";
 import { CookieConsent } from "./cookie-consent";
+import { BackToTop } from "./back-to-top";
 import { LiveChat } from "./live-chat";
 import { blogMenu, mainMenu, siteNav } from "./main-menu";
+
+const backToTopLabel: Record<Locale, string> = { es: "Volver arriba", en: "Back to top", de: "Nach oben" };
 
 /**
  * Page frame shared by every page: header (desktop nav + hamburger menu),
@@ -59,6 +62,7 @@ export function PageShell({
       <MobileCtaBar quoteHref={quoteHref(locale)} quoteLabel={ui.quoteShort} whatsappHref={whatsappHref(whatsappText ?? ui.whatsappMessage)} />
       <GlossaryPopover labels={{ see: blogUi[locale].glossary.seeInGlossary, close: blogUi[locale].glossary.close }} />
       <LiveChat />
+      <BackToTop label={backToTopLabel[locale]} />
       <CookieConsent copy={consentCopy(locale)} />
       <BookingDialog locale={locale} />
     </div>

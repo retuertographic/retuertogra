@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { BlogTeaser } from "@/components/blog/blog-pages";
+import { CasesTeaser } from "@/components/cases/case-pages";
+import { IndustriesTeaser } from "@/components/industries/industry-pages";
 import { PageShell } from "@/components/layout/page-shell";
 import { JsonLd } from "@/components/shop/json-ld";
 import { ShopHomePage } from "@/components/shop/shop-home";
@@ -38,7 +40,16 @@ export function homeMetadata(locale: Locale): Metadata {
 export function HomePage({ locale }: { locale: Locale }) {
   return (
     <PageShell locale={locale} alternates={homeAlternates()} activeHref={siteHref(locale)}>
-      <ShopHomePage locale={locale} beforeCta={<BlogTeaser locale={locale} />} />
+      <ShopHomePage
+        locale={locale}
+        beforeCta={
+          <>
+            <IndustriesTeaser locale={locale} />
+            <CasesTeaser locale={locale} />
+            <BlogTeaser locale={locale} />
+          </>
+        }
+      />
       <JsonLd data={organizationJsonLd(locale)} />
     </PageShell>
   );

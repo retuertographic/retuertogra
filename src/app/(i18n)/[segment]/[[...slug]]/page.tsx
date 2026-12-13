@@ -19,6 +19,13 @@ import { type Locale, localeConfig, locales } from "@/i18n/config";
 import { resolveSegment } from "@/i18n/routing";
 import { type LegalDocId, englishLegalSegments, legalDocIds, legalDocs, resolveLegalSlug } from "@/legal/registry";
 import { shopCopy } from "@/shop/i18n";
+import { CasePage, CasesIndexPage, caseMetadata, casesIndexMetadata } from "@/components/cases/case-pages";
+import { IndustriesIndexPage, IndustryPage, industriesIndexMetadata, industryMetadata } from "@/components/industries/industry-pages";
+import { casesCopy } from "@/cases/i18n";
+import { casesAlternates, casesHref, casesSlug, resolveCaseSlug } from "@/cases/routes";
+import { industriesCopy } from "@/industries/i18n";
+import { industriesAlternates, industriesHref, industriesSlug, resolveIndustrySlug } from "@/industries/routes";
+import type { IndustryId } from "@/industries/types";
 import { type ShopRoute, allShopRoutes, resolveShopRoute, shopAlternates, shopPath, shopRouteHref } from "@/shop/routes";
 
 type Params = { segment: string; slug?: string[] };
@@ -27,7 +34,15 @@ export function generateStaticParams(): Params[] {
   return locales.flatMap((locale) => {
     const { siteSegment, shopSegment } = localeConfig[locale];
     const legalSlugs = legalDocIds.map((id) => legalDocs[locale][id].slug);
-    const blogPaths = [[blogSlug[locale]], ...allPosts(locale).map((p) => [blogSlug[locale], p.slug]), [glossarySlug[locale]]];
+    const blogPaths = [
+      [blogSlug[locale]],
+      ...allPosts(locale).map((p) => [blogSlug[locale], p.slug]),
+      [glossarySlug[locale]],
+      [industriesSlug[locale]],
+      ...Object.values(industriesCopy[locale].industries).map((c) => [industriesSlug[locale], c.slug]),
+      [casesSlug[locale]],
+      ...Object.values(casesCopy[locale].cases).map((c) => [casesSlug[locale], c.slug]),
+    ];
     const site = siteSegment
       ? [
           { segment: siteSegment, slug: [] },
@@ -51,12 +66,24 @@ type Resolved =
   | { kind: "legal"; locale: Locale; doc: LegalDocId }
   | { kind: "blog"; locale: Locale; slug?: string }
   | { kind: "glossary"; locale: Locale }
+  | { kind: "industries"; locale: Locale; id?: IndustryId }
+  | { kind: "cases"; locale: Locale; id?: string }
   | { kind: "shop"; locale: Locale; route: ShopRoute };
 
 function resolveSitePath(locale: Locale, path: string[]): Resolved | null {
   const [first, second, ...rest] = path;
   if (rest.length) return null;
   if (first === glossarySlug[locale] && !second) return { kind: "glossary", locale };
+  if (first === industriesSlug[locale]) {
+    if (!second) return { kind: "industries", locale };
+    const id = resolveIndustrySlug(locale, second);
+    return id ? { kind: "industries", locale, id } : null;
+  }
+  if (first === casesSlug[locale]) {
+    if (!second) return { kind: "cases", locale };
+    const id = resolveCaseSlug(locale, second);
+    return id ? { kind: "cases", locale, id } : null;
+  }
   if (first === blogSlug[locale]) {
     if (!second) return { kind: "blog", locale };
     return allPosts(locale).some((p) => p.slug === second) ? { kind: "blog", locale, slug: second } : null;
@@ -66,7 +93,7 @@ function resolveSitePath(locale: Locale, path: string[]): Resolved | null {
 }
 
 function resolve({ segment, slug = [] }: Params): Resolved | null {
-  if (segment === blogSlug.en || segment === glossarySlug.en) return resolveSitePath("en", [segment, ...slug]);
+  if ([blogSlug.en, glossarySlug.en, industriesSlug.en, casesSlug.en].includes(segment)) return resolveSitePath("en", [segment, ...slug]);
   if (englishLegalSegments().includes(segment) && slug.length === 0) {
     const doc = resolveLegalSlug("en", segment);
     return doc ? { kind: "legal", locale: "en", doc } : null;
@@ -88,6 +115,8 @@ export async function generateMetadata({ params }: PageProps<"/[segment]/[[...sl
   if (resolved.kind === "legal") return legalMetadata(resolved.locale, resolved.doc);
   if (resolved.kind === "blog") return resolved.slug ? articleMetadata(resolved.locale, resolved.slug) : blogIndexMetadata(resolved.locale);
   if (resolved.kind === "glossary") return glossaryMetadata(resolved.locale);
+  if (resolved.kind === "industries") return resolved.id ? industryMetadata(resolved.locale, resolved.id) : industriesIndexMetadata(resolved.locale);
+  if (resolved.kind === "cases") return resolved.id ? caseMetadata(resolved.locale, resolved.id) : casesIndexMetadata(resolved.locale);
   return shopMetadata(resolved.locale, resolved.route);
 }
 
@@ -109,6 +138,22 @@ export default async function SegmentPage({ params }: PageProps<"/[segment]/[[..
     return (
       <PageShell locale={resolved.locale} alternates={glossaryAlternates()} activeHref={blogHref(resolved.locale)}>
         <GlossaryPage locale={resolved.locale} />
+      </PageShell>
+    );
+  }
+  if (resolved.kind === "industries") {
+    const { locale, id } = resolved;
+    return (
+      <PageShell locale={locale} alternates={industriesAlternates(id)} activeHref={industriesHref(locale)}>
+        {id ? <IndustryPage locale={locale} id={id} /> : <IndustriesIndexPage locale={locale} />}
+      </PageShell>
+    );
+  }
+  if (resolved.kind === "cases") {
+    const { locale, id } = resolved;
+    return (
+      <PageShell locale={locale} alternates={casesAlternates(id)} activeHref={casesHref(locale)}>
+        {id ? <CasePage locale={locale} id={id} /> : <CasesIndexPage locale={locale} />}
       </PageShell>
     );
   }
@@ -135,9 +180,8 @@ export default async function SegmentPage({ params }: PageProps<"/[segment]/[[..
   );
 }
 
-/** Shop nav item to underline: Products, Contact or Services (everything else). */
+/** Shop nav item to underline: Contact or Services (everything else, products included). */
 function activeNavHref(locale: Locale, route: ShopRoute): string {
-  if (route.type === "products") return shopRouteHref(locale, { type: "products" });
   if (route.type === "contact") return shopRouteHref(locale, { type: "contact" });
   return shopRouteHref(locale, { type: "home" });
 }

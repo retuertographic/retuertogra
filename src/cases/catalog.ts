@@ -1,0 +1,19 @@
+import { stockPhoto } from "@/lib/stock-photo";
+import { getIndustry } from "@/industries/catalog";
+import type { CaseStudy } from "./types";
+
+// Success cases (server only). Copy lives in ./i18n/<locale>.ts; photo in
+// images/stock/cases/<id>.webp, or its sector photo until added.
+const list: CaseStudy[] = [
+  { id: "ireauto", industry: "workshops", products: ["custom-website", "bodyshop-app", "whatsapp-chatbot", "web-maintenance"] },
+  { id: "ctr-mecanica", industry: "workshops", products: ["custom-website", "bodyshop-app", "whatsapp-chatbot", "seo-geo-llmo"] },
+  { id: "braut", industry: "advisory", products: ["custom-website", "web-maintenance", "data-protection", "seo-geo-llmo"] },
+  { id: "etiquetas-canarias", industry: "graphic-arts", products: ["custom-website", "whatsapp-chatbot", "seo-geo-llmo"] },
+  { id: "el-capricho", industry: "retail", products: ["menu-pos-sync", "system-integrations", "custom-website"], url: "https://elcaprichodecostadelsilencio.com/" },
+  { id: "bombay-babu", industry: "hospitality", products: ["custom-website", "whatsapp-chatbot", "menu-pos-sync"] },
+  { id: "el-puertito", industry: "associations", products: ["custom-website", "whatsapp-chatbot"], url: "https://elpuertitosemueve.com/socios/" },
+];
+
+export const cases = list.map((c) => ({ ...c, image: stockPhoto("cases", c.id, getIndustry(c.industry).image) }));
+export type CaseWithImage = (typeof cases)[number];
+export const getCase = (id: string) => cases.find((c) => c.id === id);

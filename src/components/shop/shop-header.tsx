@@ -156,8 +156,8 @@ export function ShopHeader({ locale, nav, menu, menuActiveHref, activeHref, home
           {nav.map((item) => {
             const active = item.href === activeHref;
             const link = cn(
-              "relative flex h-full items-center gap-1 px-3 font-figtree text-[15px] font-medium transition-colors xl:px-4",
-              active ? "text-brand-dark after:absolute after:inset-x-3 after:bottom-0 after:h-[3px] after:rounded-full after:bg-brand xl:after:inset-x-4" : "text-ink hover:text-brand-dark",
+              "relative flex h-full items-center gap-1 whitespace-nowrap px-2.5 font-figtree text-[15px] font-medium transition-colors xl:px-3.5",
+              active ? "text-brand-dark after:absolute after:inset-x-2.5 after:bottom-0 after:h-[3px] after:rounded-full after:bg-brand xl:after:inset-x-3.5" : "text-ink hover:text-brand-dark",
             );
             if (item.href === blogMenu.href) {
               return (
@@ -203,7 +203,7 @@ export function ShopHeader({ locale, nav, menu, menuActiveHref, activeHref, home
         <div className="hidden items-center gap-3 min-[1025px]:flex">
           {langMenu}
           <CartLink label={strings.cart} className={circle} />
-          <a href={quoteHref} className={cn(btn.primary, "h-11 px-5")}>
+          <a href={quoteHref} className={cn(btn.primary, "h-11 whitespace-nowrap px-5 max-[1199px]:hidden")}>
             {strings.quote}
           </a>
         </div>
