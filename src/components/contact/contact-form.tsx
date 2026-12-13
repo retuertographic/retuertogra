@@ -6,12 +6,13 @@ import { whatsappHref } from "@/components/shop/links";
 import { ContactFields, openWhatsapp } from "./contact-fields";
 
 /** Contact / quote form: the request is sent as a pre-filled WhatsApp message. */
-export function ContactForm({ locale, intro }: { locale: Locale; intro?: string }) {
+export function ContactForm({ locale, intro, idPrefix = "contact" }: { locale: Locale; intro?: string; idPrefix?: string }) {
   const c = contactCopy(locale);
   return (
     <ContactFields
+      locale={locale}
       copy={c.fields}
-      idPrefix="contact"
+      idPrefix={idPrefix}
       onWhatsapp={(d) =>
         openWhatsapp(
           whatsappHref(

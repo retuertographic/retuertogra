@@ -1,7 +1,9 @@
 "use client";
 
-import { Mail } from "lucide-react";
-import { useState } from "react";
+import { ChevronDown, Mail } from "lucide-react";
+import { useEffect, useMemo, useState } from "react";
+import type { Locale } from "@/i18n/config";
+import { defaultCountry, dialCodes, flag, pinnedCountries } from "@/contact/dial-codes";
 import { CONTACT_EMAIL_ENDPOINT } from "@/config/site";
 import type { ContactData, FieldsCopy } from "@/contact/copy";
 import { cn } from "@/lib/utils";
@@ -16,7 +18,7 @@ function validate(d: ContactData, t: FieldsCopy): Errors {
   const e: Errors = {};
   if (!d.name.trim()) e.name = t.required;
   if (!d.phone.trim()) e.phone = t.required;
-  else if (d.phone.replace(/\D/g, "").length < 9) e.phone = t.invalidPhone;
+  else if (!/^[\d\s().-]+$/.test(d.phone.trim()) || d.phone.replace(/\D/g, "").length < 6 || d.phone.replace(/\D/g, "").length > 14) e.phone = t.invalidPhone;
   if (!d.email.trim()) e.email = t.required;
   else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(d.email.trim())) e.email = t.invalidEmail;
   if (!d.message.trim()) e.message = t.required;
@@ -29,11 +31,13 @@ function validate(d: ContactData, t: FieldsCopy): Errors {
  * the booking pop-up.
  */
 export function ContactFields({
+  locale,
   copy,
   messagePlaceholder,
   idPrefix,
   onWhatsapp,
 }: {
+  locale: Locale;
   copy: FieldsCopy;
   messagePlaceholder?: string;
   idPrefix: string;
@@ -42,6 +46,8 @@ export function ContactFields({
   const [data, setData] = useState<ContactData>({ name: "", phone: "", email: "", message: "" });
   const [errors, setErrors] = useState<Errors>({});
   const [sent, setSent] = useState(false);
+  const [country, setCountry] = useState(defaultCountry[locale]);
+  const dial = dialCodes.find((c) => c.iso === country)?.dial ?? "+34";
   const set = (k: keyof ContactData) => (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
     setData((d) => ({ ...d, [k]: e.target.value }));
     if (errors[k]) setErrors((x) => ({ ...x, [k]: undefined }));
@@ -51,7 +57,7 @@ export function ContactFields({
     const found = validate(data, copy);
     setErrors(found);
     if (Object.keys(found).length) return;
-    onWhatsapp(data);
+    onWhatsapp({ ...data, phone: `${dial} ${data.phone.trim()}` });
     setSent(true);
   };
 
@@ -75,8 +81,25 @@ export function ContactFields({
   return (
     <form noValidate onSubmit={submit} className="space-y-4">
       {field("name", copy.name, "text", "name")}
-      <div className="grid gap-4 min-[560px]:grid-cols-2">
-        {field("phone", copy.phone, "tel", "tel")}
+      <div className="grid gap-4 min-[560px]:grid-cols-[1.25fr_1fr]">
+        <div>
+          <label htmlFor={`${idPrefix}-phone`} className="mb-1.5 block font-figtree text-sm font-semibold text-ink">{copy.phone}</label>
+          <div className="flex gap-2">
+            <PrefixSelect locale={locale} id={`${idPrefix}-prefix`} label={copy.prefix} value={country} onChange={setCountry} />
+            <input
+              id={`${idPrefix}-phone`}
+              type="tel"
+              inputMode="tel"
+              autoComplete="tel-national"
+              value={data.phone}
+              onChange={set("phone")}
+              aria-invalid={!!errors.phone}
+              aria-describedby={errors.phone ? `${idPrefix}-phone-error` : undefined}
+              className={cn(input, "min-w-0 flex-1")}
+            />
+          </div>
+          {errors.phone && <p id={`${idPrefix}-phone-error`} className="mt-1 font-figtree text-[13px] text-[#d64545]">{errors.phone}</p>}
+        </div>
         {field("email", copy.email, "email", "email")}
       </div>
       <div>
@@ -107,6 +130,50 @@ export function ContactFields({
       </div>
       {sent && <p role="status" className="rounded-[14px] bg-brand-soft px-4 py-3 font-figtree text-sm text-brand-dark">{copy.sent}</p>}
     </form>
+  );
+}
+
+/**
+ * Country code picker: a native <select> (keyboard and screen-reader friendly,
+ * native list on phones) laid transparently over a compact "flag + code" label.
+ * Country names are added after mount, in the visitor's language.
+ */
+function PrefixSelect({ locale, id, label, value, onChange }: { locale: Locale; id: string; label: string; value: string; onChange: (iso: string) => void }) {
+  const [mounted, setMounted] = useState(false);
+  useEffect(() => setMounted(true), []);
+  const options = useMemo(() => {
+    const names = mounted ? new Intl.DisplayNames([locale], { type: "region" }) : null;
+    const name = (iso: string) => names?.of(iso) ?? iso;
+    const pinned = pinnedCountries.map((iso) => dialCodes.find((c) => c.iso === iso)!);
+    const rest = dialCodes.filter((c) => !pinnedCountries.includes(c.iso)).sort((a, b) => name(a.iso).localeCompare(name(b.iso), locale));
+    return { pinned, rest, name };
+  }, [mounted, locale]);
+  const current = dialCodes.find((c) => c.iso === value);
+  const option = (c: (typeof dialCodes)[number]) => (
+    <option key={c.iso} value={c.iso}>
+      {`${flag(c.iso)} ${options.name(c.iso)} (${c.dial})`}
+    </option>
+  );
+
+  return (
+    <div className="relative shrink-0">
+      <select
+        id={id}
+        aria-label={label}
+        value={value}
+        onChange={(e) => onChange(e.target.value)}
+        className="peer absolute inset-0 z-10 size-full cursor-pointer opacity-0"
+      >
+        {options.pinned.map(option)}
+        <option disabled value="">──────────</option>
+        {options.rest.map(option)}
+      </select>
+      <span aria-hidden="true" className={cn(input, "pointer-events-none relative flex items-center gap-1.5 pr-9 peer-focus-visible:border-brand peer-focus-visible:ring-2 peer-focus-visible:ring-brand/30")}>
+        <span className="text-[17px] leading-none">{current && flag(current.iso)}</span>
+        <span>{current?.dial}</span>
+        <ChevronDown className="absolute right-3 size-4 text-muted" />
+      </span>
+    </div>
   );
 }
 

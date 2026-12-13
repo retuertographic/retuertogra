@@ -207,6 +207,7 @@ export function BookingDialog({ locale }: { locale: Locale }) {
 
           {step === 2 && day && hour !== null && (
             <ContactFields
+              locale={locale}
               copy={c.fields}
               idPrefix="booking"
               messagePlaceholder={t.messagePlaceholder}

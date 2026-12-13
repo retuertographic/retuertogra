@@ -12,7 +12,7 @@ import { ContactForm } from "@/components/contact/contact-form";
  * `{ height }` message the form posts. Without a form id it shows our own form,
  * which sends the request by WhatsApp.
  */
-export function CrmForm({ locale, ui, whatsappText }: { locale: Locale; ui: ShopUi; whatsappText: string }) {
+export function CrmForm({ locale, ui, whatsappText, idPrefix }: { locale: Locale; ui: ShopUi; whatsappText: string; idPrefix?: string }) {
   const formId = crmFormIds[locale];
   const frame = useRef<HTMLIFrameElement>(null);
   const [height, setHeight] = useState(680);
@@ -43,5 +43,5 @@ export function CrmForm({ locale, ui, whatsappText }: { locale: Locale; ui: Shop
   }
 
   // No CRM form yet: our own form, sent as a WhatsApp message.
-  return <ContactForm locale={locale} intro={whatsappText} />;
+  return <ContactForm locale={locale} intro={whatsappText} idPrefix={idPrefix} />;
 }

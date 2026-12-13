@@ -12,6 +12,7 @@ import { type Alternates, siteHref } from "@/i18n/routing";
 import { shopCopy } from "@/shop/i18n";
 import { shopRouteHref } from "@/shop/routes";
 import { BookingDialog } from "@/components/contact/booking-dialog";
+import { QuoteDialog } from "@/components/contact/quote-dialog";
 import { consentCopy } from "@/consent/copy";
 import { CookieConsent } from "./cookie-consent";
 import { BackToTop } from "./back-to-top";
@@ -67,6 +68,7 @@ export function PageShell({
       <BackToTop label={backToTopLabel[locale]} />
       <CookieConsent copy={consentCopy(locale)} />
       <BookingDialog locale={locale} />
+      <QuoteDialog locale={locale} ui={ui} whatsappText={whatsappText ?? ui.whatsappMessage} />
       <JsonLd data={siteGraphJsonLd(locale)} />
     </div>
   );

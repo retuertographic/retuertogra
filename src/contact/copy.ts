@@ -7,6 +7,7 @@ import type { Locale } from "@/i18n/config";
 export type FieldsCopy = {
   name: string;
   phone: string;
+  prefix: string;
   email: string;
   message: string;
   messagePlaceholder: string;
@@ -55,6 +56,7 @@ const copy: Record<Locale, ContactCopy> = {
     fields: {
       name: "Nombre",
       phone: "Teléfono",
+      prefix: "Prefijo internacional",
       email: "Email",
       message: "Mensaje",
       messagePlaceholder: "Cuéntanos qué necesitas",
@@ -98,6 +100,7 @@ const copy: Record<Locale, ContactCopy> = {
     fields: {
       name: "Name",
       phone: "Phone",
+      prefix: "Country code",
       email: "Email",
       message: "Message",
       messagePlaceholder: "Tell us what you need",
@@ -141,6 +144,7 @@ const copy: Record<Locale, ContactCopy> = {
     fields: {
       name: "Name",
       phone: "Telefon",
+      prefix: "Ländervorwahl",
       email: "E-Mail",
       message: "Nachricht",
       messagePlaceholder: "Erzählen Sie uns, was Sie brauchen",
