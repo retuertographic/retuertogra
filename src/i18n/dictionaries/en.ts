@@ -7,13 +7,13 @@ export const en: Dictionary = {
     title:
       "Retuerto Graphic Design | Tailored technology and marketing in Tenerife",
     description:
-      "We combine information technology and marketing to build personalised websites, apps, AI automations, design and campaigns that sell, inform and support.",
+      "We combine technology and marketing in tailored websites, apps, AI, design and campaigns that sell, inform and support, so you reach the people you want listening.",
   },
   header: { switchTo: "Switch to", cart: "Go to the online shop", toggleMenu: "Toggle menu" },
   footer: {
     slogan: "Connecting experiences",
     about:
-      "We connect the experience of selling, informing, supporting and communicating. We know many sectors, we think like your customers and we care about the visuals: if it doesn't catch the eye, it doesn't connect.",
+      "We connect the experience of selling, informing, supporting and communicating with the people you want listening. We know many sectors, we think like your customers and we care about the visuals: if it doesn't catch the eye, it doesn't connect.",
     shop: { label: "Shop", href: shopHref("en") },
     information: "Information",
     infoLinks: legalFooterLinks("en"),

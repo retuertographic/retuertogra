@@ -9,13 +9,13 @@ export const de: Dictionary = {
     title:
       "Retuerto Graphic Design | Maßgeschneiderte Technologie und Marketing auf Teneriffa",
     description:
-      "Wir verbinden Informationstechnologie und Marketing zu personalisierten Websites, Apps, KI-Automatisierungen, Design und Kampagnen, die verkaufen, informieren und unterstützen.",
+      "Wir verbinden Technologie und Marketing zu maßgeschneiderten Websites, Apps, KI, Design und Kampagnen, die verkaufen, informieren und unterstützen – damit Sie die Menschen erreichen, von denen Sie gehört werden möchten.",
   },
   header: { switchTo: "Wechseln zu", cart: "Zum Onlineshop", toggleMenu: "Menü umschalten" },
   footer: {
     slogan: "Erlebnisse verbinden",
     about:
-      "Wir verbinden das Erlebnis des Verkaufens, Informierens, Unterstützens und Kommunizierens. Wir kennen viele Branchen, denken wie Ihre Kunden und achten auf das Visuelle: Was nicht ins Auge fällt, verbindet nicht.",
+      "Wir verbinden das Erlebnis des Verkaufens, Informierens, Unterstützens und Kommunizierens mit den Menschen, von denen Sie gehört werden möchten. Wir kennen viele Branchen, denken wie Ihre Kunden und achten auf das Visuelle: Was nicht ins Auge fällt, verbindet nicht.",
     shop: { label: "Shop", href: shopHref("de") },
     information: "Informationen",
     infoLinks: legalFooterLinks("de"),

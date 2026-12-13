@@ -105,7 +105,7 @@ export const en: ShopCopy = {
         items: [
           { label: "Why", title: "Personalisation is our value", body: "A business stands out through price, through offering something nobody else has, or through how it delivers its service. We focus on the last one: every project starts from your business, your audience and the way you work, not from a template." },
           { label: "What we do", title: "We fuse technology and marketing", body: "Websites, apps, AI automations, design, video and campaigns that work together so your organisation's communication sells, informs and supports in the best possible way." },
-          { label: "Who we are", title: "Retuerto Graphic Design", body: "Marketing and information technology specialists in Santa Cruz de Tenerife. We work in Spanish, English and German so your audience identifies with your message and you speak to the people who want to listen." },
+          { label: "Who we are", title: "Retuerto Graphic Design", body: "Marketing and information technology specialists in Santa Cruz de Tenerife. We've worked across very different sectors, we know their business and monetisation models, and we put ourselves in your customers' shoes. We back it with visual design that catches the eye and a practical, human approach on every channel, in Spanish, English and German, so your message reaches the people you want listening." },
         ],
       },
       experience: {
@@ -115,7 +115,7 @@ export const en: ShopCopy = {
           "The experience of selling, of finding information, of getting support and of communicating. Digital environments are often a translation of what we do in real life: the more practical and human we are, the better we connect, whatever the channel.",
         items: [
           { title: "We know your sector", body: "We've worked across very different sectors and understand their business and monetisation models. We start from how your organisation works and makes money, not from a generic idea." },
-          { title: "We think like your customers", body: "We put ourselves in the shoes of our clients' customers and of everyone who deals with your organisation, to speak to those who want to listen and to those you want listening." },
+          { title: "We think like your customers", body: "We put ourselves in the shoes of our clients' customers and of everyone who deals with your organisation, so your message reaches the people you want listening." },
           { title: "If it doesn't catch the eye, it doesn't connect", body: "Every message comes with graphic and visual design to match: attractive, surprising and memorable." },
           { title: "Practical and human on every channel", body: "We design each interaction as if it were face to face: clear, approachable and useful, whether on the web, in an app, on WhatsApp or by email." },
         ],
@@ -129,7 +129,7 @@ export const en: ShopCopy = {
       customHeading: "Projects we adapt to your business.",
       customNote: "We'll prepare a no-obligation proposal.",
       ctaTitle: "Can't find what you're looking for?",
-      ctaBody: "Tell us your idea and we'll help you define the solution, scope and budget.",
+      ctaBody: "Tell us your idea and who you want listening, and we'll help you define the solution, scope and budget.",
     },
     products: {
       slug: "products",

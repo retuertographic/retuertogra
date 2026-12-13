@@ -106,7 +106,7 @@ export const de: ShopCopy = {
         items: [
           { label: "Warum", title: "Personalisierung ist unser Wert", body: "Ein Unternehmen hebt sich durch den Preis ab, durch ein Angebot, das sonst niemand hat, oder durch die Art, wie es seine Leistung erbringt. Wir setzen auf Letzteres: Jedes Projekt beginnt bei Ihrem Unternehmen, Ihrer Zielgruppe und Ihrer Arbeitsweise, nicht bei einer Vorlage." },
           { label: "Was wir tun", title: "Wir verbinden Technologie und Marketing", body: "Websites, Apps, KI-Automatisierungen, Design, Video und Kampagnen, die zusammenwirken, damit die Kommunikation Ihrer Organisation bestmöglich verkauft, informiert und unterstützt." },
-          { label: "Wer wir sind", title: "Retuerto Graphic Design", body: "Spezialisten für Marketing und Informationstechnologie in Santa Cruz de Teneriffa. Wir arbeiten auf Spanisch, Englisch und Deutsch, damit sich Ihre Zielgruppe mit Ihrer Botschaft identifiziert und Sie die Menschen ansprechen, die Ihnen zuhören wollen." },
+          { label: "Wer wir sind", title: "Retuerto Graphic Design", body: "Spezialisten für Marketing und Informationstechnologie in Santa Cruz de Teneriffa. Wir haben in sehr unterschiedlichen Branchen gearbeitet, kennen ihre Geschäfts- und Monetarisierungsmodelle und versetzen uns in die Lage Ihrer Kunden. Dazu kommen ein Design, das ins Auge fällt, und ein praktischer, menschlicher Umgang auf jedem Kanal – auf Spanisch, Englisch und Deutsch –, damit Ihre Botschaft die Menschen erreicht, von denen Sie gehört werden möchten." },
         ],
       },
       experience: {
@@ -116,7 +116,7 @@ export const de: ShopCopy = {
           "Das Erlebnis des Verkaufens, des Sich-Informierens, des Supports und der Kommunikation. Digitale Umgebungen sind oft eine Übertragung dessen, was wir im echten Leben tun: Je praktischer und menschlicher wir sind, desto besser verbinden wir – unabhängig vom Kanal.",
         items: [
           { title: "Wir kennen Ihre Branche", body: "Wir haben in sehr unterschiedlichen Branchen gearbeitet und verstehen deren Geschäfts- und Monetarisierungsmodelle. Wir gehen davon aus, wie Ihr Unternehmen funktioniert und Geld verdient, nicht von einer Standardidee." },
-          { title: "Wir denken wie Ihre Kunden", body: "Wir versetzen uns in die Lage der Kunden unserer Kunden und aller Menschen, die mit Ihrem Unternehmen zu tun haben – um die anzusprechen, die zuhören wollen, und die, von denen Sie gehört werden möchten." },
+          { title: "Wir denken wie Ihre Kunden", body: "Wir versetzen uns in die Lage der Kunden unserer Kunden und aller Menschen, die mit Ihrem Unternehmen zu tun haben – damit Ihre Botschaft die Menschen erreicht, von denen Sie gehört werden möchten." },
           { title: "Was nicht ins Auge fällt, verbindet nicht", body: "Jede Botschaft begleiten wir mit passendem Grafik- und Visual-Design: attraktiv, überraschend und einprägsam." },
           { title: "Praktisch und menschlich auf jedem Kanal", body: "Wir gestalten jede Interaktion, als fände sie von Angesicht zu Angesicht statt: klar, nahbar und nützlich – ob auf der Website, in einer App, per WhatsApp oder per E-Mail." },
         ],
@@ -130,7 +130,7 @@ export const de: ShopCopy = {
       customHeading: "Projekte, die wir an Ihr Unternehmen anpassen.",
       customNote: "Sie erhalten ein unverbindliches Angebot.",
       ctaTitle: "Nicht das Richtige dabei?",
-      ctaBody: "Erzählen Sie uns von Ihrer Idee – wir helfen bei Lösung, Umfang und Budget.",
+      ctaBody: "Erzählen Sie uns von Ihrer Idee und von wem Sie gehört werden möchten – wir helfen bei Lösung, Umfang und Budget.",
     },
     products: {
       slug: "produkte",

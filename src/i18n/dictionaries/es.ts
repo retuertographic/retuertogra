@@ -8,7 +8,7 @@ export const es: Dictionary = {
     title:
       "Retuerto Graphic Design | Tecnología y marketing a medida en Tenerife",
     description:
-      "Unimos tecnologías de la información y marketing para crear webs, apps, automatizaciones con IA, diseño y campañas personalizadas que venden, informan y dan soporte.",
+      "Unimos tecnología y marketing en webs, apps, IA, diseño y campañas a medida que venden, informan y dan soporte, para que llegues a quien quieres que te escuche.",
   },
   header: {
     switchTo: "Cambiar a",
@@ -18,7 +18,7 @@ export const es: Dictionary = {
   footer: {
     slogan: "Conectando experiencias",
     about:
-      "Conectamos la experiencia de vender, informar, dar soporte y comunicar. Conocemos muchos sectores, pensamos como tus clientes y cuidamos lo visual: si no entra por los ojos, no conecta.",
+      "Conectamos la experiencia de vender, informar, dar soporte y comunicar con quien quieres que te escuche. Conocemos muchos sectores, pensamos como tus clientes y cuidamos lo visual: si no entra por los ojos, no conecta.",
     shop: { label: "Tienda", href: shopHref("es") },
     information: "Información",
     infoLinks: legalFooterLinks("es"),
