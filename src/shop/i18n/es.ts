@@ -98,7 +98,7 @@ export const es: ShopCopy = {
       titleLead: "Tecnología y marketing",
       titleAccent: "a la medida de tu negocio",
       intro:
-        "Cada organización es distinta, por eso nada de lo que hacemos es de serie. Unimos tecnologías de la información y marketing para que tu comunicación venda, informe y dé soporte, y llegue a quien te quiere escuchar.",
+        "Cada organización es distinta, por eso nada de lo que hacemos es de serie. Unimos tecnologías de la información y marketing para que tu comunicación venda, informe y dé soporte, y llegue a quien quieres que te escuche.",
       pillars: {
         eyebrow: "Por qué · Qué · Quién",
         title: "Lo que nos diferencia es cómo lo hacemos",

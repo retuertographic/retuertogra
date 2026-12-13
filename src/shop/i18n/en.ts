@@ -98,7 +98,7 @@ export const en: ShopCopy = {
       titleLead: "Technology and marketing",
       titleAccent: "tailored to your business",
       intro:
-        "Every organisation is different, so nothing we do is off the shelf. We combine information technology and marketing so your communication sells, informs and supports, and reaches the people who want to hear from you.",
+        "Every organisation is different, so nothing we do is off the shelf. We combine information technology and marketing so your communication sells, informs and supports, and reaches the people you want listening.",
       pillars: {
         eyebrow: "Why · What · Who",
         title: "What sets us apart is how we do it",

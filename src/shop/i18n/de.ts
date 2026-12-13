@@ -99,7 +99,7 @@ export const de: ShopCopy = {
       titleLead: "Technologie und Marketing",
       titleAccent: "maßgeschneidert für Ihr Unternehmen",
       intro:
-        "Jede Organisation ist anders, deshalb ist nichts, was wir tun, von der Stange. Wir verbinden Informationstechnologie und Marketing, damit Ihre Kommunikation verkauft, informiert und unterstützt und die Menschen erreicht, die Ihnen zuhören wollen.",
+        "Jede Organisation ist anders, deshalb ist nichts, was wir tun, von der Stange. Wir verbinden Informationstechnologie und Marketing, damit Ihre Kommunikation verkauft, informiert und unterstützt und die Menschen erreicht, von denen Sie gehört werden möchten.",
       pillars: {
         eyebrow: "Warum · Was · Wer",
         title: "Was uns unterscheidet, ist das Wie",
