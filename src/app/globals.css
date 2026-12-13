@@ -16,7 +16,7 @@
   --font-inter: var(--font-inter), sans-serif;
   /* retuertographicdesign.com palette */
   --color-rg-green: #99c02a;
-  --color-rg-green-dark: #86a825;
+  --color-rg-green-dark: #4a7322;
   --color-rg-blue: #4a90e2;
   --color-rg-navy: #032e82;
   --color-rg-ink: #1a1a1a;
@@ -27,6 +27,7 @@
      already maps to var(--muted). */
   --color-brand: var(--brand);
   --color-brand-dark: var(--brand-dark);
+  --color-brand-deep: var(--brand-deep);
   --color-brand-soft: var(--brand-soft);
   --color-ink: var(--ink);
   --color-surface: var(--surface);
@@ -215,7 +216,9 @@
    on the site and the shop. */
 :root {
   --brand: #84bc41;
-  --brand-dark: #5b8c2a;
+  /* Text/button green: 5.0–5.6:1 on white, surface and soft (WCAG AA). */
+  --brand-dark: #4a7322;
+  --brand-deep: #3f651d;
   --brand-soft: #eef6e4;
   --ink: #232323;
   --surface: #f5f5f1;
@@ -283,3 +286,6 @@
 
 /* Static cookie notice: hidden before paint for visitors who already chose (see consent/store.ts). */
 html[data-consent="dismissed"] [data-consent-banner="ssr"] { display: none; }
+
+/* Eyebrow on dark sections: the light brand green (6.9:1 on --ink). */
+.shop-ui .eyebrow.text-brand { color: var(--brand); }

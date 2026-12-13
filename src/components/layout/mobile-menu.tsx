@@ -75,7 +75,7 @@ export function MobileMenu({ items, activeHref, quote, onNavigate }: MobileMenuP
       <a
         href={quote.href}
         onClick={onNavigate}
-        className="mt-4 flex h-12 w-full items-center justify-center rounded-full bg-brand font-figtree text-[15px] font-semibold text-white transition-colors hover:bg-brand-dark"
+        className="mt-4 flex h-12 w-full items-center justify-center rounded-full bg-brand-dark font-figtree text-[15px] font-semibold text-white transition-colors hover:bg-brand-deep"
       >
         {quote.label}
       </a>

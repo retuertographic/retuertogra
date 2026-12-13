@@ -65,7 +65,7 @@ export function GlossaryBrowser({
         )}
         {visible.map(({ letter, entries }) => (
           <section key={letter} id={`letra-${letter}`} className="scroll-mt-44 min-[1025px]:scroll-mt-40" aria-labelledby={`h-letra-${letter}`}>
-            <h2 id={`h-letra-${letter}`} className="flex size-12 items-center justify-center rounded-full bg-brand font-poppins text-xl font-bold text-white">
+            <h2 id={`h-letra-${letter}`} className="flex size-12 items-center justify-center rounded-full bg-brand-dark font-poppins text-xl font-bold text-white">
               {letter}
             </h2>
             <dl className="mt-5 grid gap-4 min-[768px]:grid-cols-2 min-[1025px]:gap-5">

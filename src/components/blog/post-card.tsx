@@ -39,7 +39,7 @@ export function PostCard({ data, featured, priority }: { data: PostCardData; fea
             <p className="font-figtree text-[13px] text-muted">
               <time dateTime={data.date}>{data.dateLabel}</time> · {data.minutesLabel}
             </p>
-            <span className="flex size-10 shrink-0 items-center justify-center rounded-full bg-ink text-white transition-colors group-hover:bg-brand" aria-hidden="true">
+            <span className="flex size-10 shrink-0 items-center justify-center rounded-full bg-ink text-white transition-colors group-hover:bg-brand-dark" aria-hidden="true">
               <ArrowRight className="size-[18px]" strokeWidth={1.8} />
             </span>
           </div>

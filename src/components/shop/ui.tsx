@@ -9,7 +9,7 @@ const pill =
   "inline-flex h-12 items-center justify-center gap-2 rounded-full px-6 text-center font-figtree text-[15px] font-semibold leading-none transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand";
 
 export const btn = {
-  primary: cn(pill, "bg-brand text-white hover:bg-brand-dark"),
+  primary: cn(pill, "bg-brand-dark text-white hover:bg-brand-deep"),
   secondary: cn(pill, "border border-ink bg-transparent text-ink hover:bg-ink hover:text-white"),
   dark: cn(pill, "bg-ink text-white hover:bg-black"),
   light: cn(pill, "bg-white text-ink hover:bg-brand-soft"),

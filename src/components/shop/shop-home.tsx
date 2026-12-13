@@ -117,7 +117,7 @@ function Categories({ locale }: { locale: Locale }) {
                 <p className="mt-1.5 hidden font-figtree text-sm leading-[1.5] text-muted min-[1025px]:block">{data.summary}</p>
                 <span className="mt-auto hidden items-center justify-between pt-5 min-[1025px]:flex">
                   <span className="font-figtree text-sm font-semibold text-brand-dark">{ui.viewServices}</span>
-                  <span className="flex size-9 items-center justify-center rounded-full border border-line text-ink transition-colors group-hover:border-brand group-hover:bg-brand group-hover:text-white">
+                  <span className="flex size-9 items-center justify-center rounded-full border border-line text-ink transition-colors group-hover:border-brand-dark group-hover:bg-brand-dark group-hover:text-white">
                     <ArrowRight className="size-4" strokeWidth={1.8} aria-hidden="true" />
                   </span>
                 </span>
@@ -138,7 +138,7 @@ function Steps({ locale }: { locale: Locale }) {
       <ol className="grid gap-3 min-[1025px]:grid-cols-3 min-[1025px]:gap-6">
         {steps.items.map((step, i) => (
           <li key={step.title} className="flex gap-4 rounded-[20px] bg-surface p-5 min-[1025px]:p-6">
-            <span className="flex size-10 shrink-0 items-center justify-center rounded-full bg-brand font-poppins text-base font-bold text-white">{i + 1}</span>
+            <span className="flex size-10 shrink-0 items-center justify-center rounded-full bg-brand-dark font-poppins text-base font-bold text-white">{i + 1}</span>
             <span>
               <span className="block font-poppins text-[17px] font-semibold text-ink">{step.title}</span>
               <span className="mt-1 block font-figtree text-[15px] leading-[1.5] text-muted">{step.body}</span>

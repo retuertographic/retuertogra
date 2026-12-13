@@ -41,7 +41,7 @@ export function ProductCard({ data, priority }: { data: ProductCardData; priorit
           <span
             className={cn(
               "absolute left-3 top-3 rounded-full px-3 py-1 font-figtree text-xs font-bold",
-              data.badge.kind === "subscription" ? "bg-brand text-white" : "bg-white text-ink",
+              data.badge.kind === "subscription" ? "bg-brand-dark text-white" : "bg-white text-ink",
             )}
           >
             {data.badge.label}
@@ -72,7 +72,7 @@ export function ProductCard({ data, priority }: { data: ProductCardData; priorit
             aria-hidden="true"
             className={cn(
               "relative z-10 flex size-12 shrink-0 items-center justify-center rounded-full transition-colors",
-              data.action === "cart" ? "bg-brand text-white group-hover:bg-brand-dark" : "bg-ink text-white group-hover:bg-black",
+              data.action === "cart" ? "bg-brand-dark text-white group-hover:bg-brand-deep" : "bg-ink text-white group-hover:bg-black",
             )}
           >
             {data.action === "cart" ? <ShoppingCart className="size-5" strokeWidth={1.8} /> : <ArrowRight className="size-5" strokeWidth={1.8} />}

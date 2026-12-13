@@ -15,7 +15,7 @@ import { cn } from "@/lib/utils";
 
 const btnBase = "h-[45px] w-full rounded-[6px] border px-2 leading-tight font-figtree text-[15px] font-medium transition-opacity hover:opacity-90";
 const btn = {
-  accept: cn(btnBase, "border-[#86a825] bg-[#86a825] text-white"),
+  accept: cn(btnBase, "border-[#4a7322] bg-[#4a7322] text-white hover:bg-[#3f651d]"),
   deny: cn(btnBase, "border-[#f2f2f2] bg-[#f9f9f9] text-[#222222]"),
   settings: cn(btnBase, "border-[#f2f2f2] bg-[#f9f9f9] text-[#333333]"),
 };
@@ -31,7 +31,7 @@ function Toggle({ checked, onChange, label }: { checked: boolean; onChange: (v: 
         e.preventDefault(); // inside <summary>: don't fold the category
         onChange(!checked);
       }}
-      className={cn("relative h-[20px] w-[40px] shrink-0 rounded-full transition-colors", checked ? "bg-[#86a825]" : "bg-[#F56E28]")}
+      className={cn("relative h-[20px] w-[40px] shrink-0 rounded-full transition-colors", checked ? "bg-[#4a7322]" : "bg-[#F56E28]")}
     >
       <span className={cn("absolute top-[3px] size-[14px] rounded-full bg-white transition-[left]", checked ? "left-[23px]" : "left-[3px]")} />
     </button>
@@ -101,7 +101,7 @@ function Banner({ copy, ssr = false }: { copy: ConsentCopy; ssr?: boolean }) {
 
       <nav className="mt-3 flex flex-wrap justify-center gap-x-4 gap-y-1 text-[12px]" aria-label={copy.title}>
         {copy.links.map((l) => (
-          <a key={l.href} href={l.href} className="text-[#86a825] underline-offset-2 hover:underline">{l.label}</a>
+          <a key={l.href} href={l.href} className="text-[#4a7322] underline-offset-2 hover:underline">{l.label}</a>
         ))}
       </nav>
     </div>

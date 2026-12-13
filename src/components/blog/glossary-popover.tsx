@@ -110,7 +110,7 @@ export function GlossaryPopover({ labels }: { labels: { see: string; close: stri
           </button>
         </div>
         <p className="mt-2 font-figtree text-[15px] leading-[1.55] text-muted">{open.def}</p>
-        <a href={open.href} className="mt-5 flex h-12 w-full items-center justify-center rounded-full bg-brand font-figtree text-[15px] font-semibold text-white">
+        <a href={open.href} className="mt-5 flex h-12 w-full items-center justify-center rounded-full bg-brand-dark font-figtree text-[15px] font-semibold text-white">
           {labels.see}
         </a>
       </div>
