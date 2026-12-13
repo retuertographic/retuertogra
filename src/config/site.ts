@@ -96,10 +96,17 @@ export const mapEmbedUrl =
  * Social profiles shown in the shop footer. Only entries with a URL are rendered
  * (the old site linked them to "#"); fill them in to show the icons.
  */
-export const SOCIAL_LINKS: { network: "facebook" | "instagram" | "x" | "linkedin"; url: string | null }[] = [
-  // Google share link given by the client; replace with the facebook.com/<page> URL when available.
-  { network: "facebook", url: "https://share.google/HIFfyFEWCpsm9ZlFQ" },
+/**
+ * Google Business Profile (Knowledge Graph id /g/1hhjltcmj): shows the business
+ * panel with its reviews and the "Write a review" button. Linked from the
+ * footer ("Reviews on Google") and listed in the organization's sameAs.
+ */
+export const GOOGLE_BUSINESS_URL = "https://www.google.com/search?kgmid=/g/1hhjltcmj&q=Retuerto+Graphic+Design";
+
+export const SOCIAL_LINKS: { network: "facebook" | "instagram" | "x" | "linkedin" | "google"; url: string | null }[] = [
+  { network: "facebook", url: "https://www.facebook.com/retuertographic/" },
   { network: "instagram", url: "https://www.instagram.com/retuertographic" },
+  { network: "google", url: GOOGLE_BUSINESS_URL },
   { network: "x", url: null },
   { network: "linkedin", url: null },
 ];

@@ -7,20 +7,22 @@ origen de la configuración de GitHub Pages, así que al poner un dominio propio
 llms.txt, datos estructurados e imágenes de compartir se regeneran solos con el
 dominio nuevo en el siguiente despliegue.
 
-## Antes de migrar (decisiones)
+## Decisiones tomadas
 
-1. **Dominio**: ¿`retuertographicdesign.com` o un subdominio (p. ej. `www.`)?
-2. **WordPress y WooCommerce**: hoy viven en `retuertographicdesign.com`, y los
-   botones de compra y el carrito enlazan allí (`WOO_ORIGIN` en
-   `src/config/site.ts`). Si la web nueva ocupa ese dominio, la tienda tiene que
-   pasar a un subdominio (p. ej. `tienda.retuertographicdesign.com`) y fijar
-   `NEXT_PUBLIC_WOO_ORIGIN` con esa dirección.
-3. **Direcciones antiguas**: GitHub Pages no admite redirecciones 301 de
-   servidor. Para conservar el posicionamiento de las URLs de WordPress que
-   cambian de dirección se pueden generar páginas de redirección (canonical +
-   meta refresh) o servir la web detrás de un proxy/CDN con reglas 301
-   (p. ej. Cloudflare). Hace falta la lista de URLs antiguas con tráfico
-   (Search Console → Páginas).
+1. **Tienda**: WooCommerce pasa a `https://shop.retuertographicdesign.com`.
+   Cuando la tienda esté allí, crear la variable del repositorio `WOO_ORIGIN`
+   con esa dirección (Settings → Secrets and variables → Actions → Variables) y
+   volver a desplegar: botones de compra, carrito y redirecciones de la tienda
+   apuntarán al subdominio. Hasta entonces siguen en `retuertographicdesign.com`.
+2. **Direcciones antiguas**: páginas de redirección estáticas, generadas en cada
+   despliegue por `scripts/redirects.mjs` (canonical + meta refresh). Cubren los
+   servicios, «sobre nosotros», contacto y citas (EN y ES) y las páginas de
+   WooCommerce (carrito, pago, cuenta, productos). Las legales, `/shop/`,
+   `/blog/`, `/faq/` y `/case-studies/` ya conservan su dirección. El contenido de
+   demostración del tema antiguo se deja en 404 a propósito.
+   - Si el dominio de la web y `WOO_ORIGIN` coinciden, el script omite las
+     redirecciones de la tienda para no crear bucles: **configura `WOO_ORIGIN`
+     antes de migrar**.
 
 ## Pasos el día de la migración
 

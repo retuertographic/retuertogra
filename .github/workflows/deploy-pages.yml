@@ -46,6 +46,9 @@ jobs:
           # Search Console / Bing verification (repository variables; optional).
           NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION: ${{ vars.GOOGLE_SITE_VERIFICATION }}
           NEXT_PUBLIC_BING_SITE_VERIFICATION: ${{ vars.BING_SITE_VERIFICATION }}
+          # WooCommerce store origin (repository variable). Set to
+          # https://shop.retuertographicdesign.com once the store lives there.
+          NEXT_PUBLIC_WOO_ORIGIN: ${{ vars.WOO_ORIGIN }}
 
       - name: Disable Jekyll
         run: touch out/.nojekyll

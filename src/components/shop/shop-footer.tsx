@@ -1,6 +1,6 @@
 import Image from "next/image";
-import { FacebookIcon, InstagramIcon, LinkedInIcon, XTwitterIcon } from "@/components/layout/icons";
-import { ASSET_BASE, BUSINESS, SOCIAL_LINKS, mapAddress } from "@/config/site";
+import { FacebookIcon, GoogleIcon, InstagramIcon, LinkedInIcon, XTwitterIcon } from "@/components/layout/icons";
+import { ASSET_BASE, BUSINESS, GOOGLE_BUSINESS_URL, SOCIAL_LINKS, mapAddress } from "@/config/site";
 import { type Locale, locales } from "@/i18n/config";
 import { dictionaries } from "@/i18n/dictionaries";
 import { type Alternates, siteHref } from "@/i18n/routing";
@@ -17,7 +17,9 @@ import { ManageConsentLink } from "@/components/layout/cookie-consent";
 import { consentCopy } from "@/consent/copy";
 import { Container } from "./ui";
 
-const socialIcons = { facebook: FacebookIcon, instagram: InstagramIcon, x: XTwitterIcon, linkedin: LinkedInIcon };
+const socialIcons = { facebook: FacebookIcon, instagram: InstagramIcon, x: XTwitterIcon, linkedin: LinkedInIcon, google: GoogleIcon };
+const socialLabels = { facebook: "Facebook", instagram: "Instagram", x: "X", linkedin: "LinkedIn", google: "Google Business Profile" };
+const reviewsLabel: Record<Locale, string> = { es: "Opiniones en Google", en: "Reviews on Google", de: "Bewertungen auf Google" };
 const heading = "font-poppins text-base font-semibold text-ink";
 const link = "font-figtree text-[15px] leading-6 text-muted transition-colors hover:text-brand-dark";
 
@@ -45,7 +47,7 @@ export function ShopFooter({ locale, alternates }: { locale: Locale; alternates:
                       href={url!}
                       target="_blank"
                       rel="noopener noreferrer"
-                      aria-label={network}
+                      aria-label={socialLabels[network]}
                       className="flex size-10 items-center justify-center rounded-full border border-line bg-white text-ink transition-colors hover:border-brand hover:text-brand-dark"
                     >
                       <Icon className="size-4" />
@@ -55,6 +57,10 @@ export function ShopFooter({ locale, alternates }: { locale: Locale; alternates:
               })}
             </ul>
           )}
+          <a href={GOOGLE_BUSINESS_URL} target="_blank" rel="noopener noreferrer" className={cn(link, "mt-4 inline-flex items-center gap-2 font-semibold text-ink")}>
+            <GoogleIcon className="size-3.5" />
+            {reviewsLabel[locale]}
+          </a>
         </div>
 
         <div>
