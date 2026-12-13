@@ -280,3 +280,6 @@
 @media (max-width: 1024px) {
   #arcontactus.arcu-widget.arcu-message { bottom: calc(88px + env(safe-area-inset-bottom)) !important; }
 }
+
+/* Static cookie notice: hidden before paint for visitors who already chose (see consent/store.ts). */
+html[data-consent="dismissed"] [data-consent-banner="ssr"] { display: none; }

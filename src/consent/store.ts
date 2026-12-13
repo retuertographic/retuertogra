@@ -13,6 +13,7 @@ const CHANGE_EVENT = "cmplz_status_change";
 export type Choices = Record<OptionalCategory, boolean>;
 
 function readCookie(name: string): string | undefined {
+  if (typeof document === "undefined") return undefined;
   return document.cookie
     .split("; ")
     .find((c) => c.startsWith(`${PREFIX}${name}=`))
@@ -71,4 +72,12 @@ export function subscribe(listener: () => void) {
 /** "open" while the visitor has not decided (or reopened it), else "closed". */
 export const snapshot = () => (forcedOpen || !hasDecided() ? "open" : "closed");
 /** Server render / first paint: nothing, so static pages never flash the notice. */
-export const serverSnapshot = () => "unknown";
+/**
+ * Static HTML always contains the notice so it paints immediately (it is the
+ * largest element on first load); CONSENT_HEAD_SCRIPT hides it before paint
+ * for visitors who already chose.
+ */
+export const serverSnapshot = () => "ssr";
+
+/** Inline <head> script: flags returning visitors before the first paint. */
+export const CONSENT_HEAD_SCRIPT = `if(document.cookie.indexOf("${PREFIX}banner-status=dismissed")>-1)document.documentElement.setAttribute("data-consent","dismissed")`;

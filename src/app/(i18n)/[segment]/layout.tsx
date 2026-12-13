@@ -1,3 +1,4 @@
+import { CONSENT_HEAD_SCRIPT } from "@/consent/store";
 import type { Metadata } from "next";
 import { siteVerification } from "@/config/site";
 import { notFound } from "next/navigation";
@@ -31,7 +32,10 @@ export default async function SegmentRootLayout({ children, params }: LayoutProp
   if (!resolved) notFound();
 
   return (
-    <html lang={resolved.locale} className={`${fontVariables} h-full antialiased`}>
+    <html lang={resolved.locale} className={`${fontVariables} h-full antialiased`} suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: CONSENT_HEAD_SCRIPT }} />
+      </head>
       <body className="min-h-full flex flex-col">{children}</body>
     </html>
   );

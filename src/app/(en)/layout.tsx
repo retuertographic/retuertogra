@@ -1,3 +1,4 @@
+import { CONSENT_HEAD_SCRIPT } from "@/consent/store";
 import type { Metadata } from "next";
 import { siteVerification } from "@/config/site";
 import { fontVariables } from "@/components/layout/fonts";
@@ -16,7 +17,10 @@ export default function EnglishRootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${fontVariables} h-full antialiased`}>
+    <html lang="en" className={`${fontVariables} h-full antialiased`} suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: CONSENT_HEAD_SCRIPT }} />
+      </head>
       <body className="min-h-full flex flex-col">{children}</body>
     </html>
   );

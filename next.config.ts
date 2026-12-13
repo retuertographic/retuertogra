@@ -15,7 +15,14 @@ const nextConfig: NextConfig = {
         output: "export",
         basePath,
         trailingSlash: true,
-        images: { unoptimized: true },
+        // Pre-generated WebP variants (scripts/image-variants.mjs); keep the
+        // widths in sync with WIDTHS there.
+        images: {
+          loader: "custom",
+          loaderFile: "./src/lib/image-loader.ts",
+          deviceSizes: [640, 828, 1200, 1920],
+          imageSizes: [64, 128, 256, 384],
+        },
         env: { NEXT_PUBLIC_BASE_PATH: basePath, NEXT_PUBLIC_SITE_ORIGIN: siteOrigin },
       }
     : {

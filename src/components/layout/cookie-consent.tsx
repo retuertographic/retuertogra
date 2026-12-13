@@ -38,7 +38,7 @@ function Toggle({ checked, onChange, label }: { checked: boolean; onChange: (v: 
   );
 }
 
-function Banner({ copy }: { copy: ConsentCopy }) {
+function Banner({ copy, ssr = false }: { copy: ConsentCopy; ssr?: boolean }) {
   const [expanded, setExpanded] = useState(false);
   const [choices, setChoices] = useState<Choices>(storedChoices);
   const all = (value: boolean): Choices => ({ preferences: value, statistics: value, marketing: value });
@@ -47,6 +47,7 @@ function Banner({ copy }: { copy: ConsentCopy }) {
     <div
       role="dialog"
       aria-modal="true"
+      data-consent-banner={ssr ? "ssr" : "live"}
       aria-labelledby="consent-title"
       aria-describedby="consent-message"
       className="fixed inset-x-[10px] bottom-[10px] z-[1000001] grid max-h-[calc(100vh-20px)] overflow-y-auto rounded-[12px] border border-[#f2f2f2] bg-white p-5 font-figtree text-[#222222] shadow-[0_0_10px_rgba(0,0,0,0.1)] min-[640px]:inset-x-auto min-[640px]:right-[10px] min-[640px]:w-[526px]"
@@ -110,7 +111,7 @@ function Banner({ copy }: { copy: ConsentCopy }) {
 /** Cookie notice + "Manage consent" tab (desktop) to change the choice later. */
 export function CookieConsent({ copy }: { copy: ConsentCopy }) {
   const state = useSyncExternalStore(subscribe, snapshot, serverSnapshot);
-  if (state === "open") return <Banner copy={copy} />;
+  if (state === "open" || state === "ssr") return <Banner copy={copy} ssr={state === "ssr"} />;
   if (state !== "closed") return null;
   return (
     <button

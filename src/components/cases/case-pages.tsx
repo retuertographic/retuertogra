@@ -151,10 +151,10 @@ export function CasePage({ locale, id }: { locale: Locale; id: string }) {
   const industryName = industriesCopy[locale].industries[cs.industry].name;
   const block = (title: string, n: number, children: React.ReactNode) => (
     <div className="rounded-[20px] border border-line bg-white p-5 min-[1025px]:p-7">
-      <p className="flex items-center gap-3 font-poppins text-[19px] font-semibold text-ink">
+      <h2 className="flex items-center gap-3 font-poppins text-[19px] font-semibold text-ink">
         <span className="flex size-8 items-center justify-center rounded-full bg-brand font-figtree text-sm font-bold text-white">{n}</span>
         {title}
-      </p>
+      </h2>
       <div className="mt-3 font-figtree text-[15px] leading-[1.6] text-muted min-[1025px]:text-[17px]">{children}</div>
     </div>
   );
