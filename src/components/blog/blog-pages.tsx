@@ -13,6 +13,7 @@ import { shopCopy } from "@/shop/i18n";
 import { shopRouteHref } from "@/shop/routes";
 import { Breadcrumbs, type Crumb } from "@/components/shop/breadcrumbs";
 import { JsonLd } from "@/components/shop/json-ld";
+import { orgRef, previewImage } from "@/components/shop/structured-data";
 import { priceLine } from "@/components/shop/price";
 import { ShopCta } from "@/components/shop/shop-home";
 import { ContactShareBlock } from "@/components/contact/contact-share-block";
@@ -37,8 +38,9 @@ function pageMetadata(locale: Locale, title: string, description: string, altern
       siteName: "Retuerto Graphic Design",
       locale: localeConfig[locale].ogLocale,
       type,
-      ...(image ? { images: [absolute(image)] } : {}),
+      images: previewImage(image).images,
     },
+    twitter: previewImage(image).twitter,
   };
 }
 
@@ -288,8 +290,8 @@ export function ArticlePage({ locale, slug }: { locale: Locale; slug: string }) 
           inLanguage: locale,
           mainEntityOfPage: absolute(post.href),
           ...(post.image ? { image: absolute(post.image) } : {}),
-          author: { "@type": "Organization", name: "Retuerto Graphic Design" },
-          publisher: { "@type": "Organization", name: "Retuerto Graphic Design" },
+          author: orgRef,
+          publisher: orgRef,
         }}
       />
     </>

@@ -14,8 +14,11 @@ import { shopCopy } from "@/shop/i18n";
 import { shopRouteHref } from "@/shop/routes";
 import { Breadcrumbs } from "@/components/shop/breadcrumbs";
 import { JsonLd } from "@/components/shop/json-ld";
+import { orgRef, previewImage } from "@/components/shop/structured-data";
 import { ShopCta } from "@/components/shop/shop-home";
 import { ContactShareBlock } from "@/components/contact/contact-share-block";
+import { FaqSection } from "@/components/faq/faq-section";
+import { industryFaqs } from "@/faq";
 import { card, Container, Eyebrow, PhotoThumb, text } from "@/components/shop/ui";
 import { CaseCards } from "@/components/cases/case-pages";
 
@@ -34,8 +37,9 @@ function meta(locale: Locale, title: string, description: string, alternates: Re
       siteName: "Retuerto Graphic Design",
       locale: localeConfig[locale].ogLocale,
       type: "website",
-      ...(image ? { images: [absolute(image)] } : {}),
+      images: previewImage(image).images,
     },
+    twitter: previewImage(image).twitter,
   };
 }
 
@@ -236,6 +240,7 @@ export function IndustryPage({ locale, id }: { locale: Locale; id: IndustryId })
         </section>
       )}
 
+      <FaqSection locale={locale} faqs={industryFaqs[locale][id]} className="bg-surface" />
       <ContactShareBlock locale={locale} path={industriesHref(locale, id)} title={c.name} />
       <JsonLd
         data={{
@@ -243,7 +248,7 @@ export function IndustryPage({ locale, id }: { locale: Locale; id: IndustryId })
           "@type": "Service",
           name: c.name,
           description: c.metaDescription,
-          provider: { "@type": "Organization", name: "Retuerto Graphic Design" },
+          provider: orgRef,
           areaServed: "ES",
           url: absolute(industriesHref(locale, id)),
         }}

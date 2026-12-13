@@ -14,6 +14,8 @@ import { meetingHref, quoteHref, whatsappHref } from "./links";
 import { ProductActions } from "./product-actions";
 import { ProductCard } from "./product-card";
 import { ShopCta } from "./shop-home";
+import { FaqSection } from "@/components/faq/faq-section";
+import { productFaqs } from "@/faq";
 import { serviceJsonLd } from "./structured-data";
 import { btn, card, Container, Eyebrow, Icon, text, WhatsAppIcon } from "./ui";
 
@@ -246,6 +248,7 @@ export function ProductPage({ locale, id }: { locale: Locale; id: ProductId }) {
         </section>
       )}
 
+      <FaqSection locale={locale} faqs={productFaqs[locale][id]} />
       <FormSection locale={locale} whatsappText={whatsappText} />
       <JsonLd data={serviceJsonLd(locale, { type: "product", id })} />
     </>

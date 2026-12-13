@@ -15,6 +15,7 @@ import { shopCopy } from "@/shop/i18n";
 import { shopRouteHref } from "@/shop/routes";
 import { Breadcrumbs } from "@/components/shop/breadcrumbs";
 import { JsonLd } from "@/components/shop/json-ld";
+import { orgRef, previewImage } from "@/components/shop/structured-data";
 import { ShopCta } from "@/components/shop/shop-home";
 import { ContactShareBlock } from "@/components/contact/contact-share-block";
 import { card, Container, Eyebrow, PhotoThumb, text } from "@/components/shop/ui";
@@ -34,8 +35,9 @@ function meta(locale: Locale, title: string, description: string, alternates: Re
       siteName: "Retuerto Graphic Design",
       locale: localeConfig[locale].ogLocale,
       type: "article",
-      ...(image ? { images: [absolute(image)] } : {}),
+      images: previewImage(image).images,
     },
+    twitter: previewImage(image).twitter,
   };
 }
 
@@ -253,7 +255,8 @@ export function CasePage({ locale, id }: { locale: Locale; id: string }) {
           inLanguage: locale,
           mainEntityOfPage: absolute(casesHref(locale, id)),
           image: absolute(cs.image),
-          author: { "@type": "Organization", name: "Retuerto Graphic Design" },
+          author: orgRef,
+          publisher: orgRef,
         }}
       />
     </>

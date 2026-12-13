@@ -1,6 +1,8 @@
 import { GlossaryPopover } from "@/components/blog/glossary-popover";
 import { quoteHref, whatsappHref } from "@/components/shop/links";
+import { JsonLd } from "@/components/shop/json-ld";
 import { MobileCtaBar } from "@/components/shop/mobile-cta-bar";
+import { siteGraphJsonLd } from "@/components/shop/structured-data";
 import { ShopFooter } from "@/components/shop/shop-footer";
 import { ShopHeader } from "@/components/shop/shop-header";
 import { blogUi } from "@/blog/registry";
@@ -65,6 +67,7 @@ export function PageShell({
       <BackToTop label={backToTopLabel[locale]} />
       <CookieConsent copy={consentCopy(locale)} />
       <BookingDialog locale={locale} />
+      <JsonLd data={siteGraphJsonLd(locale)} />
     </div>
   );
 }

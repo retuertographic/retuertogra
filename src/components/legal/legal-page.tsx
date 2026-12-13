@@ -4,6 +4,7 @@ import { Breadcrumbs } from "@/components/shop/breadcrumbs";
 import { Container, text } from "@/components/shop/ui";
 import { JsonLd } from "@/components/shop/json-ld";
 import { SITE_ORIGIN } from "@/config/site";
+import { previewImage } from "@/components/shop/structured-data";
 import { type Locale, localeConfig } from "@/i18n/config";
 import { siteHref } from "@/i18n/routing";
 import { cn } from "@/lib/utils";
@@ -29,7 +30,9 @@ export function legalMetadata(locale: Locale, id: LegalDocId): Metadata {
       siteName: "Retuerto Graphic Design",
       locale: localeConfig[locale].ogLocale,
       type: "article",
+      images: previewImage().images,
     },
+    twitter: previewImage().twitter,
   };
 }
 

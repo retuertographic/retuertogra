@@ -1,40 +1,95 @@
 import type { Metadata } from "next";
-import { BUSINESS, SITE_ORIGIN, wooProductUrl } from "@/config/site";
+import { ASSET_BASE, BUSINESS, SITE_ORIGIN, SOCIAL_LINKS, mapAddress, wooProductUrl } from "@/config/site";
+import { dictionaries } from "@/i18n/dictionaries";
 import { type Locale, localeConfig } from "@/i18n/config";
 import { siteHref } from "@/i18n/routing";
-import { getProduct } from "@/shop/catalog";
+import { getCategory, getProduct } from "@/shop/catalog";
 import { shopCopy } from "@/shop/i18n";
 import { type ShopRoute, shopAlternates, shopRouteHref } from "@/shop/routes";
 import { lowestPrice } from "./price";
 
 const absolute = (href: string) => (href.startsWith("http") ? href : `${SITE_ORIGIN}${href}`);
 
-export function organizationJsonLd(locale: Locale) {
+/** Stable ids of the business and the website: every page references them. */
+export const ORG_ID = `${absolute(siteHref("en"))}#organization`;
+export const WEBSITE_ID = `${absolute(siteHref("en"))}#website`;
+/** Reference to the business, for provider / author / publisher fields. */
+export const orgRef = { "@id": ORG_ID };
+
+/** Default image for link previews and structured data (1200×630). */
+export const DEFAULT_OG_IMAGE = `${ASSET_BASE}/og-default.jpg`;
+
+/** Link-preview image (page photo or the brand image) for Open Graph + X large card. */
+export function previewImage(image?: string): Pick<Metadata, "twitter"> & { images: string[] } {
+  const url = absolute(image ?? DEFAULT_OG_IMAGE);
+  return { images: [url], twitter: { card: "summary_large_image", images: [url] } };
+}
+
+/**
+ * Business (local professional service) + website, output once on every page
+ * by PageShell. Opening hours: Monday–Friday 9:00–15:00.
+ */
+export function siteGraphJsonLd(locale: Locale) {
+  const sameAs = SOCIAL_LINKS.flatMap((s) => (s.url ? [s.url] : []));
   return {
     "@context": "https://schema.org",
-    "@type": "Organization",
-    name: BUSINESS.name,
-    url: absolute(siteHref(locale)),
-    email: BUSINESS.email,
-    telephone: BUSINESS.phoneEs,
-    address: {
-      "@type": "PostalAddress",
-      streetAddress: BUSINESS.address.street,
-      postalCode: BUSINESS.address.postalCode,
-      addressLocality: BUSINESS.address.city,
-      addressCountry: BUSINESS.address.country,
-    },
+    "@graph": [
+      {
+        "@type": "ProfessionalService",
+        "@id": ORG_ID,
+        name: BUSINESS.name,
+        url: absolute(siteHref(locale)),
+        description: dictionaries[locale].meta.description,
+        logo: { "@type": "ImageObject", url: absolute(`${ASSET_BASE}/logo.png`), width: 310, height: 98 },
+        image: absolute(DEFAULT_OG_IMAGE),
+        email: BUSINESS.email,
+        telephone: BUSINESS.phoneEs,
+        address: {
+          "@type": "PostalAddress",
+          streetAddress: BUSINESS.address.street,
+          postalCode: BUSINESS.address.postalCode,
+          addressLocality: BUSINESS.address.city,
+          addressRegion: "Canarias",
+          addressCountry: BUSINESS.address.country,
+        },
+        hasMap: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(mapAddress)}`,
+        openingHoursSpecification: {
+          "@type": "OpeningHoursSpecification",
+          dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          opens: "09:00",
+          closes: "15:00",
+        },
+        areaServed: [
+          { "@type": "AdministrativeArea", name: "Canarias" },
+          { "@type": "Country", name: "España" },
+        ],
+        knowsLanguage: ["es", "en", "de"],
+        contactPoint: [
+          { "@type": "ContactPoint", contactType: "customer service", telephone: BUSINESS.phoneEs, email: BUSINESS.email, availableLanguage: ["es", "en", "de"], url: `https://wa.me/${BUSINESS.whatsapp}` },
+          { "@type": "ContactPoint", contactType: "customer service", telephone: BUSINESS.phoneDe, areaServed: "DE", availableLanguage: ["de", "en"] },
+        ],
+        ...(sameAs.length ? { sameAs } : {}),
+      },
+      {
+        "@type": "WebSite",
+        "@id": WEBSITE_ID,
+        name: BUSINESS.name,
+        url: absolute(siteHref("en")),
+        inLanguage: ["en", "es", "de"],
+        publisher: orgRef,
+      },
+    ],
   };
 }
 
 export function serviceJsonLd(locale: Locale, route: Extract<ShopRoute, { type: "category" | "product" }>) {
   const copy = shopCopy[locale];
-  const provider = { "@type": "Organization", name: BUSINESS.name, url: absolute(siteHref(locale)) };
+  const provider = orgRef;
   const url = absolute(shopRouteHref(locale, route));
 
   if (route.type === "category") {
     const text = copy.categories[route.id];
-    return { "@context": "https://schema.org", "@type": "Service", name: text.name, description: text.summary, url, provider, inLanguage: locale };
+    return { "@context": "https://schema.org", "@type": "Service", name: text.name, description: text.summary, url, image: absolute(getCategory(route.id).image!), provider, inLanguage: locale };
   }
 
   const product = getProduct(route.id);
@@ -46,6 +101,7 @@ export function serviceJsonLd(locale: Locale, route: Extract<ShopRoute, { type: 
     name: text.name,
     description: text.summary,
     url,
+    image: absolute(product.image!),
     provider,
     inLanguage: locale,
     category: copy.categories[product.category].name,
@@ -93,10 +149,14 @@ export function shopMetadata(locale: Locale, route: ShopRoute): Metadata {
       break;
   }
   const alternates = shopAlternates(route);
+  const preview = previewImage(
+    route.type === "product" ? getProduct(route.id).image : route.type === "category" ? getCategory(route.id).image : undefined,
+  );
   return {
     metadataBase: new URL(SITE_ORIGIN),
     title,
     description,
+    twitter: preview.twitter,
     alternates: {
       canonical: alternates[locale],
       languages: { ...alternates, "x-default": alternates.en },
@@ -108,6 +168,7 @@ export function shopMetadata(locale: Locale, route: ShopRoute): Metadata {
       siteName: copy.ui.shopName,
       locale: localeConfig[locale].ogLocale,
       type: "website",
+      images: preview.images,
     },
   };
 }

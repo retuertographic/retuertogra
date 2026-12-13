@@ -13,8 +13,7 @@ import {
   ProductsPage,
 } from "@/components/shop/pages";
 import { ShopHomePage } from "@/components/shop/shop-home";
-import { organizationJsonLd, shopMetadata } from "@/components/shop/structured-data";
-import { JsonLd } from "@/components/shop/json-ld";
+import { shopMetadata } from "@/components/shop/structured-data";
 import { type Locale, localeConfig, locales } from "@/i18n/config";
 import { resolveSegment } from "@/i18n/routing";
 import { type LegalDocId, englishLegalSegments, legalDocIds, legalDocs, resolveLegalSlug } from "@/legal/registry";
@@ -167,10 +166,7 @@ export default async function SegmentPage({ params }: PageProps<"/[segment]/[[..
   return (
     <PageShell locale={locale} alternates={shopAlternates(route)} activeHref={activeNavHref(locale, route)} whatsappText={whatsappText}>
       {route.type === "home" && (
-        <>
-          <ShopHomePage locale={locale} />
-          <JsonLd data={organizationJsonLd(locale)} />
-        </>
+        <ShopHomePage locale={locale} />
       )}
       {route.type === "products" && <ProductsPage locale={locale} />}
       {route.type === "contact" && <ContactPage locale={locale} />}

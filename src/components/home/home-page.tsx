@@ -3,10 +3,9 @@ import { BlogTeaser } from "@/components/blog/blog-pages";
 import { CasesTeaser } from "@/components/cases/case-pages";
 import { IndustriesTeaser } from "@/components/industries/industry-pages";
 import { PageShell } from "@/components/layout/page-shell";
-import { JsonLd } from "@/components/shop/json-ld";
 import { ShopHomePage } from "@/components/shop/shop-home";
-import { organizationJsonLd } from "@/components/shop/structured-data";
 import { SITE_ORIGIN } from "@/config/site";
+import { previewImage } from "@/components/shop/structured-data";
 import { type Locale, localeConfig, locales } from "@/i18n/config";
 import { dictionaries } from "@/i18n/dictionaries";
 import { siteHref } from "@/i18n/routing";
@@ -32,7 +31,9 @@ export function homeMetadata(locale: Locale): Metadata {
       siteName: "Retuerto Graphic Design",
       locale: localeConfig[locale].ogLocale,
       type: "website",
+      images: previewImage().images,
     },
+    twitter: previewImage().twitter,
   };
 }
 
@@ -50,7 +51,6 @@ export function HomePage({ locale }: { locale: Locale }) {
           </>
         }
       />
-      <JsonLd data={organizationJsonLd(locale)} />
     </PageShell>
   );
 }
