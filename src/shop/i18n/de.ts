@@ -53,7 +53,7 @@ export const de: ShopCopy = {
     quoteShort: "Angebot anfordern",
     location: "Teneriffa",
     trust: [
-      { long: "Sofort startklare Leistungen", short: "Startklar" },
+      { long: "Maßgeschneiderte Lösungen", short: "Maßgeschneidert" },
       { long: "Unverbindliches Angebot", short: "Unverbindlich" },
       { long: "Lokales Team auf Teneriffa", short: "Lokales Team" },
     ],
@@ -95,11 +95,20 @@ export const de: ShopCopy = {
       metaTitle: "Shop für digitale Leistungen | Retuerto Graphic Design",
       metaDescription:
         "KI-Automatisierung, Web- und Mobile-Apps, Webentwicklung, Marketing, Grafikdesign und Wartung. Sofort buchbare Leistungen und individuelle Projekte.",
-      eyebrow: "Shop für digitale Leistungen",
-      titleLead: "Digitale Leistungen",
-      titleAccent: "direkt buchen",
+      eyebrow: "Marketing & Technologie",
+      titleLead: "Technologie und Marketing",
+      titleAccent: "maßgeschneidert für Ihr Unternehmen",
       intro:
-        "Automatisierung, Apps, Weblösungen, Marketing, Grafikdesign und Videoproduktion. Buchen Sie startklare Leistungen oder fordern Sie ein Angebot für Ihr individuelles Projekt an.",
+        "Jede Organisation ist anders, deshalb ist nichts, was wir tun, von der Stange. Wir verbinden Informationstechnologie und Marketing, damit Ihre Kommunikation verkauft, informiert und unterstützt und die Menschen erreicht, die Ihnen zuhören wollen.",
+      pillars: {
+        eyebrow: "Warum · Was · Wer",
+        title: "Was uns unterscheidet, ist das Wie",
+        items: [
+          { label: "Warum", title: "Personalisierung ist unser Wert", body: "Ein Unternehmen hebt sich durch den Preis ab, durch ein Angebot, das sonst niemand hat, oder durch die Art, wie es seine Leistung erbringt. Wir setzen auf Letzteres: Jedes Projekt beginnt bei Ihrem Unternehmen, Ihrer Zielgruppe und Ihrer Arbeitsweise, nicht bei einer Vorlage." },
+          { label: "Was wir tun", title: "Wir verbinden Technologie und Marketing", body: "Websites, Apps, KI-Automatisierungen, Design, Video und Kampagnen, die zusammenwirken, damit die Kommunikation Ihrer Organisation bestmöglich verkauft, informiert und unterstützt." },
+          { label: "Wer wir sind", title: "Retuerto Graphic Design", body: "Spezialisten für Marketing und Informationstechnologie in Santa Cruz de Teneriffa. Wir arbeiten auf Spanisch, Englisch und Deutsch, damit sich Ihre Zielgruppe mit Ihrer Botschaft identifiziert und Sie die Menschen ansprechen, die Ihnen zuhören wollen." },
+        ],
+      },
       categoriesTitle: "Kategorien",
       categoriesIntro: "Finden Sie die Leistung, die Ihr Unternehmen braucht.",
       featuredTitle: "Ausgewählte Leistungen",

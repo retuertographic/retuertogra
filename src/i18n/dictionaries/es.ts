@@ -6,9 +6,9 @@ import type { Dictionary } from "./types";
 export const es: Dictionary = {
   meta: {
     title:
-      "Retuerto Graphic Design – Conectando experiencias a través del diseño gráfico, IA y automatizaciones, desarrollo web, apps móviles, producción de vídeo y campañas publicitarias",
+      "Retuerto Graphic Design | Tecnología y marketing a medida en Tenerife",
     description:
-      "Transforma tus ideas en proyectos impactantes y estrategias que generen resultados",
+      "Unimos tecnologías de la información y marketing para crear webs, apps, automatizaciones con IA, diseño y campañas personalizadas que venden, informan y dan soporte.",
   },
   header: {
     switchTo: "Cambiar a",

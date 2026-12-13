@@ -52,7 +52,7 @@ export const es: ShopCopy = {
     quoteShort: "Pedir presupuesto",
     location: "Tenerife",
     trust: [
-      { long: "Servicios listos para empezar", short: "Listos para empezar" },
+      { long: "Soluciones personalizadas", short: "Personalizado" },
       { long: "Propuesta sin compromiso", short: "Sin compromiso" },
       { long: "Equipo local en Tenerife", short: "Equipo local" },
     ],
@@ -94,11 +94,20 @@ export const es: ShopCopy = {
       metaTitle: "Tienda de servicios digitales | Retuerto Graphic Design",
       metaDescription:
         "Automatizaciones con IA, aplicaciones web y móviles, desarrollo web, marketing, diseño gráfico y mantenimiento. Servicios listos para contratar y proyectos a medida.",
-      eyebrow: "Tienda de servicios digitales",
-      titleLead: "Servicios digitales",
-      titleAccent: "listos para contratar",
+      eyebrow: "Marketing y tecnología",
+      titleLead: "Tecnología y marketing",
+      titleAccent: "a la medida de tu negocio",
       intro:
-        "Automatizaciones, aplicaciones, soluciones web, marketing, diseño gráfico y producción audiovisual. Contrata servicios listos para empezar o pide un presupuesto para tu proyecto a medida.",
+        "Cada organización es distinta, por eso nada de lo que hacemos es de serie. Unimos tecnologías de la información y marketing para que tu comunicación venda, informe y dé soporte, y llegue a quien te quiere escuchar.",
+      pillars: {
+        eyebrow: "Por qué · Qué · Quién",
+        title: "Lo que nos diferencia es cómo lo hacemos",
+        items: [
+          { label: "Por qué", title: "La personalización es nuestro valor", body: "Un negocio se diferencia por el precio, por ofrecer algo que nadie más tiene o por cómo presta su servicio. Nosotros apostamos por lo último: cada proyecto parte de tu negocio, tu público y tu forma de trabajar, no de una plantilla." },
+          { label: "Qué hacemos", title: "Fusionamos tecnología y marketing", body: "Webs, aplicaciones, automatizaciones con IA, diseño, vídeo y campañas que trabajan juntos para que la comunicación de tu organización venda, informe y dé soporte de la mejor manera posible." },
+          { label: "Quién somos", title: "Retuerto Graphic Design", body: "Especialistas en marketing y tecnologías de la información en Santa Cruz de Tenerife. Trabajamos en español, inglés y alemán para que tu público se sienta identificado con tu mensaje y le hables a quien te quiere escuchar." },
+        ],
+      },
       categoriesTitle: "Categorías",
       categoriesIntro: "Encuentra el servicio que necesita tu empresa.",
       featuredTitle: "Servicios destacados",

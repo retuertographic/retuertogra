@@ -52,7 +52,7 @@ export const en: ShopCopy = {
     quoteShort: "Get a quote",
     location: "Tenerife",
     trust: [
-      { long: "Services ready to start", short: "Ready to start" },
+      { long: "Tailored solutions", short: "Tailored" },
       { long: "No-obligation proposal", short: "No obligation" },
       { long: "Local team in Tenerife", short: "Local team" },
     ],
@@ -94,11 +94,20 @@ export const en: ShopCopy = {
       metaTitle: "Digital services shop | Retuerto Graphic Design",
       metaDescription:
         "AI automation, web and mobile apps, web development, marketing, graphic design and maintenance. Ready-to-order services and tailored projects.",
-      eyebrow: "Digital services shop",
-      titleLead: "Digital services",
-      titleAccent: "ready to order",
+      eyebrow: "Marketing & technology",
+      titleLead: "Technology and marketing",
+      titleAccent: "tailored to your business",
       intro:
-        "Automation, apps, web solutions, marketing, graphic design and video production. Order ready-to-start services or request a quote for your custom project.",
+        "Every organisation is different, so nothing we do is off the shelf. We combine information technology and marketing so your communication sells, informs and supports, and reaches the people who want to hear from you.",
+      pillars: {
+        eyebrow: "Why · What · Who",
+        title: "What sets us apart is how we do it",
+        items: [
+          { label: "Why", title: "Personalisation is our value", body: "A business stands out through price, through offering something nobody else has, or through how it delivers its service. We focus on the last one: every project starts from your business, your audience and the way you work, not from a template." },
+          { label: "What we do", title: "We fuse technology and marketing", body: "Websites, apps, AI automations, design, video and campaigns that work together so your organisation's communication sells, informs and supports in the best possible way." },
+          { label: "Who we are", title: "Retuerto Graphic Design", body: "Marketing and information technology specialists in Santa Cruz de Tenerife. We work in Spanish, English and German so your audience identifies with your message and you speak to the people who want to listen." },
+        ],
+      },
       categoriesTitle: "Categories",
       categoriesIntro: "Find the service your business needs.",
       featuredTitle: "Featured services",

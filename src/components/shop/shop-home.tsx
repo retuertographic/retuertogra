@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { ArrowRight, CalendarDays, CircleCheck, FileText } from "lucide-react";
+import { ArrowRight, CalendarDays, CircleCheck, FileText, Layers, Target, Users } from "lucide-react";
 import { ASSET_BASE } from "@/config/site";
 import type { Locale } from "@/i18n/config";
 import { cn } from "@/lib/utils";
@@ -30,8 +30,7 @@ function Hero({ locale }: { locale: Locale }) {
       <Container className="relative grid items-center gap-10 pb-10 pt-10 min-[1025px]:min-h-[600px] min-[1025px]:grid-cols-[1.05fr_1fr] min-[1025px]:pb-28 min-[1025px]:pt-16">
         <div>
           <Eyebrow>
-            <span className="min-[1025px]:hidden">{ui.breadcrumbHome}</span>
-            <span className="hidden min-[1025px]:inline">{t.eyebrow}</span> · {ui.location}
+            {t.eyebrow} · {ui.location}
           </Eyebrow>
           <h1 className={cn(text.h1, "mt-4")}>
             {t.titleLead} <span className="block text-brand-dark">{t.titleAccent}</span>
@@ -151,6 +150,38 @@ function Steps({ locale }: { locale: Locale }) {
 }
 
 /** Final CTA (spec #11): dark rounded block with the green circle motif. */
+const pillarIcons = [Target, Layers, Users];
+
+/** Why · What · Who: the studio's positioning (personalisation), right under the hero. */
+function Pillars({ locale }: { locale: Locale }) {
+  const { pillars } = shopCopy[locale].pages.home;
+  return (
+    <section className="py-12 min-[1025px]:py-20" aria-labelledby="pillars-title">
+      <Container>
+        <Eyebrow>{pillars.eyebrow}</Eyebrow>
+        <h2 id="pillars-title" className={cn(text.h2, "mt-3 max-w-[760px]")}>
+          {pillars.title}
+        </h2>
+        <div className="mt-8 grid gap-4 min-[900px]:grid-cols-3 min-[1025px]:mt-12 min-[1025px]:gap-6">
+          {pillars.items.map((item, i) => {
+            const Icon = pillarIcons[i] ?? Target;
+            return (
+              <article key={item.label} className="rounded-[20px] border border-line bg-white p-6 min-[1025px]:p-8">
+                <span className="flex size-12 items-center justify-center rounded-full bg-brand-soft text-brand-dark">
+                  <Icon className="size-6" strokeWidth={1.8} aria-hidden="true" />
+                </span>
+                <p className="mt-5 font-figtree text-xs font-bold uppercase tracking-[0.12em] text-brand-dark">{item.label}</p>
+                <h3 className={cn(text.h3, "mt-2")}>{item.title}</h3>
+                <p className={cn(text.small, "mt-3")}>{item.body}</p>
+              </article>
+            );
+          })}
+        </div>
+      </Container>
+    </section>
+  );
+}
+
 export function ShopCta({ locale }: { locale: Locale }) {
   const { ui, pages } = shopCopy[locale];
   return (
@@ -190,6 +221,7 @@ export function ShopHomePage({ locale, beforeCta }: { locale: Locale; beforeCta?
   return (
     <>
       <Hero locale={locale} />
+      <Pillars locale={locale} />
       <JsonLd
         data={itemListJsonLd(
           t.featuredTitle,
