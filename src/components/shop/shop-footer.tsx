@@ -9,6 +9,8 @@ import { cn } from "@/lib/utils";
 import { categories } from "@/shop/catalog";
 import { shopCopy } from "@/shop/i18n";
 import { shopRouteHref } from "@/shop/routes";
+import { ManageConsentLink } from "@/components/layout/cookie-consent";
+import { consentCopy } from "@/consent/copy";
 import { Container } from "./ui";
 
 const socialIcons = { facebook: FacebookIcon, instagram: InstagramIcon, x: XTwitterIcon, linkedin: LinkedInIcon };
@@ -78,6 +80,9 @@ export function ShopFooter({ locale, alternates }: { locale: Locale; alternates:
                 </a>
               </li>
             ))}
+            <li>
+              <ManageConsentLink label={consentCopy(locale).manage} className={cn(link, "text-left")} />
+            </li>
           </ul>
         </div>
 
