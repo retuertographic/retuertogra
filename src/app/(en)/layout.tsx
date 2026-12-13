@@ -1,5 +1,14 @@
+import type { Metadata } from "next";
+import { siteVerification } from "@/config/site";
 import { fontVariables } from "@/components/layout/fonts";
 import "../globals.css";
+
+export const metadata: Metadata = {
+  verification: {
+    google: siteVerification.google,
+    ...(siteVerification.bing && { other: { "msvalidate.01": siteVerification.bing } }),
+  },
+};
 
 export default function EnglishRootLayout({
   children,

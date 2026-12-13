@@ -1,3 +1,5 @@
+import type { Metadata } from "next";
+import { siteVerification } from "@/config/site";
 import { notFound } from "next/navigation";
 import { fontVariables } from "@/components/layout/fonts";
 import { allSegments, resolveSegment } from "@/i18n/routing";
@@ -15,6 +17,13 @@ export function generateStaticParams() {
 }
 
 export const dynamicParams = false;
+
+export const metadata: Metadata = {
+  verification: {
+    google: siteVerification.google,
+    ...(siteVerification.bing && { other: { "msvalidate.01": siteVerification.bing } }),
+  },
+};
 
 export default async function SegmentRootLayout({ children, params }: LayoutProps<"/[segment]">) {
   const { segment } = await params;

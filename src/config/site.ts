@@ -20,6 +20,16 @@ export const SHOP_ORIGIN = process.env.NEXT_PUBLIC_SHOP_ORIGIN ?? "";
 /** Absolute origin for canonical URLs, sitemap and structured data. */
 export const SITE_ORIGIN = process.env.NEXT_PUBLIC_SITE_ORIGIN || "https://retuertographic.github.io";
 
+/**
+ * Search Console / Bing Webmaster verification codes (the content of their
+ * <meta> tags). Set as repository variables GOOGLE_SITE_VERIFICATION and
+ * BING_SITE_VERIFICATION; empty = no tag. See docs/pending/migracion-dominio.md.
+ */
+export const siteVerification = {
+  google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION || undefined,
+  bing: process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION || undefined,
+};
+
 /** Byline of articles and case studies (the studio signs as a team). */
 export const AUTHOR = { name: "Retuerto Graphic Design", jobTitle: "MKT&IT Specialists" };
 
