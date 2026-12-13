@@ -219,9 +219,9 @@ export const glossary: GlossaryEntry[] = [
   {
     id: "manual-marca",
     text: {
-      es: { term: "Manual de marca", def: "Documento que explica cómo usar la identidad visual: versiones del logotipo, colores, tipografías, aplicaciones y usos incorrectos." },
-      en: { term: "Brand guidelines", def: "A document explaining how to use the visual identity: logo versions, colours, typefaces, applications and what to avoid." },
-      de: { term: "Markenhandbuch", def: "Dokument, das die Anwendung der visuellen Identität erklärt: Logovarianten, Farben, Schriften, Anwendungen und Fehlanwendungen." },
+      es: { term: "Manual de marca", def: "Documento que explica cómo usar la identidad visual: versiones del logotipo, colores, tipografías, aplicaciones y usos incorrectos. Sirve para que la imagen de la marca sea coherente en todas las piezas y se recuerde mejor." },
+      en: { term: "Brand guidelines", def: "A document explaining how to use the visual identity: logo versions, colours, typefaces, applications and what to avoid. It keeps the brand consistent across every piece and makes it more memorable." },
+      de: { term: "Markenhandbuch", def: "Dokument, das die Anwendung der visuellen Identität erklärt: Logovarianten, Farben, Schriften, Anwendungen und Fehlanwendungen. Es sorgt für ein einheitliches Erscheinungsbild in allen Medien, das besser im Gedächtnis bleibt." },
     },
   },
   {
@@ -243,9 +243,9 @@ export const glossary: GlossaryEntry[] = [
   {
     id: "pwa",
     text: {
-      es: { term: "PWA", def: "Aplicación web progresiva: web que se instala en el móvil y funciona como una app, sin pasar por las tiendas de aplicaciones." },
-      en: { term: "PWA", def: "Progressive web app: a website that installs on a phone and works like an app, without going through the app stores." },
-      de: { term: "PWA", def: "Progressive Web-App: Website, die sich auf dem Handy installieren lässt und wie eine App funktioniert, ohne App-Store." },
+      es: { term: "PWA", def: "Aplicación web progresiva: web que se instala en el móvil y funciona como una app, sin pasar por las tiendas de aplicaciones. Se usa desde el navegador del móvil o del ordenador, con una sola versión para todos los dispositivos." },
+      en: { term: "PWA", def: "Progressive web app: a website that installs on a phone and works like an app, without going through the app stores. It runs in the browser on phones and computers, with a single version for every device." },
+      de: { term: "PWA", def: "Progressive Web-App: Website, die sich auf dem Handy installieren lässt und wie eine App funktioniert, ohne App-Store. Sie läuft im Browser von Smartphone und Computer, mit einer einzigen Version für alle Geräte." },
     },
   },
   {

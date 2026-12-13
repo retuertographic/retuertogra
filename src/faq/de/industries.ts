@@ -15,8 +15,8 @@ export const faqs: IndustryFaqs = {
       a: "Mit einer Website, auf der der Kunde den Auftrag erteilt, seine Dateien hochlädt und eine Bestätigung erhält, während die Bestellung in Ihrem System erfasst wird. So laufen alle Aufträge über denselben Weg.",
     },
     {
-      q: "Haben Sie Erfahrung mit Unternehmen des grafischen Gewerbes?",
-      a: "Ja. Für Etiquetas de Canarias, einen Hersteller von Haftetiketten und eine Digitaldruckerei auf Teneriffa, haben wir den Onlineshop neu aufgebaut, mit Rollenrechner sowie Bestellungen und Angebotsanfragen, die per WhatsApp mit fertig formulierter Nachricht eintreffen; die Startseite schrumpfte von 4,1 auf 0,7 MB und ihre Performance stieg von 81 auf 98.",
+      q: "Was können Sie für den Onlineshop einer Druckerei tun?",
+      a: "Einen schnellen, schlanken Shop mit Produktrechnern (zum Beispiel für Etikettenrollen) sowie Bestellungen und Angebotsanfragen, die per WhatsApp mit fertig formulierter Nachricht eintreffen, damit Kunden ohne Hin und Her per Telefon oder E-Mail bestellen.",
     },
     {
       q: "Was kostet es, die Angebote meiner Druckerei zu automatisieren?",
@@ -41,8 +41,8 @@ export const faqs: IndustryFaqs = {
       a: "Sie erfasst jede Reparatur mit Fotos, Kostenvoranschlag und Status, speichert die Historie jedes Fahrzeugs und plant Übergaben, Abholungen und Ersatzfahrzeuge. Sie ist per Handy oder Tablet direkt in der Halle abrufbar.",
     },
     {
-      q: "Haben Sie bereits mit Werkstätten auf Teneriffa gearbeitet?",
-      a: "Ja. Für IREAUTO 2000 haben wir eine im Durchschnitt 6,8-mal schnellere Website mit Online-Fahrzeugannahme erstellt, die an ihr Verwaltungssystem angebunden ist, und für CTR Mecánica, ein Netz aus vier Werkstätten, eine auf Terminvereinbarung ausgerichtete Website, die im Durchschnitt 25,6-mal schneller ist.",
+      q: "Was kann eine Website für meine Werkstatt leisten?",
+      a: "Eine schnelle Website, ausgerichtet auf Terminvereinbarung und Online-Fahrzeugannahme, angebunden an Ihr Verwaltungsprogramm, ohne es zu ersetzen, mit Anfragen per WhatsApp, damit Kunden mit allem Nötigen ankommen.",
     },
   ],
   agriculture: [
@@ -114,7 +114,7 @@ export const faqs: IndustryFaqs = {
     },
     {
       q: "Wie bringe ich Kunden, die einmal gekauft haben, dazu wiederzukommen?",
-      a: "Mit E-Mail-Marketing: Kampagnen mit Neuheiten und Angeboten, Segmentierung Ihrer Kontaktdatenbank, automatisierte Versände und Ergebnisberichte. Die Tarife beginnen bei 16,90 €, inkl. Steuern.",
+      a: "Mit E-Mail-Marketing: Kampagnen mit Neuheiten und Angeboten, Segmentierung Ihrer Kontaktdatenbank, automatisierte Versände und Ergebnisberichte. Die Tarife beginnen bei 16,90 €/Monat, inkl. Steuern.",
     },
     {
       q: "Wie erscheine ich bei Google, wenn in meiner Region nach meinen Produkten gesucht wird?",
@@ -162,7 +162,7 @@ export const faqs: IndustryFaqs = {
     },
     {
       q: "Was sollte die Website einer Beratungskanzlei bieten, um Mandanten zu gewinnen?",
-      a: "Klar erklärte Leistungen und Kontaktformulare, die mit Ihrem CRM verbunden sind, damit Sie nicht nur auf Mundpropaganda angewiesen sind. So haben wir es für BRAUT Asesores umgesetzt: Ihre neue Website ist im Durchschnitt 8,8-mal schneller, DSGVO-konform und setzt vor der Einwilligung kein einziges Cookie.",
+      a: "Klar erklärte Leistungen und Kontaktformulare, die mit Ihrem CRM verbunden sind, damit Sie nicht nur auf Mundpropaganda angewiesen sind. Außerdem sollte sie schnell und DSGVO-konform sein und vor der Einwilligung kein einziges Cookie setzen.",
     },
     {
       q: "Wie halte ich den Datenschutz meiner Kanzlei auf dem neuesten Stand?",
@@ -184,7 +184,7 @@ export const faqs: IndustryFaqs = {
     },
     {
       q: "Lohnt sich E-Mail-Marketing für einen Versicherungsmakler?",
-      a: "Ja, für regelmäßige Mitteilungen an Ihre Kunden: Vertragsverlängerungen, Neuigkeiten und Tipps. Die Tarife beginnen bei 16,90 €, inkl. Steuern.",
+      a: "Ja, für regelmäßige Mitteilungen an Ihre Kunden: Vertragsverlängerungen, Neuigkeiten und Tipps. Die Tarife beginnen bei 16,90 €/Monat, inkl. Steuern.",
     },
   ],
   "public-sector": [
@@ -246,7 +246,7 @@ export const faqs: IndustryFaqs = {
     },
     {
       q: "Wie halten wir Mitglieder und Unterstützer auf dem Laufenden?",
-      a: "Mit E-Mail-Newslettern über die Neuigkeiten der Organisation. Die Tarife beginnen bei 16,90 €, inkl. Steuern.",
+      a: "Mit E-Mail-Newslettern über die Neuigkeiten der Organisation. Die Tarife beginnen bei 16,90 €/Monat, inkl. Steuern.",
     },
   ],
 };

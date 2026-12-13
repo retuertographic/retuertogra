@@ -15,8 +15,8 @@ export const faqs: IndustryFaqs = {
       a: "Con una web en la que el cliente hace el encargo, adjunta sus archivos y recibe la confirmación, mientras el pedido queda registrado en tu sistema. Así todos los trabajos entran por el mismo circuito.",
     },
     {
-      q: "¿Tenéis experiencia con empresas de artes gráficas?",
-      a: "Sí. Para Etiquetas de Canarias, fábrica de etiquetas adhesivas e imprenta digital en Tenerife, rehicimos su tienda con calculador de bobinas y con pedidos y presupuestos que llegan por WhatsApp con el mensaje ya redactado; la portada pasó de 4,1 a 0,7 MB y su rendimiento, de 81 a 98.",
+      q: "¿Qué podéis hacer por la tienda online de una imprenta?",
+      a: "Una tienda rápida y ligera con calculadoras de producto (por ejemplo, de bobinas de etiquetas) y pedidos y presupuestos que llegan por WhatsApp con el mensaje ya redactado, para que el cliente pida sin llamadas ni correos de ida y vuelta.",
     },
     {
       q: "¿Cuánto cuesta automatizar los presupuestos de mi imprenta?",
@@ -41,8 +41,8 @@ export const faqs: IndustryFaqs = {
       a: "Registra cada reparación con fotos, presupuesto y estado, guarda el historial de cada vehículo y organiza entregas, recogidas y vehículos de cortesía. Se consulta desde el móvil o la tableta en la propia nave.",
     },
     {
-      q: "¿Habéis trabajado con talleres de Tenerife?",
-      a: "Sí. Para IREAUTO 2000 hicimos una web 6,8 veces más rápida de media con la recepción online del vehículo conectada a su sistema de gestión, y para CTR Mecánica, una red de cuatro talleres, una web orientada a la cita previa 25,6 veces más rápida de media.",
+      q: "¿Qué puede aportar una web a mi taller?",
+      a: "Una web rápida orientada a la cita previa y a la recepción online del vehículo, conectada a tu programa de gestión sin tener que sustituirlo, con consultas por WhatsApp para que el cliente llegue con todo preparado.",
     },
   ],
   agriculture: [
@@ -114,7 +114,7 @@ export const faqs: IndustryFaqs = {
     },
     {
       q: "¿Cómo consigo que los clientes que compran una vez vuelvan?",
-      a: "Con email marketing: campañas con novedades y ofertas, segmentación de tu base de datos, envíos automatizados e informes de resultados. Los planes parten de 16,90 €, impuestos incluidos.",
+      a: "Con email marketing: campañas con novedades y ofertas, segmentación de tu base de datos, envíos automatizados e informes de resultados. Los planes parten de 16,90 €/mes, impuestos incluidos.",
     },
     {
       q: "¿Cómo aparezco en Google cuando buscan lo que vendo en mi zona?",
@@ -162,7 +162,7 @@ export const faqs: IndustryFaqs = {
     },
     {
       q: "¿Qué debe tener la web de una asesoría para captar clientes?",
-      a: "Servicios explicados con claridad y formularios de contacto conectados a tu CRM, para no depender solo del boca a boca. Es lo que hicimos con BRAUT Asesores: su nueva web es 8,8 veces más rápida de media, cumple el RGPD y no instala ninguna cookie antes del consentimiento.",
+      a: "Servicios explicados con claridad y formularios de contacto conectados a tu CRM, para no depender solo del boca a boca. Además debe ser rápida, cumplir el RGPD y no instalar ninguna cookie antes del consentimiento.",
     },
     {
       q: "¿Cómo mantengo al día la protección de datos del despacho?",
@@ -184,7 +184,7 @@ export const faqs: IndustryFaqs = {
     },
     {
       q: "¿Sirve el email marketing para una correduría?",
-      a: "Sí, para comunicaciones periódicas con tus clientes: renovaciones, novedades y consejos. Los planes parten de 16,90 €, impuestos incluidos.",
+      a: "Sí, para comunicaciones periódicas con tus clientes: renovaciones, novedades y consejos. Los planes parten de 16,90 €/mes, impuestos incluidos.",
     },
   ],
   "public-sector": [
@@ -246,7 +246,7 @@ export const faqs: IndustryFaqs = {
     },
     {
       q: "¿Cómo mantenemos informados a socios y simpatizantes?",
-      a: "Con boletines de email marketing con las novedades de la entidad. Los planes parten de 16,90 €, impuestos incluidos.",
+      a: "Con boletines de email marketing con las novedades de la entidad. Los planes parten de 16,90 €/mes, impuestos incluidos.",
     },
   ],
 };

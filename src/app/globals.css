@@ -265,8 +265,8 @@
 .blog-prose a { color: var(--brand-dark); font-weight: 500; text-decoration: underline; text-underline-offset: 3px; }
 .blog-prose a:hover { color: var(--ink); }
 /* Glossary terms: dotted underline, definition on hover / tap (GlossaryPopover). */
-.blog-prose a.dic { color: inherit; font-weight: inherit; text-decoration: none; border-bottom: 2px dotted var(--brand); cursor: help; }
-.blog-prose a.dic:hover, .blog-prose a.dic:focus-visible { color: var(--brand-dark); border-bottom-style: solid; }
+.blog-prose a.dic, .faq-answer a.dic { color: inherit; font-weight: inherit; text-decoration: none; border-bottom: 2px dotted var(--brand); cursor: help; }
+.blog-prose a.dic:hover, .blog-prose a.dic:focus-visible, .faq-answer a.dic:hover, .faq-answer a.dic:focus-visible { color: var(--brand-dark); border-bottom-style: solid; }
 .blog-prose table { display: block; width: 100%; overflow-x: auto; border-collapse: collapse; font-size: 15px; }
 .blog-prose th, .blog-prose td { min-width: 160px; padding: 0.7rem 0.9rem; border: 1px solid var(--line); text-align: left; vertical-align: top; }
 .blog-prose th { background: var(--surface); color: var(--ink); font-weight: 600; }

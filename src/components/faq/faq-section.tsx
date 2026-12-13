@@ -2,6 +2,7 @@ import { ChevronDown } from "lucide-react";
 import type { Locale } from "@/i18n/config";
 import { cn } from "@/lib/utils";
 import type { Faq } from "@/faq/types";
+import { faqParts, plainFaqText } from "@/faq/text";
 import { JsonLd } from "@/components/shop/json-ld";
 import { Container, text } from "@/components/shop/ui";
 
@@ -27,7 +28,17 @@ export function FaqSection({ locale, faqs, className }: { locale: Locale; faqs: 
                 {f.q}
                 <ChevronDown aria-hidden className="mt-0.5 size-5 shrink-0 transition-transform duration-200 group-open:rotate-180" />
               </summary>
-              <p className={cn(text.body, "pb-6 pr-9")}>{f.a}</p>
+              <p className={cn(text.body, "faq-answer pb-6 pr-9")}>
+                {faqParts(locale, f.a).map((part, i) =>
+                  typeof part === "string" ? (
+                    part
+                  ) : (
+                    <a key={i} className="dic" href={part.href} data-term={part.term} data-def={part.def}>
+                      {part.label}
+                    </a>
+                  ),
+                )}
+              </p>
             </details>
           ))}
         </div>
@@ -40,7 +51,7 @@ export function FaqSection({ locale, faqs, className }: { locale: Locale; faqs: 
           mainEntity: faqs.map((f) => ({
             "@type": "Question",
             name: f.q,
-            acceptedAnswer: { "@type": "Answer", text: f.a },
+            acceptedAnswer: { "@type": "Answer", text: plainFaqText(f.a) },
           })),
         }}
       />

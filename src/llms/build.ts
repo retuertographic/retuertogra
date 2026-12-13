@@ -15,6 +15,7 @@ import { shopCopy } from "@/shop/i18n";
 import { shopRouteHref } from "@/shop/routes";
 import { industryFaqs, productFaqs } from "@/faq";
 import type { Faq } from "@/faq/types";
+import { plainFaqText } from "@/faq/text";
 import { priceLine } from "@/components/shop/price";
 
 // llms.txt (https://llmstxt.org): a Markdown map of the site for AI assistants.
@@ -27,7 +28,6 @@ const link = (title: string, href: string, note?: string) => `- [${title}](${url
 const languageName: Record<Locale, string> = { es: "Español", en: "English", de: "Deutsch" };
 
 function header(): string[] {
-  const shop = shopCopy[L];
   return [
     `# ${BUSINESS.name}`,
     "",
@@ -44,7 +44,7 @@ function header(): string[] {
 }
 
 function faqLines(faqs: Faq[]): string[] {
-  return faqs.flatMap((f) => [`**${f.q}**`, f.a, ""]);
+  return faqs.flatMap((f) => [`**${f.q}**`, plainFaqText(f.a), ""]);
 }
 
 function services(full: boolean): string[] {

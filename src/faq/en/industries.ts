@@ -15,8 +15,8 @@ export const faqs: IndustryFaqs = {
       a: "With a website where customers place their order, attach their files and receive confirmation, while the order is logged in your system. That way, every job comes in through the same workflow.",
     },
     {
-      q: "Do you have experience with graphic arts businesses?",
-      a: "Yes. For Etiquetas de Canarias, a self-adhesive label manufacturer and digital print shop in Tenerife, we rebuilt their shop with a label roll calculator and with orders and quotes that arrive via WhatsApp with the message already written; the home page went from 4.1 to 0.7 MB and its performance score from 81 to 98.",
+      q: "What can you do for a print shop's online store?",
+      a: "A fast, lightweight shop with product calculators (for example, for label rolls) and orders and quotes that arrive via WhatsApp with the message already written, so customers can order without back-and-forth calls or emails.",
     },
     {
       q: "How much does it cost to automate my print shop's quotes?",
@@ -41,8 +41,8 @@ export const faqs: IndustryFaqs = {
       a: "It records each repair with photos, quote and status, keeps each vehicle's history and schedules deliveries, pick-ups and courtesy vehicles. It can be used from a mobile or tablet right there in the workshop.",
     },
     {
-      q: "Have you worked with workshops in Tenerife?",
-      a: "Yes. For IREAUTO 2000 we built a website 6.8 times faster on average, with online vehicle check-in connected to their management system, and for CTR Mecánica, a network of four workshops, a website built around appointment booking that is 25.6 times faster on average.",
+      q: "What can a website do for my workshop?",
+      a: "A fast website built around appointment booking and online vehicle check-in, connected to your management software without replacing it, with WhatsApp enquiries so customers arrive with everything ready.",
     },
   ],
   agriculture: [
@@ -114,7 +114,7 @@ export const faqs: IndustryFaqs = {
     },
     {
       q: "How do I get one-time customers to come back?",
-      a: "With email marketing: campaigns with news and offers, database segmentation, automated sends and performance reports. Plans start from €16.90, taxes included.",
+      a: "With email marketing: campaigns with news and offers, database segmentation, automated sends and performance reports. Plans start from €16.90/month, taxes included.",
     },
     {
       q: "How do I show up on Google when people in my area search for what I sell?",
@@ -162,7 +162,7 @@ export const faqs: IndustryFaqs = {
     },
     {
       q: "What should an advisory firm's website have to win clients?",
-      a: "Clearly explained services and contact forms connected to your CRM, so you don't rely solely on word of mouth. That's what we did for BRAUT Asesores: their new website is 8.8 times faster on average, is GDPR-compliant and sets no cookies before consent.",
+      a: "Clearly explained services and contact forms connected to your CRM, so you don't rely solely on word of mouth. It should also be fast, GDPR-compliant and set no cookies before consent.",
     },
     {
       q: "How do I keep my firm's data protection up to date?",
@@ -184,7 +184,7 @@ export const faqs: IndustryFaqs = {
     },
     {
       q: "Is email marketing useful for an insurance broker?",
-      a: "Yes, for regular communications with your customers: renewals, news and advice. Plans start from €16.90, taxes included.",
+      a: "Yes, for regular communications with your customers: renewals, news and advice. Plans start from €16.90/month, taxes included.",
     },
   ],
   "public-sector": [
@@ -246,7 +246,7 @@ export const faqs: IndustryFaqs = {
     },
     {
       q: "How do we keep members and supporters informed?",
-      a: "With email marketing newsletters featuring the organisation's latest news. Plans start from €16.90, taxes included.",
+      a: "With email marketing newsletters featuring the organisation's latest news. Plans start from €16.90/month, taxes included.",
     },
   ],
 };

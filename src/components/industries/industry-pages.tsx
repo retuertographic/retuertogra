@@ -18,6 +18,7 @@ import { orgRef, previewImage } from "@/components/shop/structured-data";
 import { ShopCta } from "@/components/shop/shop-home";
 import { ContactShareBlock } from "@/components/contact/contact-share-block";
 import { FaqSection } from "@/components/faq/faq-section";
+import { isPublishedCase } from "@/cases/status";
 import { industryFaqs } from "@/faq";
 import { card, Container, Eyebrow, PhotoThumb, text } from "@/components/shop/ui";
 import { CaseCards } from "@/components/cases/case-pages";
@@ -229,12 +230,12 @@ export function IndustryPage({ locale, id }: { locale: Locale; id: IndustryId })
         </Container>
       </section>
 
-      {industry.cases.length > 0 && (
+      {industry.cases.some(isPublishedCase) && (
         <section className="py-10 min-[1025px]:py-20">
           <Container>
             <h2 className={text.h2}>{ui.casesTitle}</h2>
             <div className="mt-8">
-              <CaseCards locale={locale} ids={industry.cases} />
+              <CaseCards locale={locale} ids={industry.cases.filter(isPublishedCase)} />
             </div>
           </Container>
         </section>

@@ -22,6 +22,7 @@ import { CasePage, CasesIndexPage, caseMetadata, casesIndexMetadata } from "@/co
 import { IndustriesIndexPage, IndustryPage, industriesIndexMetadata, industryMetadata } from "@/components/industries/industry-pages";
 import { casesCopy } from "@/cases/i18n";
 import { casesAlternates, casesHref, casesSlug, resolveCaseSlug } from "@/cases/routes";
+import { isPublishedCase } from "@/cases/status";
 import { industriesCopy } from "@/industries/i18n";
 import { industriesAlternates, industriesHref, industriesSlug, resolveIndustrySlug } from "@/industries/routes";
 import type { IndustryId } from "@/industries/types";
@@ -40,7 +41,7 @@ export function generateStaticParams(): Params[] {
       [industriesSlug[locale]],
       ...Object.values(industriesCopy[locale].industries).map((c) => [industriesSlug[locale], c.slug]),
       [casesSlug[locale]],
-      ...Object.values(casesCopy[locale].cases).map((c) => [casesSlug[locale], c.slug]),
+      ...Object.entries(casesCopy[locale].cases).filter(([id]) => isPublishedCase(id)).map(([, c]) => [casesSlug[locale], c.slug]),
     ];
     const site = siteSegment
       ? [

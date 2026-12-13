@@ -180,7 +180,7 @@ export const faqs: ProductFaqs = {
     },
     {
       q: "What's the difference between a mobile app and a PWA?",
-      a: "A PWA is a web application that can be used from a mobile or computer browser as if it were an app. We'll help you choose the format that best suits your business.",
+      a: "A [[PWA|pwa]] is a web application that can be used from a mobile or computer browser as if it were an app. We'll help you choose the format that best suits your business.",
     },
     {
       q: "Can the app connect to my databases or external services?",
@@ -286,7 +286,7 @@ export const faqs: ProductFaqs = {
     },
     {
       q: "What plans are there, and how much do they cost?",
-      a: "There are two plans: the Basic plan at €16.90 and the Medium plan at €25.90, taxes included. Pricing depends on the number of contacts, emails sent, frequency, design, automations, segmentation and reporting.",
+      a: "There are two plans: the Basic plan at €16.90/month and the Medium plan at €25.90/month, taxes included. Pricing depends on the number of contacts, emails sent, frequency, design, automations, segmentation and reporting.",
     },
     {
       q: "How do I buy it?",
@@ -388,7 +388,7 @@ export const faqs: ProductFaqs = {
     },
     {
       q: "What are brand guidelines for?",
-      a: "They set out how your logo and identity elements are used so that your image is consistent across every piece and more memorable.",
+      a: "[[Brand guidelines|manual-marca]] set out how your logo and identity elements are used so that your image is consistent across every piece and more memorable.",
     },
     {
       q: "How do I request a graphic design quote?",

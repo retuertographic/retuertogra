@@ -45,11 +45,11 @@ const productList: Omit<Product, "image">[] = [
   {
     id: "email-marketing",
     category: "marketing",
-    price: { kind: "from", amount: 16.9 },
+    price: { kind: "from", amount: 16.9, period: "month" },
     primaryCta: "buy",
     woo: [
-      { slug: "email-marketing-tool-basic", amount: 16.9 },
-      { slug: "email-marketing-tool-medium", amount: 25.9 },
+      { slug: "email-marketing-tool-basic", amount: 16.9, period: "month" },
+      { slug: "email-marketing-tool-medium", amount: 25.9, period: "month" },
     ],
     icon: "mail",
     featured: true,

@@ -180,7 +180,7 @@ export const faqs: ProductFaqs = {
     },
     {
       q: "Was ist der Unterschied zwischen einer mobilen App und einer PWA?",
-      a: "Eine PWA ist eine Webanwendung, die sich im Browser von Smartphone oder Computer wie eine App nutzen lässt. Wir helfen Ihnen, das Format zu wählen, das am besten zu Ihrem Geschäft passt.",
+      a: "Eine [[PWA|pwa]] ist eine Webanwendung, die sich im Browser von Smartphone oder Computer wie eine App nutzen lässt. Wir helfen Ihnen, das Format zu wählen, das am besten zu Ihrem Geschäft passt.",
     },
     {
       q: "Kann die Anwendung mit meinen Datenbanken oder externen Diensten verbunden werden?",
@@ -286,7 +286,7 @@ export const faqs: ProductFaqs = {
     },
     {
       q: "Welche Tarife gibt es und was kosten sie?",
-      a: "Es gibt zwei Tarife: den Basic-Tarif für 16,90 € und den Medium-Tarif für 25,90 €, inkl. Steuern. Der Preis hängt von der Anzahl der Kontakte, den versendeten E-Mails, der Versandhäufigkeit, dem Design, den Automatisierungen, der Segmentierung und den Berichten ab.",
+      a: "Es gibt zwei Tarife: den Basic-Tarif für 16,90 €/Monat und den Medium-Tarif für 25,90 €/Monat, inkl. Steuern. Der Preis hängt von der Anzahl der Kontakte, den versendeten E-Mails, der Versandhäufigkeit, dem Design, den Automatisierungen, der Segmentierung und den Berichten ab.",
     },
     {
       q: "Wie kann ich ihn kaufen?",
@@ -388,7 +388,7 @@ export const faqs: ProductFaqs = {
     },
     {
       q: "Wozu dient ein Markenhandbuch?",
-      a: "Es legt fest, wie Ihr Logo und die Elemente Ihrer Identität verwendet werden, damit Ihr Erscheinungsbild in allen Medien einheitlich ist und besser im Gedächtnis bleibt.",
+      a: "Das [[Markenhandbuch|manual-marca]] legt fest, wie Ihr Logo und die Elemente Ihrer Identität verwendet werden, damit Ihr Erscheinungsbild in allen Medien einheitlich ist und besser im Gedächtnis bleibt.",
     },
     {
       q: "Wie fordere ich ein Angebot für Grafikdesign an?",

@@ -180,7 +180,7 @@ export const faqs: ProductFaqs = {
     },
     {
       q: "¿Qué diferencia hay entre una app móvil y una PWA?",
-      a: "Una PWA es una aplicación web que se puede usar desde el navegador del móvil o del ordenador como si fuera una app. Te ayudamos a elegir el formato que mejor encaja con tu actividad.",
+      a: "Una [[PWA|pwa]] es una aplicación web que se puede usar desde el navegador del móvil o del ordenador como si fuera una app. Te ayudamos a elegir el formato que mejor encaja con tu actividad.",
     },
     {
       q: "¿La aplicación puede conectarse con mis bases de datos o servicios externos?",
@@ -286,7 +286,7 @@ export const faqs: ProductFaqs = {
     },
     {
       q: "¿Qué planes hay y cuánto cuestan?",
-      a: "Hay dos planes: Plan Basic por 16,90 € y Plan Medium por 25,90 €, impuestos incluidos. El precio depende del número de contactos, los correos enviados, la frecuencia, el diseño, las automatizaciones, la segmentación y los informes.",
+      a: "Hay dos planes: Plan Basic por 16,90 €/mes y Plan Medium por 25,90 €/mes, impuestos incluidos. El precio depende del número de contactos, los correos enviados, la frecuencia, el diseño, las automatizaciones, la segmentación y los informes.",
     },
     {
       q: "¿Cómo se compra?",
@@ -388,7 +388,7 @@ export const faqs: ProductFaqs = {
     },
     {
       q: "¿Para qué sirve un manual de marca?",
-      a: "Recoge cómo se usan tu logotipo y los elementos de tu identidad para que tu imagen sea coherente en todas las piezas y se recuerde mejor.",
+      a: "El [[manual de marca|manual-marca]] recoge cómo se usan tu logotipo y los elementos de tu identidad para que tu imagen sea coherente en todas las piezas y se recuerde mejor.",
     },
     {
       q: "¿Cómo pido presupuesto de diseño gráfico?",

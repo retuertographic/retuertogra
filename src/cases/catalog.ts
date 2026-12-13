@@ -1,6 +1,7 @@
 import { stockPhoto } from "@/lib/stock-photo";
 import { getIndustry } from "@/industries/catalog";
 import type { CaseStudy } from "./types";
+import { isPublishedCase } from "./status";
 
 // Success cases (server only). Copy lives in ./i18n/<locale>.ts; photo in
 // images/stock/cases/<id>.webp, or its sector photo until added.
@@ -14,6 +15,10 @@ const list: CaseStudy[] = [
   { id: "el-puertito", industry: "associations", products: ["custom-website", "whatsapp-chatbot"], url: "https://elpuertitosemueve.com/socios/" },
 ];
 
-export const cases = list.map((c) => ({ ...c, image: stockPhoto("cases", c.id, getIndustry(c.industry).image) }));
+const withImage = (c: CaseStudy) => ({ ...c, image: stockPhoto("cases", c.id, getIndustry(c.industry).image) });
+/** Published cases: the only ones with a page, listing or sitemap entry. */
+export const cases = list.filter((c) => isPublishedCase(c.id)).map(withImage);
+/** Drafts awaiting the client's details (see ./status.ts). */
+export const proposals = list.filter((c) => !isPublishedCase(c.id)).map(withImage);
 export type CaseWithImage = (typeof cases)[number];
 export const getCase = (id: string) => cases.find((c) => c.id === id);

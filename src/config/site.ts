@@ -84,8 +84,9 @@ export const mapEmbedUrl =
  * (the old site linked them to "#"); fill them in to show the icons.
  */
 export const SOCIAL_LINKS: { network: "facebook" | "instagram" | "x" | "linkedin"; url: string | null }[] = [
-  { network: "facebook", url: null },
-  { network: "instagram", url: null },
+  // Google share link given by the client; replace with the facebook.com/<page> URL when available.
+  { network: "facebook", url: "https://share.google/HIFfyFEWCpsm9ZlFQ" },
+  { network: "instagram", url: "https://www.instagram.com/retuertographic" },
   { network: "x", url: null },
   { network: "linkedin", url: null },
 ];
