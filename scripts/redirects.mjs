@@ -30,9 +30,9 @@ const internal = {
   "/ai-automations/": "/shop/automation/",
   "/video-production/": "/shop/marketing-social-media/video-production/",
   "/digital-marketing-ad-campaigns/": "/shop/marketing-social-media/ad-campaigns/",
-  "/about-us/": "/",
-  "/about-us-2/": "/",
-  "/about-us-3/": "/",
+  // /about-us/ is served again by the new "About us" page.
+  "/about-us-2/": "/about-us/",
+  "/about-us-3/": "/about-us/",
   "/retuerto-graphic-design/": "/",
   "/contact/": "/shop/contact/",
   "/book-an-appointment/": "/shop/contact/",

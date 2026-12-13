@@ -156,8 +156,8 @@ export function ShopHeader({ locale, nav, menu, menuActiveHref, activeHref, home
           {nav.map((item) => {
             const active = item.href === activeHref;
             const link = cn(
-              "relative flex h-full items-center gap-1 whitespace-nowrap px-2.5 font-figtree text-[15px] font-medium transition-colors xl:px-3.5",
-              active ? "text-brand-dark after:absolute after:inset-x-2.5 after:bottom-0 after:h-[3px] after:rounded-full after:bg-brand xl:after:inset-x-3.5" : "text-ink hover:text-brand-dark",
+              "relative flex h-full items-center gap-1 whitespace-nowrap px-2 font-figtree text-[15px] font-medium transition-colors xl:px-3.5",
+              active ? "text-brand-dark after:absolute after:inset-x-2 after:bottom-0 after:h-[3px] after:rounded-full after:bg-brand xl:after:inset-x-3.5" : "text-ink hover:text-brand-dark",
             );
             if (item.href === blogMenu.href) {
               return (

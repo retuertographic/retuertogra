@@ -1,3 +1,5 @@
+import { aboutCopy } from "@/about/copy";
+import { aboutHref } from "@/about/routes";
 import { BASE_PATH, BUSINESS, SITE_ORIGIN } from "@/config/site";
 import { type Locale, locales } from "@/i18n/config";
 import { siteHref } from "@/i18n/routing";
@@ -127,6 +129,7 @@ function articles(full: boolean): string[] {
 function moreLinks(): string[] {
   const docs = legalDocs[L];
   return [
+    link(aboutCopy[L].title, aboutHref(L), aboutCopy[L].metaDescription),
     link(docs.faq.title, legalHref(L, "faq"), docs.faq.description),
     link("Contacto", shopRouteHref(L, { type: "contact" }), "Formulario por WhatsApp y reserva de reuniones"),
     link("Diccionario", glossaryHref(L), "Glosario de términos de diseño, web, marketing e IA"),

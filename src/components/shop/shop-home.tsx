@@ -1,6 +1,8 @@
 import Image from "next/image";
 import { ArrowRight, Briefcase, CalendarDays, CircleCheck, Eye, FileText, HeartHandshake, Layers, MessagesSquare, Target, Users } from "lucide-react";
 import { industriesHref } from "@/industries/routes";
+import { aboutCopy } from "@/about/copy";
+import { aboutHref } from "@/about/routes";
 import { ASSET_BASE } from "@/config/site";
 import type { Locale } from "@/i18n/config";
 import { cn } from "@/lib/utils";
@@ -173,6 +175,12 @@ function Pillars({ locale }: { locale: Locale }) {
                 <p className="mt-5 font-figtree text-xs font-bold uppercase tracking-[0.12em] text-brand-dark">{item.label}</p>
                 <h3 className={cn(text.h3, "mt-2")}>{item.title}</h3>
                 <p className={cn(text.small, "mt-3")}>{item.body}</p>
+                {i === pillars.items.length - 1 && (
+                  <a href={aboutHref(locale)} className="mt-5 inline-flex items-center gap-2 font-figtree text-[15px] font-semibold text-brand-dark hover:text-ink">
+                    {aboutCopy[locale].homeCardLink}
+                    <ArrowRight className="size-4" aria-hidden="true" />
+                  </a>
+                )}
               </article>
             );
           })}

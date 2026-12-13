@@ -1,3 +1,4 @@
+import { aboutAlternates } from "@/about/routes";
 import type { MetadataRoute } from "next";
 import { SITE_ORIGIN } from "@/config/site";
 import { type Locale, locales } from "@/i18n/config";
@@ -53,6 +54,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...entries(Object.fromEntries(locales.map((l) => [l, blogHref(l)])) as Record<Locale, string>, 0.7),
     ...allPosts("es").flatMap((p) => postEntries(p.id)),
     ...entries(glossaryAlternates(), 0.5),
+    ...entries(aboutAlternates(), 0.7),
     ...entries(industriesAlternates(), 0.8),
     ...industries.flatMap((i) => entries(industriesAlternates(i.id), 0.7, { image: i.image })),
     ...entries(casesAlternates(), 0.7),

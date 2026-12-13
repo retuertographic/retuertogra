@@ -1,3 +1,5 @@
+import { aboutCopy } from "@/about/copy";
+import { aboutHref } from "@/about/routes";
 import { postMetas } from "@/blog/content";
 import { blogHref, blogUi, glossaryHref } from "@/blog/registry";
 import type { Locale } from "@/i18n/config";
@@ -19,6 +21,7 @@ const industriesItem = (locale: Locale): NavItem => ({
   children: industryIds.map((id) => ({ label: industriesCopy[locale].industries[id].name, href: industriesHref(locale, id) })),
 });
 const casesItem = (locale: Locale): NavItem => ({ label: casesCopy[locale].ui.nav, href: casesHref(locale) });
+const aboutItem = (locale: Locale): NavItem => ({ label: aboutCopy[locale].nav, href: aboutHref(locale) });
 
 // Navigation partials, shared by every page (home, shop, blog, glossary, legal).
 
@@ -40,6 +43,7 @@ export function siteNav(locale: Locale): NavItem[] {
     },
     industriesItem(locale),
     casesItem(locale),
+    aboutItem(locale),
     { label: blogUi[locale].blog, href: blogHref(locale) },
     { label: ui.contact, href: shopRouteHref(locale, { type: "contact" }) },
   ];
@@ -65,6 +69,7 @@ export function mainMenu(locale: Locale): NavItem[] {
     },
     industriesItem(locale),
     casesItem(locale),
+    aboutItem(locale),
     {
       label: blog.blog,
       href: blogHref(locale),

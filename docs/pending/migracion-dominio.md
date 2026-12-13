@@ -16,7 +16,7 @@ dominio nuevo en el siguiente despliegue.
    apuntarán al subdominio. Hasta entonces siguen en `retuertographicdesign.com`.
 2. **Direcciones antiguas**: páginas de redirección estáticas, generadas en cada
    despliegue por `scripts/redirects.mjs` (canonical + meta refresh). Cubren los
-   servicios, «sobre nosotros», contacto y citas (EN y ES) y las páginas de
+   servicios, «sobre nosotros» (las antiguas /about-us-2/ y /about-us-3/ van a la nueva página /about-us/), contacto y citas (EN y ES) y las páginas de
    WooCommerce (carrito, pago, cuenta, productos). Las legales, `/shop/`,
    `/blog/`, `/faq/` y `/case-studies/` ya conservan su dirección. El contenido de
    demostración del tema antiguo se deja en 404 a propósito.
