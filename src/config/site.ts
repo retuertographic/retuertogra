@@ -61,6 +61,13 @@ export const crmFormIds: Record<Locale, string | null> = {
  */
 export const LIVE_CHAT_WIDGET_URL: string | null = `${CRM_ORIGIN}/widget/d5825ee3-c6e5-3a52-a228-7b2123cdc7ea`;
 
+/**
+ * Email sending for the contact and booking forms. `null` (for now): the forms
+ * only offer "Send via WhatsApp". Set an endpoint that accepts a JSON POST to
+ * show the "Send by email" button as well.
+ */
+export const CONTACT_EMAIL_ENDPOINT: string | null = null;
+
 /** Meeting booking page (Calendly, CRM calendar…). `null` falls back to the contact page. */
 export const BOOKING_URL: string | null = null;
 

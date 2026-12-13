@@ -7,7 +7,7 @@ import { cn } from "@/lib/utils";
 import type { CategoryId, SolutionGroupId } from "@/shop/types";
 import { normalize, type ProductCardData, type SolutionGroupData } from "./card-data";
 import { ProductCard } from "./product-card";
-import { btn, card, chip, Container, Eyebrow, IconCircle, type IconKey, text } from "./ui";
+import { btn, card, chip, Container, Eyebrow, type IconKey, PhotoThumb, text } from "./ui";
 
 type Copy = {
   search: { placeholder: string; label: string; all: string; noResults: string; results: string; result: string };
@@ -201,7 +201,7 @@ export function ShopCatalog({ copy, chips, products, allProducts, groups, catego
                         onClick={() => setOpenGroup(openGroup === group.id ? undefined : group.id)}
                         className="flex w-full items-center gap-3 p-4 text-left min-[1025px]:pointer-events-none min-[1025px]:p-0"
                       >
-                        <IconCircle name={group.icon} size="sm" />
+                        <PhotoThumb src={group.image} size="sm" />
                         <span className="flex-1 font-poppins text-[17px] font-semibold text-ink">{group.title}</span>
                         <span className="text-muted min-[1025px]:hidden" aria-hidden="true">
                           {open ? <Minus className="size-5" /> : <Plus className="size-5" />}
@@ -239,9 +239,13 @@ function Spotlight({ data, labels }: { data: ChipData; labels: { view: string; q
     <section className="py-8 min-[1025px]:py-16" aria-live="polite">
       <Container>
         <div className="grid overflow-hidden rounded-[20px] border border-line bg-white min-[1025px]:grid-cols-[1.25fr_1fr]">
+          {data.image && (
+            <div className="relative aspect-[16/9] min-[1025px]:hidden">
+              <Image src={data.image} alt="" fill sizes="100vw" className="object-cover" />
+            </div>
+          )}
           <div className="p-5 min-[1025px]:p-10">
-            <IconCircle name={data.icon} />
-            <h2 className={cn(text.h2, "mt-4 min-[1025px]:text-[34px]")}>{data.name}</h2>
+            <h2 className={cn(text.h2, "min-[1025px]:text-[34px]")}>{data.name}</h2>
             <p className={cn(text.body, "mt-3")}>{data.description}</p>
             <ul className="mt-5 grid gap-x-6 gap-y-2 min-[640px]:grid-cols-2">
               {data.services.slice(0, 6).map((s) => (

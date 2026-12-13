@@ -10,12 +10,12 @@ import { categoryCardData, productCardData, solutionGroupsData } from "./card-da
 import { meetingHref, quoteHref, whatsappHref } from "./links";
 import { priceLine } from "./price";
 import { ShopCatalog } from "./shop-catalog";
-import { btn, card, Container, Eyebrow, IconCircle, text, WhatsAppIcon } from "./ui";
+import { btn, card, Container, Eyebrow, PhotoThumb, text, WhatsAppIcon } from "./ui";
 
 /** Floating price cards next to the hero photo. */
 const heroProducts = [
-  { id: "whatsapp-chatbot" as const, icon: "bot" as const, className: "left-0 top-[14%]" },
-  { id: "web-maintenance" as const, icon: "wrench" as const, className: "left-[4%] bottom-[16%]" },
+  { id: "whatsapp-chatbot" as const, className: "left-0 top-[14%]" },
+  { id: "web-maintenance" as const, className: "left-[4%] bottom-[16%]" },
 ];
 
 function Hero({ locale }: { locale: Locale }) {
@@ -69,13 +69,13 @@ function Hero({ locale }: { locale: Locale }) {
               className="object-cover object-[28%_center]"
             />
           </div>
-          {heroProducts.map(({ id, icon, className }) => (
+          {heroProducts.map(({ id, className }) => (
             <a
               key={id}
               href={shopRouteHref(locale, { type: "product", id })}
               className={cn(card, "absolute flex items-center gap-3 rounded-2xl px-4 py-3 shadow-[0_18px_40px_-20px_rgba(35,35,35,0.35)]", className)}
             >
-              <IconCircle name={icon} size="sm" className="rounded-xl" />
+              <PhotoThumb src={getProduct(id).image!} size="sm" className="rounded-xl" />
               <span>
                 <span className="block font-figtree text-xs text-muted">{productCopy[id].shortName ?? productCopy[id].name}</span>
                 <span className="block font-poppins text-[15px] font-bold text-ink">{priceLine(locale, ui, getProduct(id))}</span>
@@ -107,9 +107,11 @@ function Categories({ locale }: { locale: Locale }) {
           {categories.map((c) => {
             const data = categoryCardData(locale, c);
             return (
-              <a key={c.id} href={data.href} className={cn(card, "group flex flex-col p-4 min-[1025px]:p-6")}>
-                <IconCircle name={data.icon} />
-                <h3 className={cn(text.h3, "mt-4 hyphens-auto break-words")}>{data.name}</h3>
+              <a key={c.id} href={data.href} className={cn(card, "group flex flex-col overflow-hidden p-4 min-[1025px]:p-6")}>
+                <span className="relative -mx-4 -mt-4 mb-4 block aspect-[16/10] overflow-hidden min-[1025px]:-mx-6 min-[1025px]:-mt-6">
+                  <Image src={data.image} alt="" fill sizes="(min-width: 1025px) 280px, 50vw" className="object-cover transition-transform duration-300 group-hover:scale-[1.04]" />
+                </span>
+                <h3 className={cn(text.h3, "hyphens-auto break-words")}>{data.name}</h3>
                 <p className="mt-1.5 hidden font-figtree text-sm leading-[1.5] text-muted min-[1025px]:block">{data.summary}</p>
                 <span className="mt-auto hidden items-center justify-between pt-5 min-[1025px]:flex">
                   <span className="font-figtree text-sm font-semibold text-brand-dark">{ui.viewServices}</span>
@@ -164,7 +166,7 @@ export function ShopCta({ locale }: { locale: Locale }) {
               <FileText className="size-[18px]" strokeWidth={1.8} aria-hidden="true" />
               {ui.cta.quote}
             </a>
-            <a href={meetingHref(locale)} className={cn(btn.dark, "border border-white/15")}>
+            <a href={meetingHref(locale)} data-booking className={cn(btn.dark, "border border-white/15")}>
               <CalendarDays className="size-[18px]" strokeWidth={1.8} aria-hidden="true" />
               {ui.cta.meeting}
             </a>

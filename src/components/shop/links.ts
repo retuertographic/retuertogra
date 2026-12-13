@@ -12,6 +12,7 @@ export function quoteHref(locale: Locale): string {
 }
 
 export function meetingHref(locale: Locale): string {
-  // Without a booking tool, meeting requests go through the contact form.
+  // Links to it carry data-booking: BookingDialog opens the booking pop-up
+  // instead. The href is the no-JavaScript fallback (contact form).
   return BOOKING_URL ?? quoteHref(locale);
 }

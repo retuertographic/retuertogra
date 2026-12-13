@@ -15,7 +15,7 @@ import { ProductActions } from "./product-actions";
 import { ProductCard } from "./product-card";
 import { ShopCta } from "./shop-home";
 import { serviceJsonLd } from "./structured-data";
-import { btn, card, Container, Eyebrow, Icon, IconCircle, text, WhatsAppIcon } from "./ui";
+import { btn, card, Container, Eyebrow, Icon, text, WhatsAppIcon } from "./ui";
 
 const home = (locale: Locale): Crumb => ({
   label: shopCopy[locale].ui.breadcrumbHome,
@@ -70,9 +70,11 @@ function CategoryGrid({ locale, exclude }: { locale: Locale; exclude?: CategoryI
         .map((c) => {
           const data = categoryCardData(locale, c);
           return (
-            <a key={c.id} href={data.href} className={cn(card, "group flex flex-col p-4 min-[1025px]:p-6")}>
-              <IconCircle name={data.icon} />
-              <h3 className={cn(text.h3, "mt-4 hyphens-auto break-words")}>{data.name}</h3>
+            <a key={c.id} href={data.href} className={cn(card, "group flex flex-col overflow-hidden p-4 min-[1025px]:p-6")}>
+              <span className="relative -mx-4 -mt-4 mb-4 block aspect-[16/10] overflow-hidden min-[1025px]:-mx-6 min-[1025px]:-mt-6">
+                <Image src={data.image} alt="" fill sizes="(min-width: 1025px) 280px, 50vw" className="object-cover transition-transform duration-300 group-hover:scale-[1.04]" />
+              </span>
+              <h3 className={cn(text.h3, "hyphens-auto break-words")}>{data.name}</h3>
               <p className="mt-1.5 hidden font-figtree text-sm leading-[1.5] text-muted min-[1025px]:block">{data.summary}</p>
             </a>
           );
@@ -93,12 +95,11 @@ export function CategoryPage({ locale, id }: { locale: Locale; id: CategoryId })
           <Breadcrumbs items={[home(locale), { label: t.name, href: shopRouteHref(locale, { type: "category", id }) }]} />
           <div className="mt-8 grid items-center gap-10 min-[1025px]:grid-cols-[1fr_440px]">
             <div>
-              <IconCircle name={category.icon} />
-              <h1 className={cn(text.h1, "mt-5")}>{t.name}</h1>
+              <h1 className={text.h1}>{t.name}</h1>
               <p className={cn(text.body, "mt-5")}>{t.description}</p>
               <div className="mt-8 flex flex-col gap-3 min-[480px]:flex-row">
                 <a href={quoteHref(locale)} className={btn.primary}>{ui.cta.quote}</a>
-                <a href={meetingHref(locale)} className={btn.secondary}>{ui.cta.meeting}</a>
+                <a href={meetingHref(locale)} data-booking className={btn.secondary}>{ui.cta.meeting}</a>
               </div>
             </div>
             {category.image && (
@@ -301,7 +302,7 @@ export function ContactPage({ locale }: { locale: Locale }) {
               <h2 className={cn(text.h2, "text-white")}>{t.meetingTitle}</h2>
               <p className="mx-auto mt-4 max-w-[640px] font-figtree text-[15px] leading-[1.55] text-white/70 min-[1025px]:text-[17px]">{t.meetingBody}</p>
               <div className="mt-8 flex flex-col justify-center gap-3 min-[480px]:flex-row">
-                <a href={meetingHref(locale)} className={btn.light}>
+                <a href={meetingHref(locale)} data-booking className={btn.light}>
                   <CalendarDays className="size-[18px]" strokeWidth={1.8} aria-hidden="true" />
                   {ui.cta.meeting}
                 </a>

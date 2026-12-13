@@ -1,31 +1,37 @@
 import { ASSET_BASE } from "@/config/site";
 import type { Category, CategoryId, Product, ProductId, SolutionGroupId } from "./types";
 
-// Locale-independent catalog: order, prices, WooCommerce links, images.
+// Locale-independent catalog: order, prices, WooCommerce links. Every category
+// and product has its own stock photo (see `stock`).
 // To add a product: add its id to productIds (types.ts), an entry here and its
 // copy in every src/shop/i18n/<locale>.ts file (TypeScript lists what's missing).
 
-export const categories: Category[] = [
-  { id: "automation", icon: "bot", image: `${ASSET_BASE}/expertise-technical.webp` },
-  { id: "apps", icon: "smartphone", image: `${ASSET_BASE}/project-geolocated.jpg` },
-  { id: "web", icon: "code", image: `${ASSET_BASE}/expertise-creative.webp` },
+/** Stock photo (Magnific/Freepik) stored under public/.../images/stock/<kind>/<id>.webp. */
+const stock = (kind: "categories" | "products", id: string) => `${ASSET_BASE}/stock/${kind}/${id}.webp`;
+
+const categoryList: Omit<Category, "image">[] = [
+  { id: "automation", icon: "bot" },
+  { id: "apps", icon: "smartphone" },
+  { id: "web", icon: "code" },
   { id: "geo", icon: "map" },
   { id: "pos", icon: "qr" },
-  { id: "marketing", icon: "megaphone", image: `${ASSET_BASE}/expertise-marketing.webp` },
-  { id: "design", icon: "palette", image: `${ASSET_BASE}/project-branding.webp` },
-  { id: "maintenance", icon: "wrench", image: `${ASSET_BASE}/catalog-web-maintenance.webp` },
+  { id: "marketing", icon: "megaphone" },
+  { id: "design", icon: "palette" },
+  { id: "maintenance", icon: "wrench" },
 ];
 
-export const products: Product[] = [
+export const categories: Category[] = categoryList.map((c) => ({ ...c, image: stock("categories", c.id) }));
+
+const productList: Omit<Product, "image">[] = [
   // Automation & AI
-  { id: "whatsapp-chatbot", category: "automation", price: { kind: "from", amount: 40, period: "month" }, primaryCta: "quote", image: `${ASSET_BASE}/catalog-whatsapp-chatbot.webp`, featured: true },
+  { id: "whatsapp-chatbot", category: "automation", price: { kind: "from", amount: 40, period: "month" }, primaryCta: "quote", featured: true },
   { id: "chat-crm", category: "automation", price: { kind: "from", amount: 40, period: "month" }, primaryCta: "quote" },
-  { id: "voice-agent", category: "automation", price: { kind: "quote" }, primaryCta: "quote", image: `${ASSET_BASE}/catalog-ai-voice-agent.webp`, featured: true },
+  { id: "voice-agent", category: "automation", price: { kind: "quote" }, primaryCta: "quote", featured: true },
   { id: "invoice-automation", category: "automation", price: { kind: "quote" }, primaryCta: "quote" },
   { id: "system-integrations", category: "automation", price: { kind: "quote" }, primaryCta: "meeting" },
   // Web & mobile apps
   { id: "bodyshop-app", category: "apps", price: { kind: "quote" }, primaryCta: "meeting" },
-  { id: "citizen-incidents", category: "apps", price: { kind: "quote" }, primaryCta: "meeting", image: `${ASSET_BASE}/project-geolocated.jpg` },
+  { id: "citizen-incidents", category: "apps", price: { kind: "quote" }, primaryCta: "meeting" },
   { id: "oidococina", category: "apps", price: { kind: "quote" }, primaryCta: "quote" },
   { id: "custom-apps", category: "apps", price: { kind: "quote" }, primaryCta: "meeting" },
   // Web development
@@ -49,24 +55,25 @@ export const products: Product[] = [
     featured: true,
   },
   { id: "seo-geo-llmo", category: "marketing", price: { kind: "quote" }, primaryCta: "quote", icon: "trending", featured: true },
-  { id: "social-content", category: "marketing", price: { kind: "quote" }, primaryCta: "quote", image: `${ASSET_BASE}/expertise-creative.webp` },
+  { id: "social-content", category: "marketing", price: { kind: "quote" }, primaryCta: "quote" },
   { id: "video-production", category: "marketing", price: { kind: "quote" }, primaryCta: "availability" },
-  { id: "ad-campaigns", category: "marketing", price: { kind: "quote" }, primaryCta: "quote", image: `${ASSET_BASE}/project-marketing.webp` },
+  { id: "ad-campaigns", category: "marketing", price: { kind: "quote" }, primaryCta: "quote" },
   // Graphic design
-  { id: "brand-identity", category: "design", price: { kind: "quote" }, primaryCta: "quote", image: `${ASSET_BASE}/project-branding.webp` },
+  { id: "brand-identity", category: "design", price: { kind: "quote" }, primaryCta: "quote" },
   // Maintenance & support
-  { id: "web-maintenance", category: "maintenance", price: { kind: "from", amount: 99, period: "month" }, primaryCta: "quote", image: `${ASSET_BASE}/catalog-web-maintenance.webp`, featured: true },
+  { id: "web-maintenance", category: "maintenance", price: { kind: "from", amount: 99, period: "month" }, primaryCta: "quote", featured: true },
   {
     id: "data-protection",
     category: "maintenance",
     price: { kind: "tiers", tiers: [{ amount: 180 }, { amount: 150, period: "year" }] },
     primaryCta: "quote",
-    image: `${ASSET_BASE}/catalog-data-protection.webp`,
     featured: true,
   },
 ];
 
 /** Custom solutions on the shop home, grouped in four blocks. */
+export const products: Product[] = productList.map((p) => ({ ...p, image: stock("products", p.id) }));
+
 export const solutionGroups: { id: SolutionGroupId; icon: Category["icon"]; products: ProductId[] }[] = [
   { id: "automation", icon: "bot", products: ["chat-crm", "voice-agent", "invoice-automation", "system-integrations", "menu-pos-sync"] },
   { id: "apps", icon: "smartphone", products: ["bodyshop-app", "citizen-incidents", "oidococina", "custom-apps"] },

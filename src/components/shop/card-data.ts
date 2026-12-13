@@ -28,8 +28,8 @@ export type ProductCardData = {
 };
 
 export type SolutionItemData = { id: ProductId; href: string; name: string; category: CategoryId; search: string };
-export type SolutionGroupData = { id: SolutionGroupId; title: string; icon: IconKey; items: SolutionItemData[] };
-export type CategoryCardData = { id: CategoryId; href: string; icon: IconKey; name: string; summary: string; chip: string };
+export type SolutionGroupData = { id: SolutionGroupId; title: string; icon: IconKey; image: string; items: SolutionItemData[] };
+export type CategoryCardData = { id: CategoryId; href: string; icon: IconKey; image: string; name: string; summary: string; chip: string };
 
 export const normalize = (s: string) =>
   s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
@@ -73,12 +73,16 @@ export function productCardData(locale: Locale, product: Product): ProductCardDa
   };
 }
 
+/** Category whose photo illustrates each solutions group. */
+const groupCategory: Record<SolutionGroupId, CategoryId> = { automation: "automation", apps: "apps", "web-geo": "web", "marketing-design": "marketing" };
+
 export function solutionGroupsData(locale: Locale): SolutionGroupData[] {
   const { ui, products, categories } = shopCopy[locale];
   return solutionGroups.map((group) => ({
     id: group.id,
     title: ui.solutionGroups[group.id],
     icon: group.icon,
+    image: getCategory(groupCategory[group.id]).image!,
     items: group.products.map((id) => {
       const product = getProduct(id);
       const text = products[id];
@@ -99,6 +103,7 @@ export function categoryCardData(locale: Locale, category: Category): CategoryCa
     id: category.id,
     href: shopRouteHref(locale, { type: "category", id: category.id }),
     icon: category.icon,
+    image: category.image!,
     name: text.shortName,
     summary: text.shortSummary,
     chip: text.chip,

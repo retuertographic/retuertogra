@@ -1,16 +1,16 @@
 "use client";
 
-import { Mail, MessageCircle, Phone } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
-import { BUSINESS, CRM_ORIGIN, crmFormIds } from "@/config/site";
+import { CRM_ORIGIN, crmFormIds } from "@/config/site";
 import type { Locale } from "@/i18n/config";
 import type { ShopUi } from "@/shop/types";
-import { whatsappHref } from "./links";
+import { ContactForm } from "@/components/contact/contact-form";
 
 /**
  * CRM form (crmapi.retuertographicdesign.com), same contract as the one used on
  * retuertoyasociados.com: an iframe per locale whose height follows the
- * `{ height }` message the form posts. Without a form id it shows contact options.
+ * `{ height }` message the form posts. Without a form id it shows our own form,
+ * which sends the request by WhatsApp.
  */
 export function CrmForm({ locale, ui, whatsappText }: { locale: Locale; ui: ShopUi; whatsappText: string }) {
   const formId = crmFormIds[locale];
@@ -42,33 +42,6 @@ export function CrmForm({ locale, ui, whatsappText }: { locale: Locale; ui: Shop
     );
   }
 
-  const item = "flex items-center gap-3 rounded-[20px] border border-line bg-white p-4 font-figtree text-base text-ink transition-colors hover:border-brand";
-  return (
-    <div>
-      <p className="font-figtree text-base leading-6 text-muted">{ui.form.fallback}</p>
-      <div className="mt-5 grid gap-3 sm:grid-cols-3">
-        <a href={`mailto:${BUSINESS.email}`} className={item}>
-          <Mail className="size-5 shrink-0 text-brand-dark" aria-hidden="true" />
-          <span>
-            <span className="block text-sm text-muted">{ui.form.email}</span>
-            {BUSINESS.email}
-          </span>
-        </a>
-        <a href={whatsappHref(whatsappText)} className={item} target="_blank" rel="noopener noreferrer">
-          <MessageCircle className="size-5 shrink-0 text-[#25d366]" aria-hidden="true" />
-          <span>
-            <span className="block text-sm text-muted">{ui.form.whatsapp}</span>
-            +34 922 971 723
-          </span>
-        </a>
-        <a href={`tel:${BUSINESS.phoneEs}`} className={item}>
-          <Phone className="size-5 shrink-0 text-brand-dark" aria-hidden="true" />
-          <span>
-            <span className="block text-sm text-muted">{ui.form.phone}</span>
-            +34 922 971 723
-          </span>
-        </a>
-      </div>
-    </div>
-  );
+  // No CRM form yet: our own form, sent as a WhatsApp message.
+  return <ContactForm locale={locale} intro={whatsappText} />;
 }

@@ -15,7 +15,8 @@ import { blogHref, glossaryHref } from "./registry";
 //   id        shared by the translations of the same article
 //   title, description, date (YYYY-MM-DD), category (shop category id)
 //   product   related shop product id (optional)
-//   image     file in public/sites/retuertographicdesign/images (optional)
+//   image     fallback photo in public/sites/retuertographicdesign/images (optional);
+//             the article's own stock photo, images/stock/blog/<id>.webp, wins when present
 //
 // In the body:
 //   [[visible text|term-id]]   glossary term (definition on hover / tap)
@@ -81,6 +82,12 @@ export function postAlternates(id: string): Record<Locale, string> {
   ) as Record<Locale, string>;
 }
 
+/** Article stock photo (Magnific/Freepik), shared by its translations. */
+function articlePhoto(id: string): string | undefined {
+  const file = path.join(process.cwd(), "public", "sites", "retuertographicdesign", "images", "stock", "blog", `${id}.webp`);
+  return fs.existsSync(file) ? `${ASSET_BASE}/stock/blog/${id}.webp` : undefined;
+}
+
 const escapeAttr = (s: string) => s.replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
 
 function render(locale: Locale, slug: string, { data, body }: { data: Record<string, string>; body: string }): Post {
@@ -129,7 +136,7 @@ function render(locale: Locale, slug: string, { data, body }: { data: Record<str
     date: data.date,
     category: data.category as CategoryId,
     product: (data.product || undefined) as ProductId | undefined,
-    image: data.image ? `${ASSET_BASE}/${data.image}` : undefined,
+    image: articlePhoto(data.id ?? slug) ?? (data.image ? `${ASSET_BASE}/${data.image}` : undefined),
     minutes: Math.max(1, Math.ceil(words / 200)),
     href: blogHref(locale, slug),
     html: marked.parse(withTerms, { async: false }),

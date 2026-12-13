@@ -29,7 +29,7 @@ export function siteNav(locale: Locale): NavItem[] {
   ];
 }
 
-/** Hamburger menu (mobile): the same entries, with the shop and blog sub-pages listed. */
+/** Hamburger menu (mobile): main sections; the shop and blog list their sub-pages (collapsed). */
 export function mainMenu(locale: Locale): NavItem[] {
   const { ui, categories: categoryCopy } = shopCopy[locale];
   const blog = blogUi[locale];
@@ -55,9 +55,9 @@ export function mainMenu(locale: Locale): NavItem[] {
         ...postMetas(locale)
           .slice(0, 3)
           .map((p) => ({ label: p.title, href: p.href })),
-        { label: blog.glossary.name, href: glossaryHref(locale) },
       ],
     },
+    { label: blog.glossary.name, href: glossaryHref(locale) },
     { label: ui.contact, href: shopRouteHref(locale, { type: "contact" }) },
   ];
 }

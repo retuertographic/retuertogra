@@ -72,7 +72,7 @@ export function ProductActions({ locale, product }: { locale: Locale; product: P
         </a>
 
         {(product.primaryCta === "meeting" || price.kind === "quote") && (
-          <a href={meetingHref(locale)} className={btn.secondary}>
+          <a href={meetingHref(locale)} data-booking className={btn.secondary}>
             <CalendarDays className="size-[18px]" strokeWidth={1.8} aria-hidden="true" />
             {ui.cta.meeting}
           </a>
