@@ -7,7 +7,7 @@ import type { Dictionary } from "./types";
 export const de: Dictionary = {
   meta: {
     title:
-      "Retuerto Graphic Design | Maßgeschneiderte Technologie und Marketing auf Teneriffa",
+      "Retuerto Graphic Design | Maßgeschneiderte Technologie und Marketing – von Teneriffa in die Welt",
     description:
       "Wir verbinden Technologie und Marketing zu maßgeschneiderten Websites, Apps, KI, Design und Kampagnen, die verkaufen, informieren und unterstützen – damit Sie die Menschen erreichen, von denen Sie gehört werden möchten.",
   },
@@ -15,7 +15,7 @@ export const de: Dictionary = {
   footer: {
     slogan: "Erlebnisse verbinden",
     about:
-      "Wir verbinden das Erlebnis des Verkaufens, Informierens, Unterstützens und Kommunizierens mit den Menschen, von denen Sie gehört werden möchten. Wir kennen viele Branchen, denken wie Ihre Kunden und achten auf das Visuelle: Was nicht ins Auge fällt, verbindet nicht.",
+      "Wir verbinden das Erlebnis des Verkaufens, Informierens, Unterstützens und Kommunizierens mit den Menschen, von denen Sie gehört werden möchten. Wir kennen verschiedene Branchen, denken wie Ihre Kunden und achten auf das Visuelle: Was nicht ins Auge fällt, verbindet nicht.",
     shop: { label: "Shop", href: shopHref("de") },
     information: "Informationen",
     infoLinks: legalFooterLinks("de"),

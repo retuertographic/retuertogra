@@ -257,7 +257,7 @@ export function IndustryPage({ locale, id }: { locale: Locale; id: IndustryId })
           name: c.name,
           description: c.metaDescription,
           provider: orgRef,
-          areaServed: "ES",
+          areaServed: "Worldwide",
           url: absolute(industriesHref(locale, id)),
         }}
       />

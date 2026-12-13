@@ -5,7 +5,7 @@ export const ui: IndustriesUi = {
   eyebrow: "Solutions by sector",
   title: "Industries",
   intro:
-    "Every sector has its own bottlenecks. Here you'll see, sector by sector, what we can automate, digitise and improve in your business with our services. Connecting experiences: we understand how each sector works and makes money, and we put ourselves in your customers' shoes.",
+    "Every sector has its own bottlenecks. Here you'll see, sector by sector, what we can automate, digitise and improve in your business with our services. Connecting experiences: we know different sectors, but every business has its own particularities, so we weigh things up with you, hand in hand.",
   challengesTitle: "Common challenges in the sector",
   helpTitle: "How we help",
   servicesTitle: "Recommended services",
@@ -13,7 +13,7 @@ export const ui: IndustriesUi = {
   viewSector: "See solutions",
   viewService: "See service",
   homeTitle: "Solutions for your sector",
-  homeIntro: "We've worked across very different sectors and know their business models. Choose your line of business and find out what we can do for your company.",
+  homeIntro: "We know different sectors and business models. Choose your line of business and find out what we can do for your company.",
   viewAll: "See all industries",
   ctaTitle: "Your sector isn't listed?",
   ctaBody: "We work with all kinds of businesses. Tell us how yours works and we'll suggest where to start.",

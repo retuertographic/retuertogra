@@ -5,7 +5,7 @@ import type { Dictionary } from "./types";
 export const en: Dictionary = {
   meta: {
     title:
-      "Retuerto Graphic Design | Tailored technology and marketing in Tenerife",
+      "Retuerto Graphic Design | Tailored technology and marketing, from Tenerife to the world",
     description:
       "We combine technology and marketing in tailored websites, apps, AI, design and campaigns that sell, inform and support, so you reach the people you want listening.",
   },
@@ -13,7 +13,7 @@ export const en: Dictionary = {
   footer: {
     slogan: "Connecting experiences",
     about:
-      "We connect the experience of selling, informing, supporting and communicating with the people you want listening. We know many sectors, we think like your customers and we care about the visuals: if it doesn't catch the eye, it doesn't connect.",
+      "We connect the experience of selling, informing, supporting and communicating with the people you want listening. We know different sectors, we think like your customers and we care about the visuals: if it doesn't catch the eye, it doesn't connect.",
     shop: { label: "Shop", href: shopHref("en") },
     information: "Information",
     infoLinks: legalFooterLinks("en"),

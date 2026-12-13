@@ -5,7 +5,7 @@ export const ui: IndustriesUi = {
   eyebrow: "Soluciones por sector",
   title: "Industrias",
   intro:
-    "Cada sector tiene sus propios cuellos de botella. Aquí verás, sector por sector, qué podemos automatizar, digitalizar y mejorar en tu empresa con nuestros servicios. Conectando experiencias: entendemos cómo funciona y monetiza cada sector y nos ponemos en el lugar de tus clientes.",
+    "Cada sector tiene sus propios cuellos de botella. Aquí verás, sector por sector, qué podemos automatizar, digitalizar y mejorar en tu empresa con nuestros servicios. Conectando experiencias: conocemos diferentes sectores, pero cada negocio tiene sus particularidades, así que lo valoramos mano a mano contigo.",
   challengesTitle: "Retos habituales del sector",
   helpTitle: "Cómo te ayudamos",
   servicesTitle: "Servicios recomendados",
@@ -13,7 +13,7 @@ export const ui: IndustriesUi = {
   viewSector: "Ver soluciones",
   viewService: "Ver servicio",
   homeTitle: "Soluciones para tu sector",
-  homeIntro: "Hemos trabajado en sectores muy distintos y conocemos sus modelos de negocio. Elige tu actividad y descubre qué podemos hacer por tu empresa.",
+  homeIntro: "Conocemos diferentes sectores y modelos de negocio. Elige tu actividad y descubre qué podemos hacer por tu empresa.",
   viewAll: "Ver todas las industrias",
   ctaTitle: "¿Tu sector no aparece?",
   ctaBody: "Trabajamos con empresas de todo tipo. Cuéntanos cómo funciona la tuya y te proponemos por dónde empezar.",

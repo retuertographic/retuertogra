@@ -49,11 +49,11 @@ export const es: ShopCopy = {
       phone: "Teléfono",
     },
     quoteShort: "Pedir presupuesto",
-    location: "Tenerife",
+    location: "Desde Tenerife al mundo",
     trust: [
       { long: "Soluciones personalizadas", short: "Personalizado" },
       { long: "Propuesta sin compromiso", short: "Sin compromiso" },
-      { long: "Equipo local en Tenerife", short: "Equipo local" },
+      { long: "Desde Tenerife para todo el mundo", short: "Para todo el mundo" },
     ],
     search: {
       placeholder: "¿Qué necesita tu negocio?",
@@ -97,14 +97,14 @@ export const es: ShopCopy = {
       titleLead: "Tecnología y marketing",
       titleAccent: "a la medida de tu negocio",
       intro:
-        "Cada organización es distinta, por eso nada de lo que hacemos es de serie. Unimos tecnologías de la información y marketing para que tu comunicación venda, informe y dé soporte, y llegue a quien quieres que te escuche.",
+        "Cada organización es distinta, por eso nada de lo que hacemos es de serie. Unimos tecnologías de la información y marketing para que tu comunicación venda, informe y dé soporte, y llegue a quienes quieres que te escuchen.",
       pillars: {
         eyebrow: "Por qué · Qué · Quién",
         title: "Lo que nos diferencia es cómo lo hacemos",
         items: [
           { label: "Por qué", title: "La personalización es nuestro valor", body: "Un negocio se diferencia por el precio, por ofrecer algo que nadie más tiene o por cómo presta su servicio. Nosotros apostamos por lo último: cada proyecto parte de tu negocio, tu público y tu forma de trabajar, no de una plantilla." },
           { label: "Qué hacemos", title: "Fusionamos tecnología y marketing", body: "Webs, aplicaciones, automatizaciones con IA, diseño, vídeo y campañas que trabajan juntos para que la comunicación de tu organización venda, informe y dé soporte de la mejor manera posible." },
-          { label: "Quién somos", title: "Retuerto Graphic Design", body: "Especialistas en marketing y tecnologías de la información en Santa Cruz de Tenerife. Hemos trabajado en sectores muy distintos, conocemos sus modelos de negocio y de monetización, y nos ponemos en los pies de tus clientes. Lo acompañamos con un diseño visual que entra por los ojos y un trato práctico y humano en cualquier canal, en español, inglés y alemán, para que tu mensaje llegue a quien quieres que te escuche." },
+          { label: "Quién somos", title: "Retuerto Graphic Design", body: "Especialistas en marketing y tecnologías de la información. Trabajamos desde Santa Cruz de Tenerife para clientes de todo el mundo, en español, inglés y alemán. Conocemos diferentes sectores, nos ponemos en los pies de tus clientes y valoramos cada propuesta contigo, con un diseño visual que entra por los ojos y un trato práctico y humano, para que tu mensaje llegue a quienes quieres que te escuchen." },
         ],
       },
       experience: {
@@ -113,8 +113,8 @@ export const es: ShopCopy = {
         intro:
           "La experiencia de vender, la de informarse, la de recibir soporte y la de comunicarse. Los entornos digitales son muchas veces una traslación de lo que hacemos en la vida real: cuanto más prácticos y humanos seamos, mejor conectaremos, sea cual sea el canal.",
         items: [
-          { title: "Conocemos tu sector", body: "Hemos trabajado en sectores muy distintos y entendemos sus modelos de negocio y de monetización. Partimos de cómo funciona y gana dinero tu organización, no de una idea genérica." },
-          { title: "Pensamos como tus clientes", body: "Nos ponemos en los pies de los clientes de nuestros clientes y de las personas que tratan con tu organización, para que tu mensaje llegue a quien quieres que te escuche." },
+          { title: "Conocemos diferentes sectores", body: "Y precisamente por eso somos comedidos: que una solución funcione en miles de negocios no significa que vaya a funcionar en el tuyo, porque tú lo haces a tu manera. Lo valoramos mano a mano contigo." },
+          { title: "Pensamos como tus clientes", body: "Nos ponemos en los pies de los clientes de nuestros clientes y de las personas que tratan con tu organización, para que tu mensaje llegue a quienes quieres que te escuchen." },
           { title: "Si no entra por los ojos, no conecta", body: "Acompañamos cada mensaje con un diseño gráfico y visual a la altura: atractivo, que sorprenda y que haga que la experiencia se recuerde." },
           { title: "Prácticos y humanos en cualquier canal", body: "Diseñamos cada interacción como si fuera cara a cara: clara, cercana y útil, ya sea en la web, en una app, por WhatsApp o por correo." },
         ],
@@ -128,7 +128,7 @@ export const es: ShopCopy = {
       customHeading: "Proyectos que adaptamos a tu actividad.",
       customNote: "Te preparamos una propuesta sin compromiso.",
       ctaTitle: "¿No encuentras lo que buscas?",
-      ctaBody: "Cuéntanos tu idea y quién quieres que te escuche: te ayudamos a definir la solución, el alcance y el presupuesto.",
+      ctaBody: "Cuéntanos tu idea y a quiénes quieres que te escuchen: te ayudamos a definir la solución, el alcance y el presupuesto.",
     },
     products: {
       slug: "productos",

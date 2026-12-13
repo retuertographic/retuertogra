@@ -5,7 +5,7 @@ export const ui: IndustriesUi = {
   eyebrow: "Lösungen nach Branche",
   title: "Branchen",
   intro:
-    "Jede Branche hat ihre eigenen Engpässe. Hier sehen Sie, Branche für Branche, was wir in Ihrem Unternehmen mit unseren Leistungen automatisieren, digitalisieren und verbessern können. Erlebnisse verbinden: Wir verstehen, wie jede Branche funktioniert und Geld verdient, und versetzen uns in die Lage Ihrer Kunden.",
+    "Jede Branche hat ihre eigenen Engpässe. Hier sehen Sie, Branche für Branche, was wir in Ihrem Unternehmen mit unseren Leistungen automatisieren, digitalisieren und verbessern können. Erlebnisse verbinden: Wir kennen verschiedene Branchen, aber jedes Unternehmen hat seine Besonderheiten – deshalb wägen wir alles gemeinsam mit Ihnen ab.",
   challengesTitle: "Typische Herausforderungen der Branche",
   helpTitle: "So helfen wir Ihnen",
   servicesTitle: "Empfohlene Leistungen",
@@ -13,7 +13,7 @@ export const ui: IndustriesUi = {
   viewSector: "Lösungen ansehen",
   viewService: "Leistung ansehen",
   homeTitle: "Lösungen für Ihre Branche",
-  homeIntro: "Wir haben in sehr unterschiedlichen Branchen gearbeitet und kennen ihre Geschäftsmodelle. Wählen Sie Ihre Branche und erfahren Sie, was wir für Ihr Unternehmen tun können.",
+  homeIntro: "Wir kennen verschiedene Branchen und Geschäftsmodelle. Wählen Sie Ihre Branche und erfahren Sie, was wir für Ihr Unternehmen tun können.",
   viewAll: "Alle Branchen ansehen",
   ctaTitle: "Ihre Branche ist nicht dabei?",
   ctaBody: "Wir arbeiten mit Unternehmen jeder Art. Erzählen Sie uns, wie Ihres funktioniert, und wir schlagen Ihnen vor, wo Sie am besten anfangen.",

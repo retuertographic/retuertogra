@@ -6,9 +6,9 @@ import type { Dictionary } from "./types";
 export const es: Dictionary = {
   meta: {
     title:
-      "Retuerto Graphic Design | Tecnología y marketing a medida en Tenerife",
+      "Retuerto Graphic Design | Tecnología y marketing a medida, desde Tenerife al mundo",
     description:
-      "Unimos tecnología y marketing en webs, apps, IA, diseño y campañas a medida que venden, informan y dan soporte, para que llegues a quien quieres que te escuche.",
+      "Unimos tecnología y marketing en webs, apps, IA, diseño y campañas a medida que venden, informan y dan soporte, para que llegues a quienes quieres que te escuchen.",
   },
   header: {
     switchTo: "Cambiar a",
@@ -18,7 +18,7 @@ export const es: Dictionary = {
   footer: {
     slogan: "Conectando experiencias",
     about:
-      "Conectamos la experiencia de vender, informar, dar soporte y comunicar con quien quieres que te escuche. Conocemos muchos sectores, pensamos como tus clientes y cuidamos lo visual: si no entra por los ojos, no conecta.",
+      "Conectamos la experiencia de vender, informar, dar soporte y comunicar con quienes quieres que te escuchen. Conocemos diferentes sectores, pensamos como tus clientes y cuidamos lo visual: si no entra por los ojos, no conecta.",
     shop: { label: "Tienda", href: shopHref("es") },
     information: "Información",
     infoLinks: legalFooterLinks("es"),

@@ -62,10 +62,8 @@ export function siteGraphJsonLd(locale: Locale) {
           opens: "09:00",
           closes: "15:00",
         },
-        areaServed: [
-          { "@type": "AdministrativeArea", name: "Canarias" },
-          { "@type": "Country", name: "España" },
-        ],
+        // Based in Tenerife, serving clients anywhere.
+        areaServed: "Worldwide",
         knowsLanguage: ["es", "en", "de"],
         contactPoint: [
           { "@type": "ContactPoint", contactType: "customer service", telephone: BUSINESS.phoneEs, email: BUSINESS.email, availableLanguage: ["es", "en", "de"], url: `https://wa.me/${BUSINESS.whatsapp}` },

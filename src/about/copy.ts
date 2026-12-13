@@ -1,7 +1,7 @@
 import type { Locale } from "@/i18n/config";
 
 // Copy for the "Quiénes somos" page. Axis of the whole site: your communication
-// reaches the people you want listening ("quien quieres que te escuche").
+// reaches the people you want listening ("quienes quieres que te escuchen").
 export type AboutCopy = {
   nav: string;
   metaTitle: string;
@@ -29,11 +29,11 @@ const es: AboutCopy = {
   nav: "Quiénes somos",
   metaTitle: "Quiénes somos",
   metaDescription:
-    "Retuerto Graphic Design: especialistas en marketing y tecnologías de la información en Tenerife. Personalizamos cada proyecto para que tu comunicación llegue a quien quieres que te escuche.",
+    "Retuerto Graphic Design: especialistas en marketing y tecnologías de la información. Desde Tenerife, para clientes de todo el mundo. Personalizamos cada proyecto para que tu comunicación llegue a quienes quieres que te escuchen.",
   eyebrow: "Conectando experiencias",
   title: "Quiénes somos",
   lead:
-    "Somos Retuerto Graphic Design, especialistas en marketing y tecnologías de la información (MKT&IT Specialists) en Santa Cruz de Tenerife. Ayudamos a cada organización a que su comunicación llegue a quien quiere que la escuche.",
+    "Somos Retuerto Graphic Design, especialistas en marketing y tecnologías de la información (MKT&IT Specialists). Tenemos el privilegio de trabajar desde Santa Cruz de Tenerife y damos servicio a clientes de todo el mundo, sin distinción. Ayudamos a cada organización a que su comunicación llegue a quienes quiere que la escuchen.",
   imageAlt: "Persona usando aplicaciones en un teléfono móvil",
   why: {
     eyebrow: "Por qué",
@@ -67,17 +67,21 @@ const es: AboutCopy = {
   },
   how: {
     eyebrow: "Cómo lo hacemos",
-    title: "Nos ponemos delante de quien quieres que te escuche",
+    title: "Nos ponemos delante de quienes quieres que te escuchen",
     intro:
       "Los entornos digitales son muchas veces una traslación de lo que hacemos en la vida real. Cuanto más prácticos y humanos seamos, mejor será la comunicación, sea cual sea el canal.",
     items: [
       {
-        title: "Conocemos muchos modelos de negocio",
-        body: "Hemos trabajado en sectores muy distintos. Entendemos cómo funciona y cómo monetiza cada uno, y partimos de ahí para proponerte soluciones con sentido.",
+        title: "Conocemos diferentes sectores",
+        body: "Y precisamente por eso somos comedidos. Que una solución esté probada en miles de negocios no quiere decir que vaya a funcionar en el tuyo: tú haces tu negocio a tu manera y con tus particularidades.",
+      },
+      {
+        title: "Proponemos con medida, mano a mano contigo",
+        body: "Aunque existan tecnologías o soluciones que podrían funcionar, lo valoramos contigo y no proponemos nada que acabe siendo un problema de recursos humanos o de experiencia de usuario para tu equipo y, a través de él, para tus clientes.",
       },
       {
         title: "Pensamos como tus clientes",
-        body: "Nos ponemos en los pies de los clientes de nuestros clientes y de todas las personas que tratan con tu organización, para que tu mensaje llegue a quien quieres que te escuche.",
+        body: "Nos ponemos en los pies de los clientes de nuestros clientes y de todas las personas que tratan con tu organización, para que tu mensaje llegue a quienes quieres que te escuchen.",
       },
       {
         title: "Si no entra por los ojos, no conecta",
@@ -91,13 +95,13 @@ const es: AboutCopy = {
   },
   slogan: {
     title: "Conectando experiencias",
-    body: "Si en algo somos buenos es en conectar experiencias, para que tu público se sienta identificado y tu comunicación llegue a quien quieres que te escuche.",
+    body: "Si en algo somos buenos es en conectar experiencias, para que tu público se sienta identificado y tu comunicación llegue a quienes quieres que te escuchen.",
   },
   facts: [
-    { label: "Dónde estamos", value: "Santa Cruz de Tenerife" },
+    { label: "Desde", value: "Santa Cruz de Tenerife" },
+    { label: "Para", value: "Clientes de todo el mundo" },
     { label: "Idiomas", value: "Español · English · Deutsch" },
     { label: "Especialidad", value: "MKT&IT Specialists" },
-    { label: "Horario", value: "L–V, 9:00–15:00" },
   ],
   links: { industries: "Sectores en los que trabajamos", cases: "Casos de éxito" },
   homeCardLink: "Conoce quiénes somos",
@@ -107,11 +111,11 @@ const en: AboutCopy = {
   nav: "About us",
   metaTitle: "About us",
   metaDescription:
-    "Retuerto Graphic Design: marketing and information technology specialists in Tenerife. We tailor every project so your communication reaches the people you want listening.",
+    "Retuerto Graphic Design: marketing and information technology specialists. From Tenerife, for clients all over the world. We tailor every project so your communication reaches the people you want listening.",
   eyebrow: "Connecting experiences",
   title: "About us",
   lead:
-    "We are Retuerto Graphic Design, marketing and information technology specialists (MKT&IT Specialists) in Santa Cruz de Tenerife. We help every organisation make sure its communication reaches the people it wants listening.",
+    "We are Retuerto Graphic Design, marketing and information technology specialists (MKT&IT Specialists). We have the privilege of working from Santa Cruz de Tenerife and serve clients all over the world, without distinction. We help every organisation make sure its communication reaches the people it wants listening.",
   imageAlt: "Person using apps on a mobile phone",
   why: {
     eyebrow: "Why",
@@ -149,8 +153,12 @@ const en: AboutCopy = {
       "Digital environments are often a translation of what we do in real life. The more practical and human we are, the better the communication, whatever the channel.",
     items: [
       {
-        title: "We know many business models",
-        body: "We've worked across very different sectors. We understand how each one works and makes money, and we start from there to propose solutions that make sense.",
+        title: "We know different sectors",
+        body: "And that's exactly why we stay measured. A solution proven in thousands of businesses won't necessarily work in yours: you run your business your own way, with your own particularities.",
+      },
+      {
+        title: "Measured proposals, hand in hand with you",
+        body: "Even when there are technologies or solutions that could work, we weigh them up with you and never propose anything that ends up as a staffing or user-experience problem for your team and, through them, for your customers.",
       },
       {
         title: "We think like your customers",
@@ -171,10 +179,10 @@ const en: AboutCopy = {
     body: "If there's one thing we're good at, it's connecting experiences, so your audience identifies with you and your communication reaches the people you want listening.",
   },
   facts: [
-    { label: "Where we are", value: "Santa Cruz de Tenerife" },
+    { label: "From", value: "Santa Cruz de Tenerife" },
+    { label: "For", value: "Clients all over the world" },
     { label: "Languages", value: "Español · English · Deutsch" },
     { label: "Expertise", value: "MKT&IT Specialists" },
-    { label: "Office hours", value: "Mon–Fri, 9:00–15:00" },
   ],
   links: { industries: "Sectors we work in", cases: "Success stories" },
   homeCardLink: "Get to know us",
@@ -184,11 +192,11 @@ const de: AboutCopy = {
   nav: "Über uns",
   metaTitle: "Über uns",
   metaDescription:
-    "Retuerto Graphic Design: Spezialisten für Marketing und Informationstechnologie auf Teneriffa. Wir gestalten jedes Projekt individuell, damit Ihre Kommunikation die Menschen erreicht, von denen Sie gehört werden möchten.",
+    "Retuerto Graphic Design: Spezialisten für Marketing und Informationstechnologie. Von Teneriffa aus für Kunden auf der ganzen Welt. Wir gestalten jedes Projekt individuell, damit Ihre Kommunikation die Menschen erreicht, von denen Sie gehört werden möchten.",
   eyebrow: "Erlebnisse verbinden",
   title: "Über uns",
   lead:
-    "Wir sind Retuerto Graphic Design, Spezialisten für Marketing und Informationstechnologie (MKT&IT Specialists) in Santa Cruz de Teneriffa. Wir sorgen dafür, dass die Kommunikation jedes Unternehmens die Menschen erreicht, von denen es gehört werden möchte.",
+    "Wir sind Retuerto Graphic Design, Spezialisten für Marketing und Informationstechnologie (MKT&IT Specialists). Wir haben das Privileg, von Santa Cruz de Teneriffa aus zu arbeiten, und betreuen Kunden auf der ganzen Welt, ohne Unterschied. Wir sorgen dafür, dass die Kommunikation jedes Unternehmens die Menschen erreicht, von denen es gehört werden möchte.",
   imageAlt: "Person, die Apps auf einem Smartphone nutzt",
   why: {
     eyebrow: "Warum",
@@ -226,8 +234,12 @@ const de: AboutCopy = {
       "Digitale Umgebungen sind oft eine Übertragung dessen, was wir im echten Leben tun. Je praktischer und menschlicher wir sind, desto besser die Kommunikation – unabhängig vom Kanal.",
     items: [
       {
-        title: "Wir kennen viele Geschäftsmodelle",
-        body: "Wir haben in sehr unterschiedlichen Branchen gearbeitet. Wir verstehen, wie jede funktioniert und Geld verdient, und entwickeln daraus sinnvolle Lösungen.",
+        title: "Wir kennen verschiedene Branchen",
+        body: "Und gerade deshalb bleiben wir maßvoll. Dass eine Lösung in Tausenden von Unternehmen erprobt ist, heißt nicht, dass sie in Ihrem funktioniert: Sie führen Ihr Unternehmen auf Ihre Weise und mit Ihren Besonderheiten.",
+      },
+      {
+        title: "Maßvolle Vorschläge, gemeinsam mit Ihnen",
+        body: "Auch wenn es Technologien oder Lösungen gibt, die funktionieren könnten, wägen wir sie mit Ihnen ab und schlagen nichts vor, was zu einem Personal- oder Nutzererlebnis-Problem für Ihr Team und damit für Ihre Kunden wird.",
       },
       {
         title: "Wir denken wie Ihre Kunden",
@@ -248,10 +260,10 @@ const de: AboutCopy = {
     body: "Wenn wir in etwas gut sind, dann darin, Erlebnisse zu verbinden – damit sich Ihr Publikum wiedererkennt und Ihre Kommunikation die Menschen erreicht, von denen Sie gehört werden möchten.",
   },
   facts: [
-    { label: "Standort", value: "Santa Cruz de Teneriffa" },
+    { label: "Von", value: "Santa Cruz de Teneriffa" },
+    { label: "Für", value: "Kunden auf der ganzen Welt" },
     { label: "Sprachen", value: "Español · English · Deutsch" },
     { label: "Fachgebiet", value: "MKT&IT Specialists" },
-    { label: "Bürozeiten", value: "Mo–Fr, 9:00–15:00" },
   ],
   links: { industries: "Branchen, in denen wir arbeiten", cases: "Erfolgsgeschichten" },
   homeCardLink: "Mehr über uns",
