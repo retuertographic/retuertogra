@@ -1,8 +1,7 @@
 import type { Locale } from "@/i18n/config";
 
-// Copy for the contact form and the meeting booking pop-up. Both send the
-// request as a pre-filled WhatsApp message (email sending is not set up yet:
-// see CONTACT_EMAIL_ENDPOINT in config/site.ts).
+// Copy for the contact form and the quote and booking pop-ups. All of them send
+// the request only as a pre-filled WhatsApp message.
 
 export type FieldsCopy = {
   name: string;
@@ -15,7 +14,6 @@ export type FieldsCopy = {
   invalidEmail: string;
   invalidPhone: string;
   sendWhatsapp: string;
-  sendEmail: string;
   sent: string;
 };
 
@@ -64,7 +62,6 @@ const copy: Record<Locale, ContactCopy> = {
       invalidEmail: "Revisa el email.",
       invalidPhone: "Revisa el teléfono.",
       sendWhatsapp: "Enviar por WhatsApp",
-      sendEmail: "Enviar por email",
       sent: "Se ha abierto WhatsApp con tu mensaje. Pulsa enviar en WhatsApp para completarlo.",
     },
     booking: {
@@ -108,7 +105,6 @@ const copy: Record<Locale, ContactCopy> = {
       invalidEmail: "Please check the email.",
       invalidPhone: "Please check the phone number.",
       sendWhatsapp: "Send via WhatsApp",
-      sendEmail: "Send by email",
       sent: "WhatsApp has opened with your message. Tap send in WhatsApp to complete it.",
     },
     booking: {
@@ -152,7 +148,6 @@ const copy: Record<Locale, ContactCopy> = {
       invalidEmail: "Bitte prüfen Sie die E-Mail-Adresse.",
       invalidPhone: "Bitte prüfen Sie die Telefonnummer.",
       sendWhatsapp: "Per WhatsApp senden",
-      sendEmail: "Per E-Mail senden",
       sent: "WhatsApp wurde mit Ihrer Nachricht geöffnet. Tippen Sie in WhatsApp auf Senden, um sie abzuschließen.",
     },
     booking: {

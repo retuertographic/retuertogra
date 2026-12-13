@@ -1,5 +1,3 @@
-import type { Locale } from "@/i18n/config";
-
 // Central, locale-independent configuration. Copy lives in src/i18n and src/shop/i18n.
 
 /** The current WordPress site (legacy pages still linked from the new site). */
@@ -58,28 +56,12 @@ export const wooProductUrl = (slug: string) => `${WOO_ORIGIN}/product/${slug}/`;
 export const wooShopUrl = `${WOO_ORIGIN}/shop/`;
 
 /**
- * CRM forms (crmapi.retuertographicdesign.com/form/<id>), one per locale.
- * `null` shows the email/WhatsApp fallback until the form exists in the CRM.
+ * Live chat widget ("Contact us" button) loaded on every page by
+ * components/layout/live-chat.tsx. Off: every contact goes through WhatsApp.
+ * To turn the CRM widget back on, set it to
+ * "https://crmapi.retuertographicdesign.com/widget/d5825ee3-c6e5-3a52-a228-7b2123cdc7ea".
  */
-export const CRM_ORIGIN = "https://crmapi.retuertographicdesign.com";
-export const crmFormIds: Record<Locale, string | null> = {
-  en: null,
-  es: null,
-  de: null,
-};
-
-/**
- * CRM live chat widget ("Contact us" button), loaded on every page by
- * components/layout/live-chat.tsx. `null` disables it.
- */
-export const LIVE_CHAT_WIDGET_URL: string | null = `${CRM_ORIGIN}/widget/d5825ee3-c6e5-3a52-a228-7b2123cdc7ea`;
-
-/**
- * Email sending for the contact and booking forms. `null` (for now): the forms
- * only offer "Send via WhatsApp". Set an endpoint that accepts a JSON POST to
- * show the "Send by email" button as well.
- */
-export const CONTACT_EMAIL_ENDPOINT: string | null = null;
+export const LIVE_CHAT_WIDGET_URL: string | null = null;
 
 /** Meeting booking page (Calendly, CRM calendar…). `null` falls back to the contact page. */
 export const BOOKING_URL: string | null = null;

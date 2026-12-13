@@ -43,7 +43,6 @@ export const en: ShopCopy = {
     form: {
       title: "Request your quote",
       intro: "Tell us what you need and we'll get back to you within 24 working hours.",
-      iframeTitle: "Contact form",
       fallback: "Write to us and we'll prepare a tailored proposal:",
       email: "Email",
       whatsapp: "WhatsApp",

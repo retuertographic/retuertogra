@@ -8,7 +8,7 @@ import { shopRouteHref } from "@/shop/routes";
 import type { CategoryId, ProductId } from "@/shop/types";
 import { Breadcrumbs, type Crumb } from "./breadcrumbs";
 import { categoryCardData, productCardData } from "./card-data";
-import { CrmForm } from "./crm-form";
+import { ContactForm } from "@/components/contact/contact-form";
 import { JsonLd } from "./json-ld";
 import { meetingHref, quoteHref, whatsappHref } from "./links";
 import { ProductActions } from "./product-actions";
@@ -66,7 +66,7 @@ function FormSection({ locale, whatsappText }: { locale: Locale; whatsappText: s
         <h2 className={text.h2}>{ui.form.title}</h2>
         <p className={cn(text.body, "mt-3")}>{ui.form.intro}</p>
         <div className="mt-8">
-          <CrmForm locale={locale} ui={ui} whatsappText={whatsappText} />
+          <ContactForm locale={locale} intro={whatsappText} />
         </div>
       </Container>
     </section>
@@ -305,7 +305,7 @@ export function ContactPage({ locale }: { locale: Locale }) {
           <h2 className={text.h2}>{ui.form.title}</h2>
           <p className={cn(text.body, "mt-3")}>{ui.form.intro}</p>
           <div className="mt-8">
-            <CrmForm locale={locale} ui={ui} whatsappText={ui.whatsappMessage} />
+            <ContactForm locale={locale} intro={ui.whatsappMessage} />
           </div>
         </Container>
       </section>

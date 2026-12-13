@@ -5,7 +5,7 @@ import { useEffect, useRef, useState } from "react";
 import type { Locale } from "@/i18n/config";
 import { contactCopy } from "@/contact/copy";
 import type { ShopUi } from "@/shop/types";
-import { CrmForm } from "@/components/shop/crm-form";
+import { ContactForm } from "./contact-form";
 
 // "Request a quote" pop-up. Every quote link (data-quote, or the contact page's
 // #form anchor that quoteHref() builds, except booking links) opens it instead of navigating; without
@@ -69,7 +69,7 @@ export function QuoteDialog({ locale, ui, whatsappText }: { locale: Locale; ui: 
           </button>
         </div>
         <div className="overflow-y-auto px-5 pb-6 pt-5 min-[640px]:px-7">
-          <CrmForm locale={locale} ui={ui} whatsappText={whatsappText} idPrefix="quote" />
+          <ContactForm locale={locale} intro={whatsappText} idPrefix="quote" />
         </div>
       </div>
     </div>

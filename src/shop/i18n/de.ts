@@ -44,7 +44,6 @@ export const de: ShopCopy = {
     form: {
       title: "Angebot anfordern",
       intro: "Erzählen Sie uns, was Sie brauchen – wir melden uns innerhalb von 24 Arbeitsstunden.",
-      iframeTitle: "Kontaktformular",
       fallback: "Schreiben Sie uns und wir erstellen Ihnen ein individuelles Angebot:",
       email: "E-Mail",
       whatsapp: "WhatsApp",

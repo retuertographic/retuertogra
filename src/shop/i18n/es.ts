@@ -43,7 +43,6 @@ export const es: ShopCopy = {
     form: {
       title: "Solicita tu presupuesto",
       intro: "Cuéntanos qué necesitas y te respondemos en menos de 24 horas laborables.",
-      iframeTitle: "Formulario de contacto",
       fallback: "Escríbenos y te preparamos una propuesta a medida:",
       email: "Correo electrónico",
       whatsapp: "WhatsApp",

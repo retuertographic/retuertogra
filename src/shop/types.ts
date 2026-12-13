@@ -144,7 +144,6 @@ export type ShopUi = {
   form: {
     title: string;
     intro: string;
-    iframeTitle: string;
     fallback: string;
     email: string;
     whatsapp: string;

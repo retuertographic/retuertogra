@@ -32,8 +32,9 @@ primer segmento de la URL (`es`, `tienda`, `laden`…) decide idioma y área seg
   y sus textos en los tres archivos de `src/shop/i18n/`. `npm run typecheck` avisa si falta alguno.
 - **Enlazar la compra con WooCommerce:** en el producto de `catalog.ts`, añade
   `woo: [{ slug: "<slug-del-producto-en-woocommerce>", amount: 99 }]`. Aparece el botón «Comprar ahora».
-- **Activar el formulario del CRM:** pon el id de cada formulario en `crmFormIds` (`src/config/site.ts`).
-  Mientras sea `null`, se muestran email, WhatsApp y teléfono.
+- **Formularios:** contacto, presupuesto (pop-up) y reserva de reunión (pop-up) envían la solicitud
+  solo por WhatsApp, con el mensaje ya redactado (`src/components/contact/`). No hay CRM ni envío por
+  email; el chat del CRM está desactivado (`LIVE_CHAT_WIDGET_URL = null` en `src/config/site.ts`).
 - **Añadir un idioma:** añádelo en `src/i18n/config.ts` (con sus segmentos de URL) y crea su diccionario en
   `src/i18n/dictionaries/` y sus textos en `src/shop/i18n/`. TypeScript señala todo lo que falta.
 

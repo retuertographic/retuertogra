@@ -1,10 +1,9 @@
 "use client";
 
-import { ChevronDown, Mail } from "lucide-react";
+import { ChevronDown } from "lucide-react";
 import { useEffect, useMemo, useState } from "react";
 import type { Locale } from "@/i18n/config";
 import { defaultCountry, dialCodes, flag, pinnedCountries } from "@/contact/dial-codes";
-import { CONTACT_EMAIL_ENDPOINT } from "@/config/site";
 import type { ContactData, FieldsCopy } from "@/contact/copy";
 import { cn } from "@/lib/utils";
 import { btn, WhatsAppIcon } from "@/components/shop/ui";
@@ -26,9 +25,9 @@ function validate(d: ContactData, t: FieldsCopy): Errors {
 }
 
 /**
- * Name, phone, email and message, then "Send via WhatsApp" (and "Send by email"
- * once CONTACT_EMAIL_ENDPOINT is configured). Shared by the contact form and
- * the booking pop-up.
+ * Name, phone (with country code), email and message, then "Send via WhatsApp":
+ * the only way the site sends requests. Shared by the contact form, the quote
+ * pop-up and the booking pop-up.
  */
 export function ContactFields({
   locale,
@@ -116,18 +115,10 @@ export function ContactFields({
         />
         {errors.message && <p id={`${idPrefix}-message-error`} className="mt-1 font-figtree text-[13px] text-[#d64545]">{errors.message}</p>}
       </div>
-      <div className="flex flex-col gap-3 min-[480px]:flex-row">
-        <button type="submit" className={cn(btn.primary, "w-full min-[480px]:w-auto")}>
-          <WhatsAppIcon className="size-5" />
-          {copy.sendWhatsapp}
-        </button>
-        {CONTACT_EMAIL_ENDPOINT && (
-          <button type="button" className={cn(btn.secondary, "w-full min-[480px]:w-auto")}>
-            <Mail className="size-[18px]" strokeWidth={1.8} aria-hidden="true" />
-            {copy.sendEmail}
-          </button>
-        )}
-      </div>
+      <button type="submit" className={cn(btn.primary, "w-full min-[480px]:w-auto")}>
+        <WhatsAppIcon className="size-5" />
+        {copy.sendWhatsapp}
+      </button>
       {sent && <p role="status" className="rounded-[14px] bg-brand-soft px-4 py-3 font-figtree text-sm text-brand-dark">{copy.sent}</p>}
     </form>
   );
