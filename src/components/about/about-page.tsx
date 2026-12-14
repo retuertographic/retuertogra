@@ -79,7 +79,7 @@ export function AboutPage({ locale }: { locale: Locale }) {
                 )}
               >
                 <div className="flex items-center justify-between">
-                  <span aria-hidden="true" className={cn("font-poppins text-[32px] font-bold leading-none", o.ours ? "text-white/40" : "text-line")}>{o.label}</span>
+                  <span aria-hidden="true" data-n={o.label} className={cn("font-poppins text-[32px] font-bold leading-none before:content-[attr(data-n)]", o.ours ? "text-white/40" : "text-line")} />
                   {o.ours && (
                     <span className="inline-flex items-center gap-1 rounded-full bg-white px-3 py-1 font-figtree text-xs font-bold uppercase tracking-[0.08em] text-brand-dark">
                       <Check className="size-3.5" strokeWidth={2.5} aria-hidden="true" />
@@ -131,7 +131,7 @@ export function AboutPage({ locale }: { locale: Locale }) {
           <ol className="divide-y divide-line border-y border-line">
             {t.how.items.map((item, i) => (
               <li key={item.title} className="grid grid-cols-[48px_1fr] gap-4 py-6 min-[1025px]:grid-cols-[64px_1fr] min-[1025px]:py-8">
-                <span aria-hidden="true" className="font-poppins text-[28px] font-bold leading-none text-brand min-[1025px]:text-[36px]">{String(i + 1).padStart(2, "0")}</span>
+                <span aria-hidden="true" data-n={String(i + 1).padStart(2, "0")} className="font-poppins text-[28px] font-bold leading-none text-brand before:content-[attr(data-n)] min-[1025px]:text-[36px]" />
                 <div>
                   <h3 className={text.h3}>{item.title}</h3>
                   <p className={cn(text.small, "mt-2")}>{item.body}</p>
