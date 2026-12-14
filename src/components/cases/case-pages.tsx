@@ -53,7 +53,8 @@ export const caseMetadata = (locale: Locale, id: string) => {
 };
 
 /** Case cards (index, home teaser, sector pages). */
-export function CaseCards({ locale, ids }: { locale: Locale; ids?: string[] }) {
+/** `heading`: h2 when the cards sit straight under the page h1 (cases index), h3 under a section h2. */
+export function CaseCards({ locale, ids, heading: Heading = "h3" }: { locale: Locale; ids?: string[]; heading?: "h2" | "h3" }) {
   const { ui, cases: copy } = casesCopy[locale];
   const list = ids ? cases.filter((c) => ids.includes(c.id)) : cases;
   return (
@@ -67,9 +68,9 @@ export function CaseCards({ locale, ids }: { locale: Locale; ids?: string[] }) {
             </div>
             <div className="flex flex-1 flex-col p-5 min-[1025px]:p-6">
               <p className="font-figtree text-xs font-bold uppercase tracking-[0.12em] text-brand-dark">{c.client} · {c.sector}</p>
-              <h3 className={cn(text.h3, "mt-2")}>
+              <Heading className={cn(text.h3, "mt-2")}>
                 <a href={casesHref(locale, cs.id)} className="after:absolute after:inset-0 hover:text-brand-dark">{c.title}</a>
-              </h3>
+              </Heading>
               <p className="mt-2 line-clamp-3 font-figtree text-[15px] leading-[1.55] text-muted">{c.summary}</p>
               {c.metrics?.[0] && (
                 <p className="mt-4 border-t border-line pt-4 font-figtree text-sm text-muted">
@@ -129,7 +130,7 @@ export function CasesIndexPage({ locale }: { locale: Locale }) {
       </section>
       <section className="py-10 min-[1025px]:py-16">
         <Container>
-          <CaseCards locale={locale} />
+          <CaseCards locale={locale} heading="h2" />
         </Container>
       </section>
       <ShopCta locale={locale} />
