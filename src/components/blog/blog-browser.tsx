@@ -38,11 +38,11 @@ export function BlogBrowser({ posts, labels }: { posts: PostCardData[]; labels: 
       <div className="mt-8 min-[1025px]:mt-10" aria-live="polite">
         {featured ? (
           <>
-            <PostCard data={featured} featured priority />
+            <PostCard data={featured} featured priority heading="h2" />
             {rest.length > 0 && (
               <div className="mt-4 grid gap-4 min-[640px]:grid-cols-2 min-[1025px]:mt-6 min-[1025px]:grid-cols-3 min-[1025px]:gap-6">
                 {rest.slice(0, shown).map((p) => (
-                  <PostCard key={p.id} data={p} />
+                  <PostCard key={p.id} data={p} heading="h2" />
                 ))}
               </div>
             )}

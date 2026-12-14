@@ -4,8 +4,11 @@ import { cn } from "@/lib/utils";
 import { card, Icon, text } from "@/components/shop/ui";
 import type { PostCardData } from "./card-data";
 
-/** Article card. `featured` = wide card (image beside the text on desktop). */
-export function PostCard({ data, featured, priority }: { data: PostCardData; featured?: boolean; priority?: boolean }) {
+/**
+ * Article card. `featured` = wide card (image beside the text on desktop).
+ * `heading` = level of the title: h2 straight under the page h1 (blog index), h3 under a section h2.
+ */
+export function PostCard({ data, featured, priority, heading: Heading = "h3" }: { data: PostCardData; featured?: boolean; priority?: boolean; heading?: "h2" | "h3" }) {
   return (
     <article className={cn(card, "group relative flex flex-col overflow-hidden", featured && "min-[1025px]:grid min-[1025px]:grid-cols-[1.15fr_1fr]")}>
       <div className={cn("relative aspect-[16/9] overflow-hidden", featured && "min-[1025px]:aspect-auto min-[1025px]:min-h-[340px]")}>
@@ -28,11 +31,11 @@ export function PostCard({ data, featured, priority }: { data: PostCardData; fea
       </div>
       <div className={cn("flex flex-1 flex-col p-5 min-[1025px]:p-6", featured && "min-[1025px]:justify-center min-[1025px]:p-10")}>
         <p className="font-figtree text-xs font-bold uppercase tracking-[0.12em] text-brand-dark">{data.categoryLabel}</p>
-        <h3 className={cn(featured ? "font-poppins text-[22px] font-bold leading-[1.2] text-ink min-[1025px]:text-[30px]" : text.h3, "mt-2")}>
+        <Heading className={cn(featured ? "font-poppins text-[22px] font-bold leading-[1.2] text-ink min-[1025px]:text-[30px]" : text.h3, "mt-2")}>
           <a href={data.href} className="after:absolute after:inset-0 hover:text-brand-dark">
             {data.title}
           </a>
-        </h3>
+        </Heading>
         <p className={cn("mt-2 font-figtree text-[15px] leading-[1.55] text-muted", featured ? "min-[1025px]:text-[17px]" : "line-clamp-3")}>{data.description}</p>
         <div className="mt-auto pt-5">
           <div className="flex items-center justify-between gap-3 border-t border-line pt-4">
