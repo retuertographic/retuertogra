@@ -1,27 +1,25 @@
-import { Figtree, Inter, Poppins, Roboto } from "next/font/google";
+import localFont from "next/font/local";
 
-const poppins = Poppins({
+// Self-hosted fonts (latin subset from Google Fonts, SIL Open Font License):
+// the build never downloads anything, so it can't fail on a network hiccup.
+// Files live in src/fonts/.
+
+const poppins = localFont({
   variable: "--font-poppins",
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
+  display: "swap",
+  src: [
+    { path: "../../fonts/poppins-latin-400.woff2", weight: "400", style: "normal" },
+    { path: "../../fonts/poppins-latin-500.woff2", weight: "500", style: "normal" },
+    { path: "../../fonts/poppins-latin-600.woff2", weight: "600", style: "normal" },
+    { path: "../../fonts/poppins-latin-700.woff2", weight: "700", style: "normal" },
+  ],
 });
 
-const figtree = Figtree({
+const figtree = localFont({
   variable: "--font-figtree",
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
+  display: "swap",
+  src: "../../fonts/figtree-latin-variable.woff2",
+  weight: "400 700",
 });
 
-const roboto = Roboto({
-  variable: "--font-roboto",
-  subsets: ["latin"],
-  weight: ["500"],
-});
-
-const inter = Inter({
-  variable: "--font-inter",
-  subsets: ["latin"],
-  weight: ["400"],
-});
-
-export const fontVariables = `${poppins.variable} ${figtree.variable} ${roboto.variable} ${inter.variable}`;
+export const fontVariables = `${poppins.variable} ${figtree.variable}`;
