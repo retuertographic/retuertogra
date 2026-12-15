@@ -363,71 +363,71 @@ export const imageAlts: Record<string, Record<Locale, string>> = {
 
   // Industries
   "stock/industries/advisory.webp": {
-    es: "Mujer de pelo rizado archiva documentos en una caja junto a estanterías con carpetas",
-    en: "Curly-haired woman filing documents in a box beside shelves with folders",
-    de: "Frau mit Locken legt Dokumente in einer Box ab, daneben Regale mit Ordnern",
+    es: "Asesor revisa un documento con una clienta en una reunión",
+    en: "Adviser reviewing a document with a client in a meeting",
+    de: "Berater geht in einem Termin mit einer Kundin ein Dokument durch",
   },
   "stock/industries/agriculture.webp": {
-    es: "Carretera recta entre matorrales que avanza hacia montañas rojizas de origen volcánico",
-    en: "Straight road through scrubland leading towards reddish volcanic mountains",
-    de: "Gerade Straße durch Buschland, die auf rötliche Vulkanberge zuführt",
+    es: "Agricultor con tableta revisa el cultivo de lechugas en un invernadero",
+    en: "Farmer with a tablet checking a lettuce crop in a greenhouse",
+    de: "Landwirt mit Tablet prüft eine Salatkultur im Gewächshaus",
   },
   "stock/industries/associations.webp": {
-    es: "Dos hombres mayores conversan con sus móviles en un banco de un parque arbolado",
-    en: "Two older men chatting with their phones on a bench in a leafy park",
-    de: "Zwei ältere Männer unterhalten sich mit ihren Handys auf einer Bank im Park",
+    es: "Grupo de vecinos conversa sentado alrededor de una mesa al aire libre",
+    en: "Group of neighbours chatting around an outdoor table",
+    de: "Gruppe von Nachbarn unterhält sich an einem Tisch im Freien",
   },
   "stock/industries/graphic-arts.webp": {
-    es: "Equipo de diseño celebra en el estudio mientras una compañera revisa muestras de color",
-    en: "Design team celebrating in the studio while a colleague reviews colour samples",
-    de: "Designteam freut sich im Studio, während eine Kollegin Farbmuster prüft",
+    es: "Impresor sonriente prepara la tinta junto a una máquina offset",
+    en: "Smiling printer preparing ink beside an offset press",
+    de: "Lächelnder Drucker bereitet an einer Offsetmaschine die Farbe vor",
   },
   "stock/industries/health.webp": {
-    es: "Recepcionista con uniforme sanitario sonríe al teléfono en el mostrador de una clínica",
-    en: "Receptionist in medical scrubs smiling on the phone at a clinic reception desk",
-    de: "Rezeptionistin in medizinischer Kleidung lächelt am Telefon am Empfang einer Praxis",
+    es: "Fisioterapeuta trata a una paciente en la camilla de una clínica",
+    en: "Physiotherapist treating a patient on a clinic couch",
+    de: "Physiotherapeut behandelt eine Patientin auf der Liege einer Praxis",
   },
   "stock/industries/hospitality.webp": {
-    es: "Camarero sonriente marca un pedido en la pantalla táctil de la caja de un bar",
-    en: "Smiling waiter entering an order on the touchscreen till of a bar",
-    de: "Lächelnder Kellner gibt an der Touchscreen-Kasse einer Bar eine Bestellung ein",
+    es: "Camarero recomienda platos de la carta a un grupo de clientes en una cafetería",
+    en: "Waiter recommending dishes from the menu to a group of guests in a café",
+    de: "Kellner empfiehlt einer Gästegruppe im Café Gerichte von der Karte",
   },
   "stock/industries/industry-logistics.webp": {
-    es: "Dos empleados de almacén con portátil y tableta entre estanterías con cajas",
-    en: "Two warehouse workers with a laptop and a tablet among shelves of boxes",
-    de: "Zwei Lagermitarbeiter mit Laptop und Tablet zwischen Regalen voller Kartons",
+    es: "Operario con chaleco reflectante maneja una carretilla elevadora en un almacén",
+    en: "Worker in a hi-vis vest driving a forklift in a warehouse",
+    de: "Arbeiter in Warnweste fährt einen Gabelstapler in einem Lager",
   },
   "stock/industries/insurance.webp": {
-    es: "Mujer firma un formulario en un portapapeles sobre el mostrador de una oficina",
-    en: "Woman completing a form on a clipboard at an office counter",
-    de: "Frau füllt an einem Bürotresen ein Formular auf einem Klemmbrett aus",
+    es: "Pareja escucha a un agente de seguros durante una reunión",
+    en: "Couple listening to an insurance agent during a meeting",
+    de: "Paar hört einem Versicherungsberater bei einem Termin zu",
   },
   "stock/industries/public-sector.webp": {
-    es: "Operarios municipales con chaleco reflectante reparan la calzada rodeados de conos",
-    en: "Municipal workers in hi-vis vests repairing the road surrounded by traffic cones",
-    de: "Städtische Arbeiter in Warnwesten reparieren die Fahrbahn, umgeben von Leitkegeln",
+    es: "Pareja de mayores sonríe mientras una empleada les atiende en un mostrador",
+    en: "Older couple smiling while a clerk serves them at a desk",
+    de: "Älteres Paar lächelt, während eine Mitarbeiterin es an einem Schalter bedient",
   },
   "stock/industries/retail.webp": {
-    es: "Dependienta con vestido rojo consulta un portátil en una tienda de cerámica artesanal",
-    en: "Shop assistant in a red dress using a laptop in a handmade ceramics shop",
-    de: "Verkäuferin im roten Kleid arbeitet in einem Laden für Handwerkskeramik am Laptop",
+    es: "Dependienta atiende a un cliente en una tienda de alimentación ecológica",
+    en: "Shop assistant serving a customer in an organic food shop",
+    de: "Verkäuferin bedient einen Kunden in einem Bioladen",
   },
   "stock/industries/tourism.webp": {
-    es: "Pareja de excursionistas mayores sonríe ante un móvil entre pinos y piedras volcánicas",
-    en: "Older hiking couple smiling over a phone among pine trees and volcanic rocks",
-    de: "Älteres Wanderpaar lächelt über ein Handy zwischen Kiefern und Vulkangestein",
+    es: "Turistas con maletas hacen el registro en la recepción de un hotel",
+    en: "Tourists with suitcases checking in at a hotel reception desk",
+    de: "Touristen mit Koffern checken an der Hotelrezeption ein",
   },
   "stock/industries/workshops.webp": {
-    es: "Mecánico con gafas de protección anota en un portapapeles bajo un coche elevado",
-    en: "Mechanic in safety glasses writing on a clipboard beneath a raised car",
-    de: "Mechaniker mit Schutzbrille notiert etwas auf einem Klemmbrett unter einem angehobenen Auto",
+    es: "Mecánico sonriente habla con una clienta junto a un coche con el capó abierto",
+    en: "Smiling mechanic talking to a customer beside a car with its bonnet open",
+    de: "Lächelnder Mechaniker spricht neben einem Auto mit offener Motorhaube mit einer Kundin",
   },
 
   // Products
   "stock/products/ad-campaigns.webp": {
-    es: "Rótulo «El Capricho de Costa del Silencio» en letras blancas sobre un jamón que se corta",
-    en: "White lettering reading “El Capricho de Costa del Silencio” over a ham being sliced",
-    de: "Weißer Schriftzug „El Capricho de Costa del Silencio“ über einem Schinken, der aufgeschnitten wird",
+    es: "Profesional sonriente revisa gráficos de resultados en el monitor de su oficina",
+    en: "Smiling professional reviewing results charts on her office monitor",
+    de: "Lächelnde Fachkraft prüft Ergebnisdiagramme auf dem Bildschirm im Büro",
   },
   "stock/products/bodyshop-app.webp": {
     es: "Mecánico con gafas de protección revisa notas en un portapapeles bajo un coche en el elevador",
@@ -465,14 +465,14 @@ export const imageAlts: Record<string, Record<Locale, string>> = {
     de: "Lächelnder Mann arbeitet in einem Café mit Kaffeeregalen am Laptop",
   },
   "stock/products/data-protection.webp": {
-    es: "Mujer sonriente y hombre con barba miran juntos la pantalla de un portátil",
-    en: "Smiling woman and bearded man looking at a laptop screen together",
-    de: "Lächelnde Frau und bärtiger Mann blicken gemeinsam auf einen Laptopbildschirm",
+    es: "Mano sostiene un candado verde delante del teclado de un portátil",
+    en: "Hand holding a green padlock in front of a laptop keyboard",
+    de: "Hand hält ein grünes Vorhängeschloss vor einer Laptoptastatur",
   },
   "stock/products/email-marketing.webp": {
-    es: "Manos tocando la pantalla de un móvil con iconos de aplicaciones sobre fondo degradado",
-    en: "Hands tapping a smartphone screen showing app icons on a gradient background",
-    de: "Hände tippen auf ein Smartphone mit App-Symbolen auf farbigem Verlaufshintergrund",
+    es: "Mujer toma notas mientras lee un correo en el portátil junto a un café",
+    en: "Woman taking notes while reading an email on her laptop beside a coffee",
+    de: "Frau macht sich Notizen, während sie am Laptop neben einem Kaffee eine E-Mail liest",
   },
   "stock/products/invoice-automation.webp": {
     es: "Manos sujetan un tique de compra mientras teclean en un portátil junto a una calculadora",
@@ -480,9 +480,9 @@ export const imageAlts: Record<string, Record<Locale, string>> = {
     de: "Hände halten einen Kassenbon und tippen auf einem Laptop neben einem Taschenrechner",
   },
   "stock/products/menu-pos-sync.webp": {
-    es: "Capturas repetidas de un boletín por correo del restaurante Bombay Babu en diagonal",
-    en: "Repeated screenshots of an email newsletter from the Bombay Babu restaurant, angled",
-    de: "Mehrere schräg angeordnete Screenshots eines E-Mail-Newsletters des Restaurants Bombay Babu",
+    es: "Cliente escanea con el móvil el código QR de la carta en la mesa de un restaurante",
+    en: "Diner scanning the menu QR code on a restaurant table with a phone",
+    de: "Gast scannt am Restauranttisch mit dem Handy den QR-Code der Speisekarte",
   },
   "stock/products/oidococina.webp": {
     es: "Chef con gorro sostiene un portátil en una cocina profesional mientras cocina en una sartén",
@@ -490,9 +490,9 @@ export const imageAlts: Record<string, Record<Locale, string>> = {
     de: "Koch mit Kochmütze hält in einer Profiküche einen Laptop, während er in einer Pfanne kocht",
   },
   "stock/products/seo-geo-llmo.webp": {
-    es: "Manos con una tarjeta de crédito ante un portátil que muestra un anuncio «Summer Sale»",
-    en: "Hands holding a credit card in front of a laptop showing a “Summer Sale” banner",
-    de: "Hände mit Kreditkarte vor einem Laptop, der ein „Summer Sale“-Banner zeigt",
+    es: "Mujer sonriente busca información en el portátil sentada en el sofá",
+    en: "Smiling woman searching for information on a laptop on the sofa",
+    de: "Lächelnde Frau sucht auf dem Sofa am Laptop nach Informationen",
   },
   "stock/products/social-content.webp": {
     es: "Mujer fotografía cuencos y tazas de cerámica con un móvil montado en un trípode",
@@ -500,14 +500,14 @@ export const imageAlts: Record<string, Record<Locale, string>> = {
     de: "Frau fotografiert Keramikschalen und Tassen mit einem auf ein Stativ montierten Handy",
   },
   "stock/products/system-integrations.webp": {
-    es: "Empleado de almacén con portátil y compañera con tableta y escáner entre estanterías",
-    en: "Warehouse worker with a laptop and a colleague with a tablet and scanner among shelves",
-    de: "Lagermitarbeiter mit Laptop und Kollegin mit Tablet und Scanner zwischen Regalen",
+    es: "Responsable explica paneles de datos en pantalla a dos compañeros",
+    en: "Manager walking two colleagues through data dashboards on screen",
+    de: "Leiterin erklärt zwei Kollegen Datendashboards auf dem Bildschirm",
   },
   "stock/products/video-guide.webp": {
-    es: "Arco natural de roca sobre el mar en una costa rocosa bajo cielo azul",
-    en: "Natural rock arch over the sea on a rocky coastline under a blue sky",
-    de: "Natürlicher Felsbogen über dem Meer an einer felsigen Küste unter blauem Himmel",
+    es: "Turista con sombrero consulta el mapa del móvil frente a un edificio histórico",
+    en: "Tourist in a hat checking a map on her phone in front of a historic building",
+    de: "Touristin mit Hut schaut vor einem historischen Gebäude auf die Karte ihres Handys",
   },
   "stock/products/video-production.webp": {
     es: "Cámara sobre trípode graba a dos cocineros en una cocina profesional",
@@ -520,14 +520,51 @@ export const imageAlts: Record<string, Record<Locale, string>> = {
     de: "Lächelnde Hotelrezeptionistin nimmt an einem Marmorempfang das Telefon ab",
   },
   "stock/products/web-maintenance.webp": {
-    es: "Figuras en miniatura de operarios con ropa naranja sobre el teclado de un portátil",
-    en: "Miniature figures of workers in orange clothing on a laptop keyboard",
-    de: "Miniaturfiguren von Arbeitern in orangefarbener Kleidung auf einer Laptoptastatur",
+    es: "Desarrolladores trabajan con código en varios monitores en una oficina técnica",
+    en: "Developers working on code across several monitors in a tech office",
+    de: "Entwickler arbeiten in einem Technikbüro an Code auf mehreren Bildschirmen",
   },
   "stock/products/whatsapp-chatbot.webp": {
     es: "Mujer con vestido rojo sonríe escribiendo en su móvil junto a un portátil",
     en: "Woman in a red dress smiling as she types on her phone beside a laptop",
     de: "Frau im roten Kleid lächelt und tippt neben einem Laptop auf ihrem Handy",
+  },
+
+  // Case studies
+  "stock/cases/el-capricho.webp": {
+    es: "Cortador corta lonchas de jamón serrano a cuchillo",
+    en: "Carver slicing serrano ham by hand",
+    de: "Schinkenschneider schneidet Serranoschinken von Hand",
+  },
+  "stock/cases/bombay-babu.webp": {
+    es: "Cuencos con varios platos de comida india sobre una mesa de madera",
+    en: "Bowls of assorted Indian dishes on a wooden table",
+    de: "Schalen mit verschiedenen indischen Gerichten auf einem Holztisch",
+  },
+  "stock/cases/el-puertito.webp": {
+    es: "Costa de Tenerife con pequeños pueblos junto al mar",
+    en: "Tenerife coastline with small seaside villages",
+    de: "Küste Teneriffas mit kleinen Dörfern am Meer",
+  },
+  "stock/cases/ireauto.webp": {
+    es: "Pintor con traje y mascarilla de protección pinta un coche en un taller de chapa",
+    en: "Painter in protective suit and mask spraying a car in a body shop",
+    de: "Lackierer in Schutzanzug und Maske lackiert ein Auto in einer Karosseriewerkstatt",
+  },
+  "stock/cases/ctr-mecanica.webp": {
+    es: "Mecánico hace un diagnóstico electrónico con un portátil sentado en un coche",
+    en: "Mechanic running an electronic diagnosis on a laptop inside a car",
+    de: "Mechaniker führt im Auto eine elektronische Diagnose am Laptop durch",
+  },
+  "stock/cases/braut.webp": {
+    es: "Asesor explica un documento en la tableta a dos clientas",
+    en: "Adviser explaining a document on a tablet to two clients",
+    de: "Berater erklärt zwei Kundinnen ein Dokument auf dem Tablet",
+  },
+  "stock/cases/etiquetas-canarias.webp": {
+    es: "Máquina de impresión industrial en bobina dentro de un taller",
+    en: "Industrial roll-fed printing machine in a workshop",
+    de: "Industrielle Rollendruckmaschine in einer Werkstatt",
   },
 };
 

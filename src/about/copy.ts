@@ -34,7 +34,7 @@ const es: AboutCopy = {
   title: "Quiénes somos",
   lead:
     "Somos Retuerto Graphic Design, especialistas en marketing y tecnologías de la información (MKT&IT Specialists). Tenemos el privilegio de trabajar desde Santa Cruz de Tenerife y damos servicio a clientes de todo el mundo, sin distinción. Ayudamos a cada organización a que su comunicación llegue a quienes quiere que la escuchen.",
-  imageAlt: "Persona usando aplicaciones en un teléfono móvil",
+  imageAlt: "Equipo joven conversa alrededor de una mesa con cafés y documentos de trabajo",
   why: {
     eyebrow: "Por qué",
     title: "La personalización es nuestra razón de ser",
@@ -116,7 +116,7 @@ const en: AboutCopy = {
   title: "About us",
   lead:
     "We are Retuerto Graphic Design, marketing and information technology specialists (MKT&IT Specialists). We have the privilege of working from Santa Cruz de Tenerife and serve clients all over the world, without distinction. We help every organisation make sure its communication reaches the people it wants listening.",
-  imageAlt: "Person using apps on a mobile phone",
+  imageAlt: "Young team talking around a table with coffees and work documents",
   why: {
     eyebrow: "Why",
     title: "Personalisation is why we exist",
@@ -197,7 +197,7 @@ const de: AboutCopy = {
   title: "Über uns",
   lead:
     "Wir sind Retuerto Graphic Design, Spezialisten für Marketing und Informationstechnologie (MKT&IT Specialists). Wir haben das Privileg, von Santa Cruz de Teneriffa aus zu arbeiten, und betreuen Kunden auf der ganzen Welt, ohne Unterschied. Wir sorgen dafür, dass die Kommunikation jedes Unternehmens die Menschen erreicht, von denen es gehört werden möchte.",
-  imageAlt: "Person, die Apps auf einem Smartphone nutzt",
+  imageAlt: "Junges Team im Gespräch an einem Tisch mit Kaffee und Arbeitsunterlagen",
   why: {
     eyebrow: "Warum",
     title: "Individualisierung ist unser Antrieb",

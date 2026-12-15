@@ -17,7 +17,7 @@ import { ShopCta } from "@/components/shop/shop-home";
 import { orgRef, previewImage } from "@/components/shop/structured-data";
 import { Container, Eyebrow, text } from "@/components/shop/ui";
 
-const IMAGE = `${ASSET_BASE}/expertise-creative.webp`;
+const IMAGE = `${ASSET_BASE}/about-team.webp`;
 const linkClass = "inline-flex items-center gap-2 font-figtree text-[15px] font-semibold text-brand-dark hover:text-ink";
 
 export function aboutMetadata(locale: Locale): Metadata {
