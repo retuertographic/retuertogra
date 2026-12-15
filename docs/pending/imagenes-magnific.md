@@ -39,6 +39,12 @@ el archivo): `el-capricho`, `bombay-babu`, `el-puertito` y, cuando se publiquen,
 `ireauto`, `ctr-mecanica`, `braut`, `etiquetas-canarias`. Preferible captura real
 de la web del cliente o foto del negocio con su permiso; si no, foto de stock.
 
+## Página «Quiénes somos»
+
+Hoy usa `expertise-creative.webp` (manos con un móvil), en
+`src/components/about/about-page.tsx` (constante `IMAGE`). Ideal: foto real del
+equipo o del estudio; si no, una de stock sobre comunicación entre personas.
+
 ## Fotos que no encajan con su tema (prioridad al sustituir)
 
 - `industries/agriculture`: carretera hacia montañas volcánicas, sin actividad agrícola.
