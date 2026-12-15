@@ -24,10 +24,21 @@ dominio nuevo en el siguiente despliegue.
      redirecciones de la tienda para no crear bucles: **configura `WOO_ORIGIN`
      antes de migrar**.
 
+## Antes de migrar: la tienda en el subdominio
+
+Estado (diciembre de 2026): `shop.retuertographicdesign.com` ya existe en
+SiteGround, pero es un WordPress vacío. Hay que llevar allí el WooCommerce del
+dominio principal conservando los enlaces `/product/<slug>/`, `/cart/`,
+`/checkout/` y `/my-account/` (los botones y las redirecciones los usan), con SSL
+activo, pasarelas de pago revisadas y una compra de prueba. Después, crear
+`WOO_ORIGIN` y desplegar.
+
 ## Pasos el día de la migración
 
-1. **DNS** del dominio: registros A/AAAA a GitHub Pages y CNAME `www`
-   (skill `dns-github-pages-stackcp` para StackCP).
+1. **DNS** del dominio (gestionado en **SiteGround**: Site Tools → Dominio →
+   Editor de zona DNS). Sustituir los A de `@` y `www` (35.214.233.145) por los
+   A/AAAA de GitHub Pages (185.199.108-111.153 y 2606:50c0:8000-8003::153) y un
+   CNAME `www` → `retuertographic.github.io`. No tocar `shop`, MX ni TXT de correo.
 2. **GitHub** → Settings → Pages → Custom domain: escribir el dominio y activar
    «Enforce HTTPS» cuando el certificado esté listo.
 3. Lanzar el despliegue (push a `main` o «Run workflow»). Comprobar:
