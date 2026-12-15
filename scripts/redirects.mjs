@@ -17,7 +17,7 @@ if (process.env.GITHUB_PAGES !== "true" || !fs.existsSync(OUT)) process.exit(0);
 
 const base = process.env.PAGES_BASE_PATH ?? "";
 const origin = process.env.PAGES_ORIGIN ?? "";
-const wooOrigin = (process.env.NEXT_PUBLIC_WOO_ORIGIN || "https://retuertographicdesign.com").replace(/\/$/, "");
+const wooOrigin = (process.env.NEXT_PUBLIC_WOO_ORIGIN || "https://shop.retuertographicdesign.com").replace(/\/$/, "");
 
 /** Old path → new path on this site. */
 const internal = {

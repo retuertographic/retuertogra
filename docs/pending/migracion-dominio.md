@@ -26,12 +26,11 @@ dominio nuevo en el siguiente despliegue.
 
 ## Antes de migrar: la tienda en el subdominio
 
-Estado (diciembre de 2026): `shop.retuertographicdesign.com` ya existe en
-SiteGround, pero es un WordPress vacío. Hay que llevar allí el WooCommerce del
-dominio principal conservando los enlaces `/product/<slug>/`, `/cart/`,
-`/checkout/` y `/my-account/` (los botones y las redirecciones los usan), con SSL
-activo, pasarelas de pago revisadas y una compra de prueba. Después, crear
-`WOO_ORIGIN` y desplegar.
+**Hecho (diciembre de 2026).** La tienda funciona en
+`https://shop.retuertographicdesign.com` (productos, categorías, carrito, pago y
+cuenta comprobados) y ese es ya el valor por defecto de la tienda en el código
+(`src/config/site.ts` y `scripts/redirects.mjs`); la variable del repositorio
+`WOO_ORIGIN` solo hace falta para cambiarlo.
 
 ## Pasos el día de la migración
 

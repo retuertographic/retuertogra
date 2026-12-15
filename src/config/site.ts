@@ -46,8 +46,11 @@ export const BUSINESS = {
   },
 };
 
-/** WooCommerce checkout. Buy buttons link to `${WOO_ORIGIN}/product/<slug>/`. */
-export const WOO_ORIGIN = process.env.NEXT_PUBLIC_WOO_ORIGIN || SOURCE_ORIGIN;
+/**
+ * WooCommerce store (its own subdomain). Buy buttons link to
+ * `${WOO_ORIGIN}/product/<slug>/`. The repo variable WOO_ORIGIN overrides it.
+ */
+export const WOO_ORIGIN = process.env.NEXT_PUBLIC_WOO_ORIGIN || "https://shop.retuertographicdesign.com";
 export const wooProductUrl = (slug: string) => `${WOO_ORIGIN}/product/${slug}/`;
 /**
  * WooCommerce product grid where orders are paid. The header cart icon links
