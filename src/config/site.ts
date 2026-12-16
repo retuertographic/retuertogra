@@ -53,6 +53,13 @@ export const BUSINESS = {
 export const WOO_ORIGIN = process.env.NEXT_PUBLIC_WOO_ORIGIN || "https://shop.retuertographicdesign.com";
 export const wooProductUrl = (slug: string) => `${WOO_ORIGIN}/product/${slug}/`;
 /**
+ * Open-amount product ("Comprar ahora" on priced products without their own
+ * WooCommerce product): Spanish has its own slug, English and German share
+ * the English one.
+ */
+export const customPaymentUrl = (locale: string) =>
+  locale === "es" ? `${WOO_ORIGIN}/es/producto/abono-personalizado/` : `${WOO_ORIGIN}/product/custom-payment-amount/`;
+/**
  * WooCommerce product grid where orders are paid. The header cart icon links
  * here (never to an empty cart page on this site).
  */

@@ -24,8 +24,8 @@ export const categories: Category[] = categoryList.map((c) => ({ ...c, image: st
 
 const productList: Omit<Product, "image">[] = [
   // Automation & AI
-  { id: "whatsapp-chatbot", category: "automation", price: { kind: "from", amount: 40, period: "month" }, primaryCta: "quote", featured: true },
-  { id: "chat-crm", category: "automation", price: { kind: "from", amount: 40, period: "month" }, primaryCta: "quote" },
+  { id: "whatsapp-chatbot", category: "automation", price: { kind: "from", amount: 40, period: "month" }, primaryCta: "buy", featured: true },
+  { id: "chat-crm", category: "automation", price: { kind: "from", amount: 40, period: "month" }, primaryCta: "buy" },
   { id: "voice-agent", category: "automation", price: { kind: "quote" }, primaryCta: "quote", featured: true },
   { id: "invoice-automation", category: "automation", price: { kind: "quote" }, primaryCta: "quote" },
   { id: "system-integrations", category: "automation", price: { kind: "quote" }, primaryCta: "meeting" },
@@ -61,12 +61,12 @@ const productList: Omit<Product, "image">[] = [
   // Graphic design
   { id: "brand-identity", category: "design", price: { kind: "quote" }, primaryCta: "quote" },
   // Maintenance & support
-  { id: "web-maintenance", category: "maintenance", price: { kind: "from", amount: 99, period: "month" }, primaryCta: "quote", featured: true },
+  { id: "web-maintenance", category: "maintenance", price: { kind: "from", amount: 99, period: "month" }, primaryCta: "buy", featured: true },
   {
     id: "data-protection",
     category: "maintenance",
     price: { kind: "tiers", tiers: [{ amount: 180 }, { amount: 150, period: "year" }] },
-    primaryCta: "quote",
+    primaryCta: "buy",
     featured: true,
   },
 ];

@@ -1,5 +1,5 @@
 import { CalendarDays, FileText, ShoppingCart } from "lucide-react";
-import { wooProductUrl } from "@/config/site";
+import { customPaymentUrl, wooProductUrl } from "@/config/site";
 import type { Locale } from "@/i18n/config";
 import { cn } from "@/lib/utils";
 import { shopCopy } from "@/shop/i18n";
@@ -13,6 +13,9 @@ export function ProductActions({ locale, product }: { locale: Locale; product: P
   const { ui, products } = shopCopy[locale];
   const text = products[product.id];
   const { price } = product;
+  // Priced products without their own WooCommerce product are paid through
+  // the open-amount product, so their main button is "Buy now", not a quote.
+  const customPayment = !product.woo && price.kind !== "quote";
   const whatsappText = ui.whatsappProductMessage.replace("{product}", text.name);
 
   return (
@@ -66,10 +69,17 @@ export function ProductActions({ locale, product }: { locale: Locale; product: P
           </a>
         ))}
 
-        <a href={quoteHref(locale)} className={product.woo ? btn.secondary : btn.primary}>
-          <FileText className="size-[18px]" strokeWidth={1.8} aria-hidden="true" />
-          {product.primaryCta === "availability" ? ui.cta.availability : ui.cta.quote}
-        </a>
+        {customPayment ? (
+          <a href={customPaymentUrl(locale)} className={btn.primary}>
+            <ShoppingCart className="size-[18px] shrink-0" strokeWidth={1.8} aria-hidden="true" />
+            {ui.cta.buy}
+          </a>
+        ) : (
+          <a href={quoteHref(locale)} className={product.woo ? btn.secondary : btn.primary}>
+            <FileText className="size-[18px]" strokeWidth={1.8} aria-hidden="true" />
+            {product.primaryCta === "availability" ? ui.cta.availability : ui.cta.quote}
+          </a>
+        )}
 
         {(product.primaryCta === "meeting" || price.kind === "quote") && (
           <a href={meetingHref(locale)} data-booking className={btn.secondary}>
@@ -84,7 +94,7 @@ export function ProductActions({ locale, product }: { locale: Locale; product: P
         </a>
       </div>
 
-      {product.woo && <p className="mt-4 font-figtree text-sm leading-5 text-muted">{ui.price.wooNote}</p>}
+      {(product.woo || customPayment) && <p className="mt-4 font-figtree text-sm leading-5 text-muted">{ui.price.wooNote}</p>}
     </div>
   );
 }
