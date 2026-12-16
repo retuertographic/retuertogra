@@ -35,6 +35,12 @@ primer segmento de la URL (`es`, `tienda`, `laden`…) decide idioma y área seg
 - **Formularios:** contacto, presupuesto (pop-up) y reserva de reunión (pop-up) envían la solicitud
   solo por WhatsApp, con el mensaje ya redactado (`src/components/contact/`). No hay CRM ni envío por
   email; el chat del CRM está desactivado (`LIVE_CHAT_WIDGET_URL = null` en `src/config/site.ts`).
+  Al enviar, la pestaña pasa a la página de gracias (`/es/gracias/`, `/thank-you/`, `/de/danke/`,
+  noindex y fuera del sitemap) con `?f=quote|contact|booking`; es la URL de conversión de Google Ads
+  y envía a GA4 el evento `whatsapp_form_submit` (`src/thanks/`, `src/components/thanks/`).
+- **Analítica:** GA4 (`G-STTV1FNKY7`) y Google Tag Manager (`GTM-MTMBWTLR`) en `src/analytics/gtm.ts`,
+  cargados solo con consentimiento («Estadísticas» / «Marketing») y Consent Mode v2. No añadir otra
+  etiqueta de GA4 con el mismo ID dentro de GTM (duplicaría las visitas).
 - **Añadir un idioma:** añádelo en `src/i18n/config.ts` (con sus segmentos de URL) y crea su diccionario en
   `src/i18n/dictionaries/` y sus textos en `src/shop/i18n/`. TypeScript señala todo lo que falta.
 

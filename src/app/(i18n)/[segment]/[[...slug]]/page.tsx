@@ -4,6 +4,8 @@ import { ArticlePage, BlogIndexPage, GlossaryPage, articleMetadata, blogAlternat
 import { HomePage, homeMetadata } from "@/components/home/home-page";
 import { AboutPage, aboutMetadata } from "@/components/about/about-page";
 import { aboutAlternates, aboutHref, aboutSlug } from "@/about/routes";
+import { ThanksPage, thanksMetadata } from "@/components/thanks/thanks-page";
+import { thanksAlternates, thanksSlug } from "@/thanks/routes";
 import { PageShell } from "@/components/layout/page-shell";
 import { allPosts, postAlternates } from "@/blog/content";
 import { blogHref, blogSlug, glossaryAlternates, glossarySlug } from "@/blog/registry";
@@ -41,6 +43,7 @@ export function generateStaticParams(): Params[] {
       ...allPosts(locale).map((p) => [blogSlug[locale], p.slug]),
       [glossarySlug[locale]],
       [aboutSlug[locale]],
+      [thanksSlug[locale]],
       [industriesSlug[locale]],
       ...Object.values(industriesCopy[locale].industries).map((c) => [industriesSlug[locale], c.slug]),
       [casesSlug[locale]],
@@ -70,6 +73,7 @@ type Resolved =
   | { kind: "blog"; locale: Locale; slug?: string }
   | { kind: "glossary"; locale: Locale }
   | { kind: "about"; locale: Locale }
+  | { kind: "thanks"; locale: Locale }
   | { kind: "industries"; locale: Locale; id?: IndustryId }
   | { kind: "cases"; locale: Locale; id?: string }
   | { kind: "shop"; locale: Locale; route: ShopRoute };
@@ -79,6 +83,7 @@ function resolveSitePath(locale: Locale, path: string[]): Resolved | null {
   if (rest.length) return null;
   if (first === glossarySlug[locale] && !second) return { kind: "glossary", locale };
   if (first === aboutSlug[locale] && !second) return { kind: "about", locale };
+  if (first === thanksSlug[locale] && !second) return { kind: "thanks", locale };
   if (first === industriesSlug[locale]) {
     if (!second) return { kind: "industries", locale };
     const id = resolveIndustrySlug(locale, second);
@@ -98,7 +103,7 @@ function resolveSitePath(locale: Locale, path: string[]): Resolved | null {
 }
 
 function resolve({ segment, slug = [] }: Params): Resolved | null {
-  if ([blogSlug.en, glossarySlug.en, aboutSlug.en, industriesSlug.en, casesSlug.en].includes(segment)) return resolveSitePath("en", [segment, ...slug]);
+  if ([blogSlug.en, glossarySlug.en, aboutSlug.en, thanksSlug.en, industriesSlug.en, casesSlug.en].includes(segment)) return resolveSitePath("en", [segment, ...slug]);
   if (englishLegalSegments().includes(segment) && slug.length === 0) {
     const doc = resolveLegalSlug("en", segment);
     return doc ? { kind: "legal", locale: "en", doc } : null;
@@ -121,6 +126,7 @@ export async function generateMetadata({ params }: PageProps<"/[segment]/[[...sl
   if (resolved.kind === "blog") return resolved.slug ? articleMetadata(resolved.locale, resolved.slug) : blogIndexMetadata(resolved.locale);
   if (resolved.kind === "glossary") return glossaryMetadata(resolved.locale);
   if (resolved.kind === "about") return aboutMetadata(resolved.locale);
+  if (resolved.kind === "thanks") return thanksMetadata(resolved.locale);
   if (resolved.kind === "industries") return resolved.id ? industryMetadata(resolved.locale, resolved.id) : industriesIndexMetadata(resolved.locale);
   if (resolved.kind === "cases") return resolved.id ? caseMetadata(resolved.locale, resolved.id) : casesIndexMetadata(resolved.locale);
   return shopMetadata(resolved.locale, resolved.route);
@@ -151,6 +157,13 @@ export default async function SegmentPage({ params }: PageProps<"/[segment]/[[..
     return (
       <PageShell locale={resolved.locale} alternates={aboutAlternates()} activeHref={aboutHref(resolved.locale)}>
         <AboutPage locale={resolved.locale} />
+      </PageShell>
+    );
+  }
+  if (resolved.kind === "thanks") {
+    return (
+      <PageShell locale={resolved.locale} alternates={thanksAlternates()}>
+        <ThanksPage locale={resolved.locale} />
       </PageShell>
     );
   }

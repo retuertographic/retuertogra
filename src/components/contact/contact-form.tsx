@@ -27,6 +27,7 @@ export function ContactForm({ locale, intro, idPrefix = "contact" }: { locale: L
               intro,
             ),
           ),
+          { locale, form: idPrefix },
         )
       }
     />

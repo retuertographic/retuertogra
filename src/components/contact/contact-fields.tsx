@@ -1,6 +1,5 @@
 "use client";
 
-import { trackEvent } from "@/analytics/gtm";
 import { ChevronDown } from "lucide-react";
 import { useEffect, useMemo, useState } from "react";
 import type { Locale } from "@/i18n/config";
@@ -8,6 +7,7 @@ import { defaultCountry, dialCodes, flag, pinnedCountries } from "@/contact/dial
 import type { ContactData, FieldsCopy } from "@/contact/copy";
 import { cn } from "@/lib/utils";
 import { btn, WhatsAppIcon } from "@/components/shop/ui";
+import { LAST_WHATSAPP_KEY, PENDING_SUBMIT_KEY, thanksHref } from "@/thanks/routes";
 
 const input =
   "h-12 w-full rounded-[14px] border border-line bg-white px-4 font-figtree text-[15px] text-ink outline-none transition-colors placeholder:text-muted focus:border-brand aria-[invalid=true]:border-[#d64545]";
@@ -170,7 +170,17 @@ function PrefixSelect({ locale, id, label, value, onChange }: { locale: Locale; 
 }
 
 /** Opens WhatsApp with the text (from a click, so pop-up blockers allow it). */
-export function openWhatsapp(href: string) {
-  trackEvent("whatsapp_form_submit");
+export function openWhatsapp(href: string, { locale, form }: { locale: Locale; form: string }) {
   window.open(href, "_blank", "noopener,noreferrer");
+  try {
+    sessionStorage.setItem(LAST_WHATSAPP_KEY, href);
+    sessionStorage.setItem(PENDING_SUBMIT_KEY, form);
+  } catch {
+    // storage blocked: the thank-you page falls back to a plain chat link
+  }
+  // Conversion page for GA4 / Google Ads (the message stays out of the URL);
+  // it sends the whatsapp_form_submit event once it has loaded.
+  // A full page load on purpose: thanksHref already carries basePath and origin.
+  // eslint-disable-next-line @next/next/no-location-assign-relative-destination
+  window.location.href = `${thanksHref(locale)}?f=${encodeURIComponent(form)}`;
 }

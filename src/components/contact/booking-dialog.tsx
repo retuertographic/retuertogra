@@ -223,6 +223,7 @@ export function BookingDialog({ locale }: { locale: Locale }) {
                       [c.fields.message, d.message],
                     ]),
                   ),
+                  { locale, form: "booking" },
                 )
               }
             />
