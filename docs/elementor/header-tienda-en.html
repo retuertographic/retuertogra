@@ -1,0 +1,121 @@
+<!-- Retuerto Graphic Design · header de la web (EN) para Elementor (widget HTML) -->
+<style>
+@import url("https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Poppins:wght@600&display=swap");
+.rgd-h{--brand:#84bc41;--brand-dark:#4a7322;--brand-deep:#3f651d;--brand-soft:#eef6e4;--ink:#232323;--muted:#6b6f76;--surface:#f5f5f1;--line:#e2e2db;position:relative;z-index:999;border-bottom:1px solid var(--line);background:rgba(255,255,255,.95);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);font-family:"Figtree",sans-serif;color:var(--ink);text-align:left}
+.rgd-h *{box-sizing:border-box}
+.rgd-h ul{list-style:none;margin:0;padding:0}
+.rgd-h p{margin:0}
+.rgd-h a{text-decoration:none}
+.rgd-h button{font:inherit;cursor:pointer;margin:0;line-height:1;box-shadow:none;text-transform:none;letter-spacing:normal}
+.rgd-h__bar{max-width:1200px;margin:0 auto;height:64px;display:flex;align-items:center;gap:16px;padding-left:16px;padding-right:16px}
+.rgd-h__logo{flex-shrink:0;display:block}
+.rgd-h__logo img{display:block;height:auto;width:104px}
+@media (min-width:360px){.rgd-h__logo img{width:118px}}
+.rgd-h__nav{display:none;margin-left:auto;height:100%;align-items:center}
+.rgd-h__item{position:relative;height:100%}
+.rgd-h a.rgd-h__link{position:relative;display:flex;height:100%;align-items:center;gap:4px;white-space:nowrap;padding:0 8px;font-size:15px;font-weight:500;color:var(--ink);transition:color .15s}
+.rgd-h a.rgd-h__link:hover{color:var(--brand-dark)}
+.rgd-h__link svg{transition:transform .2s}
+.rgd-h__item:hover .rgd-h__link svg{transform:rotate(180deg)}
+.rgd-h__drop{position:absolute;left:0;top:100%;z-index:50;padding-top:8px;visibility:hidden;opacity:0;transition:opacity .15s}
+.rgd-h__item:hover .rgd-h__drop,.rgd-h__item:focus-within .rgd-h__drop{visibility:visible;opacity:1}
+.rgd-h__panel{width:300px;border:1px solid var(--line);border-radius:16px;background:#fff;padding:8px;box-shadow:0 10px 15px -3px rgba(0,0,0,.1),0 4px 6px -4px rgba(0,0,0,.1)}
+.rgd-h__panel a{display:block;border-radius:12px;padding:10px 16px;font-size:15px;line-height:1.4;color:var(--ink)}
+.rgd-h__panel a:hover{background:var(--brand-soft);color:var(--brand-dark)}
+.rgd-h__drop--blog{left:auto;right:-200px}
+.rgd-h__blog{width:640px;border:1px solid var(--line);border-radius:16px;background:#fff;padding:20px;box-shadow:0 10px 15px -3px rgba(0,0,0,.1),0 4px 6px -4px rgba(0,0,0,.1)}
+.rgd-h__eyebrow{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--brand-dark)}
+.rgd-h__posts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:12px!important}
+.rgd-h__posts a{display:block;border-radius:12px;padding:6px;transition:background .15s}
+.rgd-h__posts a:hover{background:var(--surface)}
+.rgd-h__thumb{display:block;aspect-ratio:16/10;overflow:hidden;border-radius:8px;background:var(--brand)}
+.rgd-h__thumb img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .3s}
+.rgd-h__posts a:hover img{transform:scale(1.04)}
+.rgd-h__cat{display:block;margin-top:8px;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--brand-dark)}
+.rgd-h__title{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;margin-top:4px;font-family:"Poppins",sans-serif;font-size:14px;font-weight:600;line-height:1.375;color:var(--ink)}
+.rgd-h__posts a:hover .rgd-h__title{color:var(--brand-dark)}
+.rgd-h__min{display:block;margin-top:4px;font-size:12px;color:var(--muted)}
+.rgd-h__blogfoot{display:flex;align-items:center;justify-content:space-between;margin-top:16px;border-top:1px solid var(--line);padding-top:16px;font-size:14px;font-weight:600}
+.rgd-h__blogfoot a:first-child{color:var(--brand-dark)}
+.rgd-h__blogfoot a:first-child:hover,.rgd-h__blogfoot a:last-child{color:var(--ink)}
+.rgd-h__blogfoot a:last-child:hover{color:var(--brand-dark)}
+.rgd-h__tools{display:flex;align-items:center;gap:6px;margin-left:auto}
+.rgd-h a.rgd-h__circle,.rgd-h button.rgd-h__circle{display:flex;width:40px;height:40px;padding:0;align-items:center;justify-content:center;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink);transition:border-color .15s}
+.rgd-h a.rgd-h__circle:hover,.rgd-h button.rgd-h__circle:hover{border-color:var(--ink);background:#fff;color:var(--ink)}
+.rgd-h__lang{position:relative}
+.rgd-h button.rgd-h__langbtn{gap:6px;font-size:14px;font-weight:600;text-transform:uppercase}
+.rgd-h__langbtn img{width:18px;height:12px;display:block}
+.rgd-h__langbtn span,.rgd-h__langbtn svg{display:none;color:var(--brand-dark)}
+.rgd-h__langbtn span{color:var(--ink)}
+.rgd-h__langbtn[aria-expanded="true"] svg{transform:rotate(180deg)}
+.rgd-h__langlist{position:absolute;right:0;top:100%;z-index:50;margin-top:8px!important;width:180px;overflow:hidden;border:1px solid var(--line);border-radius:16px;background:#fff;padding:4px 0!important;box-shadow:0 10px 15px -3px rgba(0,0,0,.1)}
+.rgd-h__langlist[hidden]{display:none}
+.rgd-h__langlist a{display:flex;align-items:center;gap:10px;padding:10px 16px;font-size:15px;color:var(--ink)}
+.rgd-h__langlist a:hover{background:var(--surface);color:var(--ink)}
+.rgd-h__langlist img{width:18px;height:12px}
+.rgd-h a.rgd-h__quote{display:none;height:44px;align-items:center;justify-content:center;white-space:nowrap;border-radius:999px;padding:0 20px;background:var(--brand-dark);font-size:15px;font-weight:600;color:#fff;transition:background .15s}
+.rgd-h a.rgd-h__quote:hover{background:var(--brand-deep);color:#fff}
+.rgd-h button.rgd-h__burger{display:flex;width:40px;height:40px;padding:0;align-items:center;justify-content:center;border:0;border-radius:999px;background:var(--ink);color:#fff}
+.rgd-h button.rgd-h__burger:hover{background:var(--ink);color:#fff}
+.rgd-h__ico-close,.rgd-h__burger[aria-expanded="true"] .rgd-h__ico-open{display:none}
+.rgd-h__burger[aria-expanded="true"] .rgd-h__ico-close{display:block}
+.rgd-h__mobile{position:absolute;left:0;right:0;top:100%;z-index:50;max-height:calc(100dvh - 4rem);overflow-y:auto;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#fff;padding:8px 16px 24px;box-shadow:0 10px 15px -3px rgba(0,0,0,.1)}
+.rgd-h__mobile[hidden]{display:none}
+.rgd-h__mitem{border-bottom:1px solid var(--line)}
+.rgd-h__mitem:last-of-type{border-bottom:0}
+.rgd-h__mrow{display:flex;align-items:center}
+.rgd-h__mrow a{flex:1;display:block;padding:14px 0;font-size:16px;font-weight:600;color:var(--ink)}
+.rgd-h button.rgd-h__mtoggle{display:flex;width:44px;height:44px;margin-right:-8px;padding:0;align-items:center;justify-content:center;border:0;border-radius:999px;background:transparent;color:var(--ink)}
+.rgd-h button.rgd-h__mtoggle:hover{background:var(--surface);color:var(--ink)}
+.rgd-h__mtoggle svg{width:20px;height:20px;transition:transform .2s}
+.rgd-h__mtoggle[aria-expanded="true"] svg{transform:rotate(180deg)}
+.rgd-h__msub{padding-bottom:12px!important}
+.rgd-h__msub[hidden]{display:none}
+.rgd-h__msub a{display:block;padding:8px 0 8px 16px;font-size:15px;color:var(--muted)}
+.rgd-h__msub a:hover{color:var(--brand-dark)}
+.rgd-h a.rgd-h__mquote{display:flex;margin-top:16px;height:48px;width:100%;align-items:center;justify-content:center;border-radius:999px;background:var(--brand-dark);font-size:15px;font-weight:600;color:#fff}
+.rgd-h a.rgd-h__mquote:hover{background:var(--brand-deep);color:#fff}
+.rgd-h__search{display:flex}
+@media (min-width:1025px){
+.rgd-h__bar{height:80px;padding-left:24px;padding-right:24px}
+.rgd-h__logo img{width:150px}
+.rgd-h__nav{display:flex}
+.rgd-h__tools{margin-left:0;gap:12px}
+.rgd-h__search,.rgd-h button.rgd-h__burger,.rgd-h__mobile{display:none!important}
+.rgd-h button.rgd-h__langbtn{width:auto;height:40px;border:0;background:transparent;padding:0 8px}
+.rgd-h button.rgd-h__langbtn:hover{background:transparent}
+.rgd-h__langbtn span{display:block}
+}
+@media (min-width:1200px){.rgd-h a.rgd-h__link{padding:0 14px}.rgd-h a.rgd-h__quote{display:flex}}
+</style>
+<header class="rgd-h">
+  <div class="rgd-h__bar">
+    <a class="rgd-h__logo" href="https://retuertographicdesign.com/" aria-label="Retuerto Graphic Design"><img src="https://retuertographicdesign.com/sites/retuertographicdesign/images/logo.png" alt="Retuerto Graphic Design" width="310" height="98"></a>
+    <nav class="rgd-h__nav" aria-label="Main"><div class="rgd-h__item"><a class="rgd-h__link" href="https://retuertographicdesign.com/">Home</a></div><div class="rgd-h__item"><a class="rgd-h__link" href="https://retuertographicdesign.com/shop/" aria-haspopup="true">Services<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a><div class="rgd-h__drop"><ul class="rgd-h__panel"><li><a href="https://retuertographicdesign.com/shop/products/">View full catalogue</a></li><li><a href="https://retuertographicdesign.com/shop/automation/">Automation and artificial intelligence</a></li><li><a href="https://retuertographicdesign.com/shop/web-mobile-applications/">Web and mobile applications</a></li><li><a href="https://retuertographicdesign.com/shop/web-development/">Web development</a></li><li><a href="https://retuertographicdesign.com/shop/geolocation/">Geolocation and tourism</a></li><li><a href="https://retuertographicdesign.com/shop/pos-integrations/">POS, menu and product content integration</a></li><li><a href="https://retuertographicdesign.com/shop/marketing-social-media/">Marketing, social media and video production</a></li><li><a href="https://retuertographicdesign.com/shop/graphic-design/">Graphic design and visual identity</a></li><li><a href="https://retuertographicdesign.com/shop/maintenance-support/">Maintenance and support</a></li></ul></div></div><div class="rgd-h__item"><a class="rgd-h__link" href="https://retuertographicdesign.com/industries/" aria-haspopup="true">Industries<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a><div class="rgd-h__drop"><ul class="rgd-h__panel"><li><a href="https://retuertographicdesign.com/industries/graphic-arts/">Graphic arts and printers</a></li><li><a href="https://retuertographicdesign.com/industries/vehicle-workshops/">Vehicle workshops</a></li><li><a href="https://retuertographicdesign.com/industries/agriculture/">Agriculture and cooperatives</a></li><li><a href="https://retuertographicdesign.com/industries/hospitality/">Restaurants and hospitality</a></li><li><a href="https://retuertographicdesign.com/industries/tourism/">Tourism and accommodation</a></li><li><a href="https://retuertographicdesign.com/industries/retail/">Retail and food</a></li><li><a href="https://retuertographicdesign.com/industries/health/">Healthcare and clinics</a></li><li><a href="https://retuertographicdesign.com/industries/advisory-firms/">Accountancy, advisory and law firms</a></li><li><a href="https://retuertographicdesign.com/industries/insurance/">Insurance and financial services</a></li><li><a href="https://retuertographicdesign.com/industries/public-sector/">Local councils and public administration</a></li><li><a href="https://retuertographicdesign.com/industries/industry-logistics/">Industry, logistics and technical services</a></li><li><a href="https://retuertographicdesign.com/industries/associations/">Associations, events and organisations</a></li></ul></div></div><div class="rgd-h__item"><a class="rgd-h__link" href="https://retuertographicdesign.com/case-studies/">Case studies</a></div><div class="rgd-h__item"><a class="rgd-h__link" href="https://retuertographicdesign.com/about-us/">About us</a></div><div class="rgd-h__item"><a class="rgd-h__link" href="https://retuertographicdesign.com/blog/" aria-haspopup="true">Blog<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a><div class="rgd-h__drop rgd-h__drop--blog"><div class="rgd-h__blog"><p class="rgd-h__eyebrow">Latest articles</p><ul class="rgd-h__posts"><li><a href="https://retuertographicdesign.com/blog/whatsapp-chatbot-for-business/"><span class="rgd-h__thumb"><img src="https://retuertographicdesign.com/sites/retuertographicdesign/images/stock/blog/chatbot-whatsapp.w640.webp" alt="" loading="lazy"></span><span class="rgd-h__cat">Automation &amp; AI</span><span class="rgd-h__title">A WhatsApp chatbot for your business: what it can and can&#x27;t do</span><span class="rgd-h__min">3 min read</span></a></li><li><a href="https://retuertographicdesign.com/blog/ai-voice-agent-phone-calls/"><span class="rgd-h__thumb"><img src="https://retuertographicdesign.com/sites/retuertographicdesign/images/stock/blog/agente-voz.w640.webp" alt="" loading="lazy"></span><span class="rgd-h__cat">Automation &amp; AI</span><span class="rgd-h__title">AI voice agent: answer every call without overloading your team</span><span class="rgd-h__min">3 min read</span></a></li><li><a href="https://retuertographicdesign.com/blog/seo-geo-llmo-google-and-ai-answers/"><span class="rgd-h__thumb"><img src="https://retuertographicdesign.com/sites/retuertographicdesign/images/stock/blog/seo-geo-llmo.w640.webp" alt="" loading="lazy"></span><span class="rgd-h__cat">Marketing &amp; video</span><span class="rgd-h__title">SEO, GEO and LLMO: how to appear on Google and in AI answers</span><span class="rgd-h__min">3 min read</span></a></li></ul><div class="rgd-h__blogfoot"><a href="https://retuertographicdesign.com/blog/">All articles →</a><a href="https://retuertographicdesign.com/glossary/">Glossary →</a></div></div></div></div><div class="rgd-h__item"><a class="rgd-h__link" href="https://retuertographicdesign.com/shop/contact/">Contact</a></div></nav>
+    <div class="rgd-h__tools">
+      <a class="rgd-h__circle rgd-h__search" href="https://retuertographicdesign.com/shop/#buscar" aria-label="Search"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></a>
+      <div class="rgd-h__lang">
+        <button type="button" class="rgd-h__circle rgd-h__langbtn" aria-expanded="false" aria-haspopup="true" aria-label="Switch to…"><img src="https://retuertographicdesign.com/sites/retuertographicdesign/images/flag-en.svg" alt=""><span>en</span><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        <ul class="rgd-h__langlist" hidden><li><a href="https://shop.retuertographicdesign.com/es/" hreflang="es" lang="es"><img src="https://retuertographicdesign.com/sites/retuertographicdesign/images/flag-es.svg" alt="">Español</a></li></ul>
+      </div>
+      <a class="rgd-h__circle" href="https://shop.retuertographicdesign.com/cart/" aria-label="View cart" title="View cart"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg></a>
+      <a class="rgd-h__quote" href="https://retuertographicdesign.com/shop/contact/#form">Get a quote</a>
+      <button type="button" class="rgd-h__burger" aria-expanded="false" aria-label="Toggle menu"><svg class="rgd-h__ico-open" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 12h16M4 6h16M4 18h16"/></svg><svg class="rgd-h__ico-close" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+    </div>
+  </div>
+  <nav class="rgd-h__mobile" aria-label="Main" hidden><div class="rgd-h__mitem"><div class="rgd-h__mrow"><a href="https://retuertographicdesign.com/">Home</a></div></div><div class="rgd-h__mitem"><div class="rgd-h__mrow"><a href="https://retuertographicdesign.com/shop/">Shop</a><button type="button" class="rgd-h__mtoggle" aria-expanded="false" aria-controls="rgd-h-m-en-1" aria-label="Shop"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></div><ul class="rgd-h__msub" id="rgd-h-m-en-1" hidden><li><a href="https://retuertographicdesign.com/shop/products/">Products</a></li><li><a href="https://retuertographicdesign.com/shop/automation/">Automation and artificial intelligence</a></li><li><a href="https://retuertographicdesign.com/shop/web-mobile-applications/">Web and mobile applications</a></li><li><a href="https://retuertographicdesign.com/shop/web-development/">Web development</a></li><li><a href="https://retuertographicdesign.com/shop/geolocation/">Geolocation and tourism</a></li><li><a href="https://retuertographicdesign.com/shop/pos-integrations/">POS, menu and product content integration</a></li><li><a href="https://retuertographicdesign.com/shop/marketing-social-media/">Marketing, social media and video production</a></li><li><a href="https://retuertographicdesign.com/shop/graphic-design/">Graphic design and visual identity</a></li><li><a href="https://retuertographicdesign.com/shop/maintenance-support/">Maintenance and support</a></li></ul></div><div class="rgd-h__mitem"><div class="rgd-h__mrow"><a href="https://retuertographicdesign.com/industries/">Industries</a><button type="button" class="rgd-h__mtoggle" aria-expanded="false" aria-controls="rgd-h-m-en-2" aria-label="Industries"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></div><ul class="rgd-h__msub" id="rgd-h-m-en-2" hidden><li><a href="https://retuertographicdesign.com/industries/graphic-arts/">Graphic arts and printers</a></li><li><a href="https://retuertographicdesign.com/industries/vehicle-workshops/">Vehicle workshops</a></li><li><a href="https://retuertographicdesign.com/industries/agriculture/">Agriculture and cooperatives</a></li><li><a href="https://retuertographicdesign.com/industries/hospitality/">Restaurants and hospitality</a></li><li><a href="https://retuertographicdesign.com/industries/tourism/">Tourism and accommodation</a></li><li><a href="https://retuertographicdesign.com/industries/retail/">Retail and food</a></li><li><a href="https://retuertographicdesign.com/industries/health/">Healthcare and clinics</a></li><li><a href="https://retuertographicdesign.com/industries/advisory-firms/">Accountancy, advisory and law firms</a></li><li><a href="https://retuertographicdesign.com/industries/insurance/">Insurance and financial services</a></li><li><a href="https://retuertographicdesign.com/industries/public-sector/">Local councils and public administration</a></li><li><a href="https://retuertographicdesign.com/industries/industry-logistics/">Industry, logistics and technical services</a></li><li><a href="https://retuertographicdesign.com/industries/associations/">Associations, events and organisations</a></li></ul></div><div class="rgd-h__mitem"><div class="rgd-h__mrow"><a href="https://retuertographicdesign.com/case-studies/">Case studies</a></div></div><div class="rgd-h__mitem"><div class="rgd-h__mrow"><a href="https://retuertographicdesign.com/about-us/">About us</a></div></div><div class="rgd-h__mitem"><div class="rgd-h__mrow"><a href="https://retuertographicdesign.com/blog/">Blog</a><button type="button" class="rgd-h__mtoggle" aria-expanded="false" aria-controls="rgd-h-m-en-5" aria-label="Blog"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></div><ul class="rgd-h__msub" id="rgd-h-m-en-5" hidden><li><a href="https://retuertographicdesign.com/blog/">All articles</a></li><li><a href="https://retuertographicdesign.com/blog/whatsapp-chatbot-for-business/">A WhatsApp chatbot for your business: what it can and can&#x27;t do</a></li><li><a href="https://retuertographicdesign.com/blog/ai-voice-agent-phone-calls/">AI voice agent: answer every call without overloading your team</a></li><li><a href="https://retuertographicdesign.com/blog/seo-geo-llmo-google-and-ai-answers/">SEO, GEO and LLMO: how to appear on Google and in AI answers</a></li></ul></div><div class="rgd-h__mitem"><div class="rgd-h__mrow"><a href="https://retuertographicdesign.com/glossary/">Glossary</a></div></div><div class="rgd-h__mitem"><div class="rgd-h__mrow"><a href="https://retuertographicdesign.com/shop/contact/">Contact</a></div></div><a class="rgd-h__mquote" href="https://retuertographicdesign.com/shop/contact/#form">Get a quote</a></nav>
+</header>
+<script>
+(function(){var h=document.currentScript&&document.currentScript.previousElementSibling;if(!h||!h.classList.contains("rgd-h"))h=document.querySelector(".rgd-h");if(!h)return;
+var lb=h.querySelector(".rgd-h__langbtn"),ll=h.querySelector(".rgd-h__langlist"),bg=h.querySelector(".rgd-h__burger"),mm=h.querySelector(".rgd-h__mobile");
+function lang(o){lb.setAttribute("aria-expanded",o);ll.hidden=!o}
+function menu(o){bg.setAttribute("aria-expanded",o);mm.hidden=!o}
+lb.addEventListener("click",function(e){e.stopPropagation();lang(ll.hidden);menu(false)});
+bg.addEventListener("click",function(){menu(mm.hidden);lang(false)});
+document.addEventListener("click",function(e){if(!e.target.closest(".rgd-h__lang"))lang(false)});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"){lang(false);menu(false)}});
+h.querySelectorAll(".rgd-h__mtoggle").forEach(function(b){b.addEventListener("click",function(){var p=document.getElementById(b.getAttribute("aria-controls")),o=b.getAttribute("aria-expanded")!=="true";
+h.querySelectorAll(".rgd-h__mtoggle").forEach(function(x){x.setAttribute("aria-expanded","false");document.getElementById(x.getAttribute("aria-controls")).hidden=true});
+b.setAttribute("aria-expanded",o);p.hidden=!o})});
+})();
+</script>
