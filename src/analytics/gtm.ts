@@ -10,6 +10,11 @@
 // - Contact and purchase actions are sent as GA4 events and pushed to the
 //   dataLayer for GTM triggers: whatsapp_click, whatsapp_form_submit,
 //   quote_open, booking_open, shop_click, phone_click, email_click.
+// - The OpenAI Ads pixel (oaiq) loads only with "marketing" consent; it
+//   gets "page_viewed" on every page (including client-side navigation) and
+//   the custom conversion "presupuesto" when a WhatsApp form is sent
+//   (whatsapp_form_submit, fired on the thank-you page).
+//   Withdrawing marketing consent calls oaiq("consent", false).
 // - GA4 is configured here, so do NOT add another GA4 "Google tag" with the
 //   same ID inside GTM (it would count every visit twice).
 
@@ -17,10 +22,12 @@
 export const GTM_ID = process.env.NEXT_PUBLIC_GTM_ID || "GTM-MTMBWTLR";
 /** GA4 measurement ID; NEXT_PUBLIC_GA_ID overrides it at build time. */
 export const GA_ID = process.env.NEXT_PUBLIC_GA_ID || "G-STTV1FNKY7";
+/** OpenAI Ads pixel; NEXT_PUBLIC_OAI_PIXEL_ID overrides it at build time. */
+export const OAI_PIXEL_ID = process.env.NEXT_PUBLIC_OAI_PIXEL_ID || "61NcC5uCJSUrUdciKdFtH4";
 
-const script = (id: string, ga: string) => `(function(w,d){
+const script = (id: string, ga: string, oai: string) => `(function(w,d){
 w.dataLayer=w.dataLayer||[];function g(){w.dataLayer.push(arguments)}w.gtag=w.gtag||g;
-var D="denied",G="granted",loaded=false,gaLoaded=false;
+var D="denied",G="granted",loaded=false,gaLoaded=false,oaiOn=null;
 function load(src){var j=d.createElement("script");j.async=true;j.src=src;d.head.appendChild(j)}
 g("consent","default",{ad_storage:D,ad_user_data:D,ad_personalization:D,analytics_storage:D,functionality_storage:D,personalization_storage:D,security_storage:G,wait_for_update:500});
 g("set","ads_data_redaction",true);
@@ -29,9 +36,12 @@ function apply(){
 var s=c("statistics"),m=c("marketing"),p=c("preferences");
 g("consent","update",{analytics_storage:s?G:D,ad_storage:m?G:D,ad_user_data:m?G:D,ad_personalization:m?G:D,functionality_storage:p?G:D,personalization_storage:p?G:D});
 if(s&&!gaLoaded){gaLoaded=true;g("js",new Date());g("config","${ga}");load("https://www.googletagmanager.com/gtag/js?id=${ga}")}
+if(m&&oaiOn===null){var q=function(){q.q.push(arguments)};q.q=[];w.oaiq=w.oaiq||q;w.oaiq("init",{pixelId:"${oai}",debug:false});load("https://bzrcdn.openai.com/sdk/oaiq.min.js");
+var pv=function(){if(oaiOn)w.oaiq("measure","page_viewed",{type:"contents"})},ps=history.pushState;history.pushState=function(){var r=ps.apply(this,arguments);setTimeout(pv,0);return r};w.addEventListener("popstate",pv);setTimeout(pv,0)}
+if(w.oaiq&&oaiOn!==m){oaiOn=m;w.oaiq("consent",m)}
 if((s||m)&&!loaded){loaded=true;w.dataLayer.push({"gtm.start":Date.now(),event:"gtm.js"});load("https://www.googletagmanager.com/gtm.js?id=${id}")}
 }
-w.rgdTrack=function(ev,p){p=p||{};w.dataLayer.push(Object.assign({event:ev},p));g("event",ev,p)};
+w.rgdTrack=function(ev,p){p=p||{};w.dataLayer.push(Object.assign({event:ev},p));g("event",ev,p);if(ev==="whatsapp_form_submit"&&oaiOn)w.oaiq("measure","custom",{type:"custom"},{custom_event_name:"presupuesto"})};
 if(d.cookie.indexOf("cmplz_banner-status=dismissed")>-1)apply();
 w.addEventListener("cmplz_status_change",apply);
 d.addEventListener("click",function(e){
@@ -48,7 +58,7 @@ if(ev)w.rgdTrack(ev,{link_url:h||undefined,link_text:(a.textContent||"").trim().
 })(window,document);`;
 
 /** Inline <head> script, placed after CONSENT_HEAD_SCRIPT. */
-export const GTM_HEAD_SCRIPT = script(GTM_ID, GA_ID);
+export const GTM_HEAD_SCRIPT = script(GTM_ID, GA_ID, OAI_PIXEL_ID);
 
 type TrackWindow = Window & { rgdTrack?: (event: string, params?: Record<string, unknown>) => void };
 

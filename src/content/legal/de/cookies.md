@@ -76,8 +76,13 @@ Im Folgenden sind die auf dieser Website verwendeten Cookies mit ihrer Art und F
 | `cmplz_functional`, `cmplz_preferences`, `cmplz_statistics`, `cmplz_marketing`, `cmplz_banner-status` | Eigenes Cookie | Technisch: speichert Ihre Einwilligungsauswahl. | 1 Jahr |
 | `_ga` | Google (Google Analytics, über Google Tag Manager) | Analyse: unterscheidet Besucher anonym, um die Nutzung der Website zu messen. Nur mit Einwilligung in „Statistiken“. | 2 Jahre |
 | `_ga_<ID>` | Google (Google Analytics, über Google Tag Manager) | Analyse: speichert den Sitzungsstatus für die Messung. Nur mit Einwilligung in „Statistiken“. | 2 Jahre |
+| `_gcl_au` | Google (Google Ads, über Google Tag Manager) | Werbung: misst Conversions aus Google-Anzeigen. Nur mit Einwilligung in „Marketing“. | 90 Tage |
+| `IDE` | Google (doubleclick.net) | Werbung: misst und personalisiert Google-Anzeigen. Nur mit Einwilligung in „Marketing“. | 13 Monate |
+| `__obref`, `__oaiq_consent` | OpenAI (ChatGPT-Anzeigen) | Werbung: misst Besuche und Anfragen, die über OpenAI-Anzeigen kommen, und speichert Ihre Einwilligung. Nur mit Einwilligung in „Marketing“. | 1 Jahr / 30 Tage |
 
 Google Tag Manager wird nur geladen, wenn Sie „Statistiken“ oder „Marketing“ akzeptieren, und berücksichtigt Ihre Auswahl jederzeit über den Einwilligungsmodus von Google. Sie können Ihre Einwilligung jederzeit über den Link „Zustimmung verwalten“ ändern oder widerrufen. Mehr dazu, wie Google Daten verwendet: [https://policies.google.com/technologies/partner-sites](https://policies.google.com/technologies/partner-sites).
+
+Das Werbepixel von OpenAI wird nur geladen, wenn Sie „Marketing“ akzeptieren, und misst nicht mehr, sobald Sie diese Einwilligung widerrufen. Weitere Informationen: [https://openai.com/policies/privacy-policy/](https://openai.com/policies/privacy-policy/).
 
 ## Annahme der Cookie-Richtlinie
 

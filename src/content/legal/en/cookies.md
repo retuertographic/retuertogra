@@ -76,8 +76,13 @@ The cookies used on this site, together with their type and function, are identi
 | `cmplz_functional`, `cmplz_preferences`, `cmplz_statistics`, `cmplz_marketing`, `cmplz_banner-status` | First party | Technical: stores your cookie consent choices. | 1 year |
 | `_ga` | Google (Google Analytics, via Google Tag Manager) | Analytics: anonymously distinguishes visitors to measure how the site is used. Only with consent to “Statistics”. | 2 years |
 | `_ga_<ID>` | Google (Google Analytics, via Google Tag Manager) | Analytics: keeps the session state for measurement. Only with consent to “Statistics”. | 2 years |
+| `_gcl_au` | Google (Google Ads, via Google Tag Manager) | Advertising: measures conversions from Google ads. Only with consent to “Marketing”. | 90 days |
+| `IDE` | Google (doubleclick.net) | Advertising: measures and personalises Google ads. Only with consent to “Marketing”. | 13 months |
+| `__obref`, `__oaiq_consent` | OpenAI (ChatGPT ads) | Advertising: measures visits and requests that come from OpenAI ads and remembers your consent. Only with consent to “Marketing”. | 1 year / 30 days |
 
 Google Tag Manager is only loaded if you accept “Statistics” or “Marketing” cookies, and it always respects your choice through Google’s consent mode. You can change or withdraw your consent at any time from the “Manage consent” link. More about how Google uses data: [https://policies.google.com/technologies/partner-sites](https://policies.google.com/technologies/partner-sites).
+
+The OpenAI ads pixel is only loaded if you accept “Marketing” cookies, and it stops measuring if you withdraw that consent. More information: [https://openai.com/policies/privacy-policy/](https://openai.com/policies/privacy-policy/).
 
 ## Acceptance of the Cookie Policy
 

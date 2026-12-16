@@ -76,8 +76,13 @@ A continuación se identifican las cookies que están siendo utilizadas en este 
 | `cmplz_functional`, `cmplz_preferences`, `cmplz_statistics`, `cmplz_marketing`, `cmplz_banner-status` | Propia | Técnica: guarda las preferencias de consentimiento de cookies. | 1 año |
 | `_ga` | Google (Google Analytics, a través de Google Tag Manager) | Análisis: distingue a los visitantes de forma anónima para medir el uso del sitio. Solo con consentimiento de «Estadísticas». | 2 años |
 | `_ga_<ID>` | Google (Google Analytics, a través de Google Tag Manager) | Análisis: mantiene el estado de la sesión para la medición. Solo con consentimiento de «Estadísticas». | 2 años |
+| `_gcl_au` | Google (Google Ads, a través de Google Tag Manager) | Publicidad: mide las conversiones de los anuncios de Google. Solo con consentimiento de «Marketing». | 90 días |
+| `IDE` | Google (doubleclick.net) | Publicidad: mide y personaliza los anuncios de Google. Solo con consentimiento de «Marketing». | 13 meses |
+| `__obref`, `__oaiq_consent` | OpenAI (anuncios de ChatGPT) | Publicidad: mide las visitas y las solicitudes que llegan desde anuncios de OpenAI y recuerda el consentimiento. Solo con consentimiento de «Marketing». | 1 año / 30 días |
 
 Google Tag Manager solo se carga si aceptas las cookies de «Estadísticas» o «Marketing», y respeta en todo momento lo que elijas mediante el modo de consentimiento de Google. Puedes cambiar o retirar tu consentimiento cuando quieras desde el enlace «Gestionar consentimiento». Más información sobre cómo usa Google los datos: [https://policies.google.com/technologies/partner-sites](https://policies.google.com/technologies/partner-sites).
+
+El píxel de anuncios de OpenAI solo se carga si aceptas las cookies de «Marketing», y deja de medir si retiras ese consentimiento. Más información: [https://openai.com/policies/privacy-policy/](https://openai.com/policies/privacy-policy/).
 
 ## Aceptación de la Política de cookies
 
