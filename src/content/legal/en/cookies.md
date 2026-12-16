@@ -71,6 +71,14 @@ You can also manage the cookie store in your browser using tools such as the fol
 
 The cookies used on this site, together with their type and function, are identified below:
 
+| Cookie | Provider | Type and purpose | Duration |
+|---|---|---|---|
+| `cmplz_functional`, `cmplz_preferences`, `cmplz_statistics`, `cmplz_marketing`, `cmplz_banner-status` | First party | Technical: stores your cookie consent choices. | 1 year |
+| `_ga` | Google (Google Analytics, via Google Tag Manager) | Analytics: anonymously distinguishes visitors to measure how the site is used. Only with consent to “Statistics”. | 2 years |
+| `_ga_<ID>` | Google (Google Analytics, via Google Tag Manager) | Analytics: keeps the session state for measurement. Only with consent to “Statistics”. | 2 years |
+
+Google Tag Manager is only loaded if you accept “Statistics” or “Marketing” cookies, and it always respects your choice through Google’s consent mode. You can change or withdraw your consent at any time from the “Manage consent” link. More about how Google uses data: [https://policies.google.com/technologies/partner-sites](https://policies.google.com/technologies/partner-sites).
+
 ## Acceptance of the Cookie Policy
 
 [https://retuertographicdesign.com/](http://retuertographicdesign.com/) assumes that you accept the use of cookies. However, it displays information about its Cookie Policy at the bottom or top of any page of the site at each login so that you are aware of it.

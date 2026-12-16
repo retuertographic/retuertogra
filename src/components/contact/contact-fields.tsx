@@ -1,5 +1,6 @@
 "use client";
 
+import { trackEvent } from "@/analytics/gtm";
 import { ChevronDown } from "lucide-react";
 import { useEffect, useMemo, useState } from "react";
 import type { Locale } from "@/i18n/config";
@@ -170,5 +171,6 @@ function PrefixSelect({ locale, id, label, value, onChange }: { locale: Locale; 
 
 /** Opens WhatsApp with the text (from a click, so pop-up blockers allow it). */
 export function openWhatsapp(href: string) {
+  trackEvent("whatsapp_form_submit");
   window.open(href, "_blank", "noopener,noreferrer");
 }

@@ -71,6 +71,14 @@ Además, también puede gestionar el almacén de cookies en su navegador a trav�
 
 A continuación se identifican las cookies que están siendo utilizadas en este portal así como su tipología y función:
 
+| Cookie | Titular | Tipo y finalidad | Duración |
+|---|---|---|---|
+| `cmplz_functional`, `cmplz_preferences`, `cmplz_statistics`, `cmplz_marketing`, `cmplz_banner-status` | Propia | Técnica: guarda las preferencias de consentimiento de cookies. | 1 año |
+| `_ga` | Google (Google Analytics, a través de Google Tag Manager) | Análisis: distingue a los visitantes de forma anónima para medir el uso del sitio. Solo con consentimiento de «Estadísticas». | 2 años |
+| `_ga_<ID>` | Google (Google Analytics, a través de Google Tag Manager) | Análisis: mantiene el estado de la sesión para la medición. Solo con consentimiento de «Estadísticas». | 2 años |
+
+Google Tag Manager solo se carga si aceptas las cookies de «Estadísticas» o «Marketing», y respeta en todo momento lo que elijas mediante el modo de consentimiento de Google. Puedes cambiar o retirar tu consentimiento cuando quieras desde el enlace «Gestionar consentimiento». Más información sobre cómo usa Google los datos: [https://policies.google.com/technologies/partner-sites](https://policies.google.com/technologies/partner-sites).
+
 ## Aceptación de la Política de cookies
 
 [https://retuertographicdesign.com/](http://retuertographicdesign.com/) asume que usted acepta el uso de cookies. No obstante, muestra información sobre su Política de cookies en la parte inferior o superior de cualquier página del portal con cada inicio de sesión con el objeto de que usted sea consciente.

@@ -71,6 +71,14 @@ Darüber hinaus können Sie den Cookie-Speicher Ihres Browsers mit Tools wie den
 
 Im Folgenden sind die auf dieser Website verwendeten Cookies mit ihrer Art und Funktion aufgeführt:
 
+| Cookie | Anbieter | Art und Zweck | Dauer |
+|---|---|---|---|
+| `cmplz_functional`, `cmplz_preferences`, `cmplz_statistics`, `cmplz_marketing`, `cmplz_banner-status` | Eigenes Cookie | Technisch: speichert Ihre Einwilligungsauswahl. | 1 Jahr |
+| `_ga` | Google (Google Analytics, über Google Tag Manager) | Analyse: unterscheidet Besucher anonym, um die Nutzung der Website zu messen. Nur mit Einwilligung in „Statistiken“. | 2 Jahre |
+| `_ga_<ID>` | Google (Google Analytics, über Google Tag Manager) | Analyse: speichert den Sitzungsstatus für die Messung. Nur mit Einwilligung in „Statistiken“. | 2 Jahre |
+
+Google Tag Manager wird nur geladen, wenn Sie „Statistiken“ oder „Marketing“ akzeptieren, und berücksichtigt Ihre Auswahl jederzeit über den Einwilligungsmodus von Google. Sie können Ihre Einwilligung jederzeit über den Link „Zustimmung verwalten“ ändern oder widerrufen. Mehr dazu, wie Google Daten verwendet: [https://policies.google.com/technologies/partner-sites](https://policies.google.com/technologies/partner-sites).
+
 ## Annahme der Cookie-Richtlinie
 
 [https://retuertographicdesign.com/](http://retuertographicdesign.com/) geht davon aus, dass Sie der Verwendung von Cookies zustimmen. Dennoch werden bei jedem Sitzungsbeginn am unteren oder oberen Rand jeder Seite Informationen zur Cookie-Richtlinie angezeigt, damit Sie darüber informiert sind.
