@@ -1,6 +1,8 @@
 # Migración al dominio propio
 
-Hoy la web se publica en https://retuertographic.github.io/retuertogra/.
+**Dominio activo (diciembre de 2026):** https://retuertographicdesign.com
+(DNS en SiteGround apuntando a GitHub Pages, dominio personalizado y HTTPS
+forzado en GitHub). Antes se publicaba en https://retuertographic.github.io/retuertogra/.
 El despliegue (`.github/workflows/deploy-pages.yml`) toma la dirección base y el
 origen de la configuración de GitHub Pages, así que al poner un dominio propio
 **no hay que cambiar código**: canonical, hreflang, sitemap, robots.txt,
