@@ -190,7 +190,8 @@ ${OPEN_AMOUNT.map((id) => `.rgd-woo ul.products li.product.post-${id} a.button`)
 .rgd-hero__pic::before{content:"";position:absolute;right:-190px;bottom:-190px;width:380px;height:380px;border-radius:50%;background:var(--brand)}
 .rgd-s .rgd-hero__pic img{position:absolute;right:56px;top:0;width:300px;height:300px;max-width:none;border:8px solid #fff;border-radius:50%;object-fit:cover;object-position:28% center}
 .rgd-bar__in{flex-direction:row;align-items:center;gap:20px}
-.rgd-s input.rgd-search{flex:0 0 290px;padding:0 18px;font-size:15px}
+.rgd-s input.rgd-search{flex:0 0 262px;padding:0 18px;font-size:15px}
+.rgd-s input.rgd-search[lang="en"]{flex-basis:290px}
 .rgd-chips{flex-wrap:wrap;margin:0;padding:3px 0;overflow:visible}
 .rgd-s button.rgd-chip{min-height:38px;padding:0 13px}
 .rgd-head{padding-top:64px;padding-bottom:28px}
@@ -255,6 +256,9 @@ var CATS=${JSON.stringify(
 var BY_SLUG=${JSON.stringify(
   Object.fromEntries(products.flatMap((p) => [...new Set([es.products[p.id].slug, en.products[p.id].slug, ...(WOO_SLUGS[p.id] ?? [])])].map((s) => [s, getCategory(p.category).id]))),
 )};
+var PHOTO=${JSON.stringify(
+  Object.fromEntries(products.flatMap((p) => [...new Set([es.products[p.id].slug, en.products[p.id].slug, ...(WOO_SLUGS[p.id] ?? [])])].map((s) => [s, p.id]))),
+)};
 var slugs=woo.map(slugOf);
 /* Un servicio dado de alta en WooCommerce sustituye a su tarjeta del catálogo */
 cards=cards.filter(function(c){
@@ -267,6 +271,9 @@ woo.forEach(function(li,i){
   li.classList.forEach(function(c){var m=c.match(/^product_cat-(.+)$/);if(!cat&&m&&CATS[m[1]])cat=CATS[m[1]]});
   li.dataset.cat=cat;
   var title=li.querySelector('.woocommerce-loop-product__title');
+  /* Producto sin foto en WooCommerce: se usa la del catálogo de la web */
+  var ph=li.querySelector('img.woocommerce-placeholder,img[src*="woocommerce-placeholder"]');
+  if(ph&&PHOTO[slugs[i]]){ph.removeAttribute('srcset');ph.src='${IMAGES}/stock/products/'+PHOTO[slugs[i]]+'.w640.webp'}
   var btn=li.querySelector('a.button');
   var open=${JSON.stringify(OPEN_AMOUNT)}.some(function(id){return li.classList.contains('post-'+id)});
   if(open){
