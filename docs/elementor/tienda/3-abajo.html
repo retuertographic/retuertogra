@@ -51,13 +51,13 @@
 <div class="rgd-card__body" lang="es">
 <h3><a href="https://retuertographicdesign.com/tienda/mantenimiento-soporte/plataforma-proteccion-datos/">Plataforma de protección de datos</a></h3>
 <p>Cumple con la normativa de protección de datos con una plataforma sencilla y acompañamiento.</p>
-<span class="rgd-price">180 € <small>· 150 €/año años sucesivos</small></span>
+<span class="rgd-price">180 € <small>el primer año, luego 150 €/año</small></span>
 <a class="rgd-btn rgd-btn--buy" href="https://shop.retuertographicdesign.com/es/producto/abono-personalizado/">Comprar ahora<span class="rgd-sr">: Plataforma de protección de datos</span></a>
 </div>
 <div class="rgd-card__body" lang="en">
 <h3><a href="https://retuertographicdesign.com/shop/maintenance-support/data-protection-platform/">Data protection platform</a></h3>
 <p>Comply with data protection regulations with a simple platform and guidance.</p>
-<span class="rgd-price">180 € <small>· 150 €/year following years</small></span>
+<span class="rgd-price">180 € <small>first year, then 150 €/year</small></span>
 <a class="rgd-btn rgd-btn--buy" href="https://shop.retuertographicdesign.com/product/custom-payment-amount/">Buy now<span class="rgd-sr">: Data protection platform</span></a>
 </div>
 </article>
@@ -342,6 +342,18 @@ var cards=q('.rgd-card');
 var CATS={"automatizaciones":"automation","automation":"automation","aplicaciones-web-moviles":"apps","web-mobile-applications":"apps","desarrollo-web":"web","web-development":"web","geolocalizacion":"geo","geolocation":"geo","integraciones-tpv":"pos","pos-integrations":"pos","marketing-redes-sociales":"marketing","marketing-social-media":"marketing","diseno-grafico":"design","graphic-design":"design","mantenimiento-soporte":"maintenance","maintenance-support":"maintenance","email":"marketing"};
 var BY_SLUG={"chatbot-whatsapp":"automation","whatsapp-chatbot":"automation","chat-crm":"automation","agente-voz":"automation","ai-voice-agent":"automation","facturas-albaranes-excel":"automation","invoice-delivery-note-automation":"automation","integraciones-sistemas":"automation","system-integrations":"automation","taller-chapa-pintura":"apps","body-shop-app":"apps","incidencias-ciudadanas":"apps","citizen-incident-app":"apps","oidococina":"apps","aplicaciones-a-medida":"apps","custom-apps":"apps","web-a-medida":"web","custom-website":"web","guia-videos":"geo","geolocated-video-guide":"geo","canarygps":"geo","sincronizacion-carta-tpv":"pos","menu-pos-sync":"pos","email-marketing":"marketing","posicionamiento-seo-geo":"marketing","seo-geo-llmo":"marketing","contenidos-redes-sociales":"marketing","social-media-content":"marketing","produccion-video":"marketing","video-production":"marketing","campanas-publicidad":"marketing","ad-campaigns":"marketing","identidad-visual":"design","brand-identity":"design","mantenimiento-web":"maintenance","web-maintenance":"maintenance","plataforma-proteccion-datos":"maintenance","data-protection-platform":"maintenance"};
 var PHOTO={"chatbot-whatsapp":"whatsapp-chatbot","whatsapp-chatbot":"whatsapp-chatbot","chat-crm":"chat-crm","agente-voz":"voice-agent","ai-voice-agent":"voice-agent","facturas-albaranes-excel":"invoice-automation","invoice-delivery-note-automation":"invoice-automation","integraciones-sistemas":"system-integrations","system-integrations":"system-integrations","taller-chapa-pintura":"bodyshop-app","body-shop-app":"bodyshop-app","incidencias-ciudadanas":"citizen-incidents","citizen-incident-app":"citizen-incidents","oidococina":"oidococina","aplicaciones-a-medida":"custom-apps","custom-apps":"custom-apps","web-a-medida":"custom-website","custom-website":"custom-website","guia-videos":"video-guide","geolocated-video-guide":"video-guide","canarygps":"canarygps","sincronizacion-carta-tpv":"menu-pos-sync","menu-pos-sync":"menu-pos-sync","email-marketing":"email-marketing","posicionamiento-seo-geo":"seo-geo-llmo","seo-geo-llmo":"seo-geo-llmo","contenidos-redes-sociales":"social-content","social-media-content":"social-content","produccion-video":"video-production","video-production":"video-production","campanas-publicidad":"ad-campaigns","ad-campaigns":"ad-campaigns","identidad-visual":"brand-identity","brand-identity":"brand-identity","mantenimiento-web":"web-maintenance","web-maintenance":"web-maintenance","plataforma-proteccion-datos":"data-protection","data-protection-platform":"data-protection"};
+/* Importes de una tarjeta de WooCommerce, en orden: cuota, alta */
+var amounts=function(li){return q('.price .woocommerce-Price-amount',li).map(function(a){return parseFloat(a.textContent.replace(/[^0-9.,]/g,'').replace(/[.,](?=d{3}(D|$))/g,'').replace(',','.'))}).join(',')};
+/* Protección de datos: mientras WooCommerce cobre la tarifa antigua, se muestra la tarjeta del catálogo */
+woo=woo.filter(function(li){
+  if(slugOf(li)!=='data-protection-platform'||amounts(li)!=='2.5,120')return true;
+  li.parentNode.removeChild(li);return false;
+});
+/* Con la tarifa nueva, se explica igual que en la web */
+woo.forEach(function(li){
+  var p=li.querySelector('.price');
+  if(p&&slugOf(li)==='data-protection-platform'&&amounts(li)==='150,30')p.innerHTML=es?"<span class=\"rgd-price\">180 € <small>el primer año, luego 150 €/año</small></span>":"<span class=\"rgd-price\">180 € <small>first year, then 150 €/year</small></span>";
+});
 var slugs=woo.map(slugOf);
 /* Un servicio dado de alta en WooCommerce sustituye a su tarjeta del catálogo */
 cards=cards.filter(function(c){

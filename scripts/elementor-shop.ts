@@ -21,6 +21,13 @@ const PAY = {
 };
 /** WooCommerce products that replace a catalogue card, besides the service's own slugs. */
 const WOO_SLUGS: Partial<Record<Product["id"], string[]>> = { "data-protection": ["data-protection-platform"] };
+/**
+ * Data protection: 180 € the first year, then 150 €/year (confirmed 2026-12-25). In
+ * WooCommerce that is 150 €/year + 30 € signup fee. While the product still charges the
+ * old 2.50 €/month + 120 €, its card is replaced by the catalogue one.
+ */
+const OLD_PRICE = { slug: "data-protection-platform", amounts: "2.5,120" };
+const NEW_PRICE = "150,30";
 /** WooCommerce ids of the open-amount product (EN, ES): shown as a full-width band. */
 const OPEN_AMOUNT = [1256, 1260];
 
@@ -41,15 +48,14 @@ const euros = (l: Lang, n: number) => {
 };
 
 function price(l: Lang, p: Product): string {
-  const { ui, products: c } = copy[l];
+  const { ui } = copy[l];
   if (p.price.kind === "quote") return "";
   if (p.price.kind === "from") {
     const per = p.price.period === "month" ? ui.price.perMonth : p.price.period === "year" ? ui.price.perYear : "";
     return `<span class="rgd-price"><small>${ui.price.from}</small> ${euros(l, p.price.amount)}<small>${per}</small></span>`;
   }
   const [first, next] = p.price.tiers;
-  const label = c[p.id].priceLabels?.[1]?.toLowerCase() ?? "";
-  return `<span class="rgd-price">${euros(l, first.amount)} <small>${esc(`· ${euros(l, next.amount)}${ui.price.perYear} ${label}`)}</small></span>`;
+  return `<span class="rgd-price">${euros(l, first.amount)} <small>${l === "es" ? "el primer año, luego" : "first year, then"} ${euros(l, next.amount)}${ui.price.perYear}</small></span>`;
 }
 
 function card(p: Product): string {
@@ -259,6 +265,18 @@ var BY_SLUG=${JSON.stringify(
 var PHOTO=${JSON.stringify(
   Object.fromEntries(products.flatMap((p) => [...new Set([es.products[p.id].slug, en.products[p.id].slug, ...(WOO_SLUGS[p.id] ?? [])])].map((s) => [s, p.id]))),
 )};
+/* Importes de una tarjeta de WooCommerce, en orden: cuota, alta */
+var amounts=function(li){return q('.price .woocommerce-Price-amount',li).map(function(a){return parseFloat(a.textContent.replace(/[^0-9.,]/g,'').replace(/[.,](?=\d{3}(\D|$))/g,'').replace(',','.'))}).join(',')};
+/* Protección de datos: mientras WooCommerce cobre la tarifa antigua, se muestra la tarjeta del catálogo */
+woo=woo.filter(function(li){
+  if(slugOf(li)!=='${OLD_PRICE.slug}'||amounts(li)!=='${OLD_PRICE.amounts}')return true;
+  li.parentNode.removeChild(li);return false;
+});
+/* Con la tarifa nueva, se explica igual que en la web */
+woo.forEach(function(li){
+  var p=li.querySelector('.price');
+  if(p&&slugOf(li)==='${OLD_PRICE.slug}'&&amounts(li)==='${NEW_PRICE}')p.innerHTML=es?${JSON.stringify(price("es", products.find((p) => p.id === "data-protection")!))}:${JSON.stringify(price("en", products.find((p) => p.id === "data-protection")!))};
+});
 var slugs=woo.map(slugOf);
 /* Un servicio dado de alta en WooCommerce sustituye a su tarjeta del catálogo */
 cards=cards.filter(function(c){
