@@ -49,4 +49,4 @@ Para regenerar los archivos tras cambiar el catálogo de la web: `npx tsx script
 
 ## Protección de datos: 180 € el primer año, luego 150 €/año
 En WooCommerce equivale a una suscripción de **150 € cada año** con **30 € de alta** (150 + 30 = 180 en el primer pago).
-Mientras el producto siga a 2,50 €/mes + 120 €, la página lo sustituye por la tarjeta de la web, que lleva al importe personalizado. Al cambiarlo, aparece solo el producto de WooCommerce.
+Hecho el 25/12/2026. Para que el primer pago sea de 180 €, el producto está excluido de YITH > Subscription > Renewal synchronization: ahí la opción activa no cobra la primera cuota al contratar, solo el alta.
