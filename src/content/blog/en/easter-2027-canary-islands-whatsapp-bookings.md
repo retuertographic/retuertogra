@@ -6,7 +6,6 @@ summary: Holy Week 2027 runs from 21 to 28 March, with public holidays in the Ca
 date: 2027-02-02
 category: automation
 product: whatsapp-chatbot
-aiImage: true
 ---
 It's ten at night and someone asks on WhatsApp: "Hi, do you have anything for Easter?" They've sent the same message to three places. The first to reply with dates, a price and a clear way to book has a real head start. Whoever answers the next morning with "How can we help?" will be too late.
 

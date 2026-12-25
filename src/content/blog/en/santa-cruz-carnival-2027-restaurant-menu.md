@@ -6,7 +6,6 @@ summary: The Santa Cruz street Carnival runs from 19 to 28 February 2027, two we
 date: 2027-01-05
 category: pos
 product: menu-pos-sync
-aiImage: true
 ---
 With the street packed and people three deep at the bar, nobody has time to explain that the sandwich has run out or that the menu shows last year's price. Carnival is won before it starts, and part of it is won on the menu. This year it also pays to check the calendar.
 

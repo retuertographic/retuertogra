@@ -4,9 +4,10 @@ Decisión del cliente: **no generar imágenes con IA**; usar solo fotografías d
 stock (Magnific/Freepik, `stock_search` + `stock_download`, licencia gratuita, sin
 IA) o fotos reales del cliente.
 
-Excepción (diciembre de 2026): los artículos de fechas de Canarias (`fecha-*`)
-usan fotos generadas con IA en Magnific, porque no hay stock que las represente.
-Llevan `aiImage: true` y muestran la nota «Imagen generada con IA».
+Excepción cerrada (diciembre de 2026): las cinco fotos `fecha-*` ya publicadas o
+programadas (FITUR, Carnaval, Los Indianos, festivos y Semana Santa) son de IA y el
+cliente aceptó dejarlas. No se generan más: todo lo nuevo, solo stock o real, y sin
+etiquetas de «imagen generada con IA».
 
 ## Estado (diciembre de 2026)
 

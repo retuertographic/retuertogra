@@ -6,7 +6,6 @@ summary: Los Indianos 2027 findet am Montag, 8. Februar in Santa Cruz de La Palm
 date: 2027-01-12
 category: automation
 product: voice-agent
-aiImage: true
 ---
 Karnevalsmontag, elf Uhr vormittags. Die Straße trägt Weiß, das Lokal ist voll, und das Telefon klingelt zum vierten Mal in zehn Minuten. Jemand möchte wissen, ob noch ein Tisch frei ist, ob die Küche noch geöffnet hat oder ob er seinen Koffer abstellen kann. Nimmt niemand ab, ruft er beim Nächsten auf der Liste an.
 

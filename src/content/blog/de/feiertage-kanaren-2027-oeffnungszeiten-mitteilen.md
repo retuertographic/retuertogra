@@ -6,7 +6,6 @@ summary: 2027 haben die Kanaren elf gemeinsame Feiertage, einen eigenen je Insel
 date: 2027-01-19
 category: automation
 product: whatsapp-chatbot
-aiImage: true
 ---
 „Haben Sie heute geöffnet?“ Diese Frage kommt an jedem Feiertag, und auf den Kanaren ist die Antwort nicht einfach: Am 2. Februar steht Teneriffa still, während Gran Canaria arbeitet, und der Karnevalsdienstag ist nicht in jeder Gemeinde am selben Datum frei. Wer auf mehreren Inseln verkauft, sollte die Termine zur Hand haben.
 

@@ -6,7 +6,6 @@ summary: El Carnaval de Santa Cruz sale a la calle del 19 al 28 de febrero de 20
 date: 2027-01-05
 category: pos
 product: menu-pos-sync
-aiImage: true
 ---
 Con la calle llena y tres filas en la barra, nadie tiene tiempo de explicar que ese bocadillo se acabó o que el precio de la carta es el del año pasado. El Carnaval se gana antes de que empiece, y una parte se gana en la carta. Este año, además, conviene mirar bien el calendario.
 

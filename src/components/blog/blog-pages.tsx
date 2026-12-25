@@ -219,7 +219,6 @@ export function ArticlePage({ locale, slug }: { locale: Locale; slug: string }) 
               </div>
             )}
           </div>
-          {post.image && post.aiImage && <p className="mt-2 font-figtree text-xs text-muted">{ui.aiImage}</p>}
 
           <div className="mt-10 grid gap-10 min-[1025px]:mt-14 min-[1025px]:grid-cols-[minmax(0,1fr)_320px] min-[1025px]:gap-16">
             <div className="min-w-0">

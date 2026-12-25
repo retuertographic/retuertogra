@@ -17,7 +17,6 @@ import { blogHref, glossaryHref } from "./registry";
 //   product   related shop product id (optional)
 //   image     fallback photo in public/sites/retuertographicdesign/images (optional);
 //             the article's own stock photo, images/stock/blog/<id>.webp, wins when present
-//   aiImage   "true" when the photo was generated with AI (shows a note under it)
 //
 // Scheduling: an article dated in the future is left out of production builds
 // until that day (Canary Islands time). .github/workflows/publish-scheduled.yml
@@ -39,7 +38,6 @@ export type PostMeta = {
   category: CategoryId;
   product?: ProductId;
   image?: string;
-  aiImage?: boolean;
   minutes: number;
   href: string;
 };
@@ -155,7 +153,6 @@ function render(locale: Locale, slug: string, { data, body }: { data: Record<str
     category: data.category as CategoryId,
     product: (data.product || undefined) as ProductId | undefined,
     image: articlePhoto(data.id ?? slug) ?? (data.image ? `${ASSET_BASE}/${data.image}` : undefined),
-    aiImage: data.aiImage === "true",
     minutes: Math.max(1, Math.ceil(words / 200)),
     href: blogHref(locale, slug),
     html: marked.parse(withTerms, { async: false }),

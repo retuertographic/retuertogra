@@ -6,7 +6,6 @@ summary: Antes de FITUR 2027 (del 20 al 24 de enero), tu web debe explicar en se
 date: 2026-12-29
 category: web
 product: custom-website
-aiImage: true
 ---
 FITUR se celebra en IFEMA Madrid del 20 al 24 de enero de 2027: los tres primeros días son para profesionales y el fin de semana abre al público. Allí se reparten tarjetas y se cierran reuniones, pero casi todas acaban igual: alguien saca el móvil y busca tu web. Lo que encuentre decide si te escribe o pasa al siguiente. Y eso vale también si no viajas a Madrid, porque en esas semanas mucha gente está decidiendo sus próximas vacaciones.
 

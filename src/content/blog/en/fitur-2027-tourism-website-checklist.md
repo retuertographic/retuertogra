@@ -6,7 +6,6 @@ summary: Before FITUR 2027 (20 to 24 January), your website should explain in se
 date: 2026-12-29
 category: web
 product: custom-website
-aiImage: true
 ---
 FITUR takes place at IFEMA Madrid from 20 to 24 January 2027. The first three days are for the trade, and the weekend is open to the public. Cards are exchanged and meetings are closed, but most of them end the same way: someone takes out a phone and looks up your website. What they find decides whether they write to you or move on. That holds even if you are not travelling to Madrid, because many people are choosing their next holiday in those weeks.
 

@@ -6,7 +6,6 @@ summary: Vor der FITUR 2027 (20. bis 24. Januar) sollte Ihre Website in Sekunden
 date: 2026-12-29
 category: web
 product: custom-website
-aiImage: true
 ---
 Die FITUR findet vom 20. bis 24. Januar 2027 auf dem Messegelände IFEMA in Madrid statt. Die ersten drei Tage gehören dem Fachpublikum, am Wochenende ist sie für alle geöffnet. Dort werden Visitenkarten getauscht und Gespräche geführt, doch die meisten enden gleich: Jemand nimmt das Handy und sucht Ihre Website. Was er findet, entscheidet, ob er Ihnen schreibt oder weitersucht. Das gilt auch, wenn Sie nicht nach Madrid reisen, denn in diesen Wochen planen viele ihren nächsten Urlaub.
 

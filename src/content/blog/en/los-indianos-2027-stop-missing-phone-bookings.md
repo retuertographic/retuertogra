@@ -6,7 +6,6 @@ summary: Los Indianos 2027 is on Monday 8 February in Santa Cruz de La Palma. To
 date: 2027-01-12
 category: automation
 product: voice-agent
-aiImage: true
 ---
 Carnival Monday, eleven in the morning. The street is dressed in white, the dining room is full and the phone rings for the fourth time in ten minutes. The caller wants to know if there's a table left, if the kitchen is still open or if they can drop off a suitcase. If nobody answers, they'll ring the next place on the list.
 

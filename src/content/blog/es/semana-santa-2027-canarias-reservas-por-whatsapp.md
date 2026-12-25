@@ -6,7 +6,6 @@ summary: La Semana Santa de 2027 va del 21 al 28 de marzo, con festivo en Canari
 date: 2027-02-02
 category: automation
 product: whatsapp-chatbot
-aiImage: true
 ---
 Son las diez de la noche y alguien pregunta por WhatsApp: «Hola, ¿tienen algo para Semana Santa?». Ha escrito lo mismo a tres sitios. El primero que le conteste con fechas, precio y una forma clara de reservar tiene mucho ganado. El que responda a la mañana siguiente con un «dígame» llegará tarde.
 

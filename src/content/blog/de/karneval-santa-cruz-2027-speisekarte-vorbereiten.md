@@ -6,7 +6,6 @@ summary: Der Straßenkarneval von Santa Cruz läuft vom 19. bis 28. Februar 2027
 date: 2027-01-05
 category: pos
 product: menu-pos-sync
-aiImage: true
 ---
 Wenn die Straße voll ist und die Gäste in drei Reihen an der Bar stehen, hat niemand Zeit zu erklären, dass das Sandwich aus ist oder die Karte den Preis vom Vorjahr zeigt. Der Karneval wird vorher gewonnen, zum Teil auf der Speisekarte. Diesmal lohnt sich auch ein genauer Blick in den Kalender.
 

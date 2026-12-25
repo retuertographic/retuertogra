@@ -6,7 +6,6 @@ summary: In 2027 the Canary Islands have eleven shared public holidays, one for 
 date: 2027-01-19
 category: automation
 product: whatsapp-chatbot
-aiImage: true
 ---
 "Are you open today?" It's the question every public holiday brings, and in the Canary Islands the answer isn't simple: on 2 February Tenerife stops and Gran Canaria works, and the Carnival Tuesday holiday isn't on the same date in every municipality. If you sell on more than one island, keep these dates handy.
 

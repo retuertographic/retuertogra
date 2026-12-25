@@ -6,7 +6,6 @@ summary: Canarias tiene en 2027 once festivos comunes, uno propio de cada isla y
 date: 2027-01-19
 category: automation
 product: whatsapp-chatbot
-aiImage: true
 ---
 «¿Hoy abren?» Es la pregunta que más se repite en cada festivo, y en Canarias tiene truco: el 2 de febrero se para en Tenerife y se trabaja en Gran Canaria, y el martes de Carnaval no cae el mismo día en todos los municipios. Si vendes en más de una isla, conviene tener las fechas a mano.
 

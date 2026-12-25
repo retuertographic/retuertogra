@@ -6,7 +6,6 @@ summary: Los Indianos 2027 son el lunes 8 de febrero en Santa Cruz de La Palma. 
 date: 2027-01-12
 category: automation
 product: voice-agent
-aiImage: true
 ---
 Lunes de Carnaval, once de la mañana. La calle va de blanco, el comedor está lleno y el teléfono suena por cuarta vez en diez minutos. Quien llama quiere saber si queda mesa, si la cocina sigue abierta o si puede dejar la maleta. Si nadie contesta, llamará al siguiente de la lista.
 

@@ -6,7 +6,6 @@ summary: Die Karwoche 2027 dauert vom 21. bis 28. März, auf den Kanaren sind Do
 date: 2027-02-02
 category: automation
 product: whatsapp-chatbot
-aiImage: true
 ---
 Es ist zehn Uhr abends, und jemand fragt per WhatsApp: „Hallo, haben Sie über Ostern noch etwas frei?“ Dieselbe Nachricht ging an drei Anbieter. Wer zuerst mit Terminen, Preis und einem klaren Buchungsweg antwortet, ist im Vorteil. Wer sich am nächsten Morgen mit „Wie können wir helfen?“ meldet, kommt zu spät.
 
