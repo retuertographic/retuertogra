@@ -1,5 +1,5 @@
 /**
- * Builds the WooCommerce shop page (docs/elementor/tienda/) for Elementor + ShopLentor.
+ * Builds the WooCommerce shop page (docs/elementor/tienda/) for Elementor + Templately.
  * Run: npx tsx scripts/elementor-shop.ts
  *
  * One template serves both languages: texts carry lang="es" / lang="en" and CSS shows
