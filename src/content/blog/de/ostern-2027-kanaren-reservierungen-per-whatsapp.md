@@ -27,7 +27,7 @@ Buchungen per WhatsApp scheitern fast immer am selben Punkt: zu viel Hin und Her
 
 1. **Begrüßen und nur das Nötigste fragen**: Reisedaten, Personenzahl und bei Kindern das Alter.
 2. **Etwas Konkretes anbieten**: ein oder zwei Möglichkeiten mit Endpreis und Leistungen. Fünf erschweren die Entscheidung.
-3. **Den Buchungsweg erklären**: Anzahlung, Zahlungslink und wie lange Sie den Platz freihalten.
+3. **Den Buchungsweg erklären**: Anzahlung, [[Zahlungslink|enlace-pago]] und wie lange Sie den Platz freihalten.
 4. **Schriftlich bestätigen**: Tag, Uhrzeit, Ort, Betrag, Stornierung und eine Telefonnummer für den Notfall.
 
 Fragen Sie im Chat nie nach Kartendaten. Senden Sie einen sicheren Zahlungslink oder kassieren Sie bei der Ankunft.
@@ -51,12 +51,12 @@ Ihr Team kümmert sich um Gruppen, Sonderwünsche und Preisfragen. Ist jedes Ges
 
 ## Warum sich Direktbuchungen lohnen
 
-Bei einer Direktbuchung zahlen Sie keine Vermittlungsprovision und sprechen von Anfang an selbst mit dem Gast. Machen Sie es ihm leicht, Ihnen zu schreiben:
+Bei einer [[Direktbuchung|reserva-directa]] zahlen Sie keine Vermittlungsprovision und sprechen von Anfang an selbst mit dem Gast. Machen Sie es ihm leicht, Ihnen zu schreiben:
 
 - **WhatsApp-Button auf der Website**, auf dem Handy gut sichtbar und mit vorbereitetem Text wie „Ich möchte Informationen für Ostern“.
-- **Link im Google-Profil** und in der Instagram-Biografie.
+- **Link im [[Google-Profil|perfil-empresa-google]]** und in der Instagram-Biografie.
 - **[[QR-Code|codigo-qr]]** an der Rezeption, auf der Speisekarte oder im Ausflugsprospekt.
-- **Eine Osterseite** mit Terminen, Preisen und Hinweisen für Regen oder hohen Wellengang.
+- **Eine [[Osterseite|landing-page]]** mit Terminen, Preisen und Hinweisen für Regen oder hohen Wellengang.
 
 ## Woche für Woche bis März
 

@@ -19,7 +19,7 @@ Las llamadas no llegan solo ese día. Empiezan semanas antes, con el alojamiento
 
 Un [[agente de voz con IA|agente-voz]] atiende con voz natural y contesta lo que se repite, también cuando tu equipo tiene las manos ocupadas:
 
-- **Horario especial**: a qué hora abres, si paras entre turnos y cuándo cierra la cocina.
+- **[[Horario especial|horario-especial]]**: a qué hora abres, si paras entre turnos y cuándo cierra la cocina.
 - **Disponibilidad**: comprueba si queda mesa o habitación y toma la reserva, siempre que esté conectado a tu agenda.
 - **Cómo llegar**: calles cortadas, dónde aparcar y dónde dejar el equipaje.
 - **Condiciones**: anticipo, cancelación y número máximo de personas.
@@ -32,7 +32,7 @@ Un [[agente de voz con IA|agente-voz]] atiende con voz natural y contesta lo que
 - **Alergias graves** y necesidades de accesibilidad.
 - **Quejas**, y cualquier llamada en la que el cliente pida hablar con alguien.
 
-Decide a qué teléfono pasa cada caso y quién lo lleva encima el día 8. Si esa persona va a estar en la barra con música, es mejor que el agente tome nota y alguien devuelva la llamada en un rato tranquilo.
+Decide a qué teléfono [[pasa cada caso|derivacion-persona]] y quién lo lleva encima el día 8. Si esa persona va a estar en la barra con música, es mejor que el agente tome nota y alguien devuelva la llamada en un rato tranquilo.
 
 ## Lo que necesitas preparar
 

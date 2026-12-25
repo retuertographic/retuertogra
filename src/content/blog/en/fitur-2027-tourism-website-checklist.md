@@ -16,7 +16,7 @@ A first-time visitor needs three answers without scrolling: what you offer, whic
 ## What a tourism website can't do without
 
 - **A booking or enquiry button always within reach**, on mobile too.
-- **Your customers' languages**, reviewed by a person. In the Canary Islands, English and German usually come first.
+- **[[Your customers' languages|web-multilingue]]**, reviewed by a person. In the Canary Islands, English and German usually come first.
 - **Real, current photos** of the place, room or tour.
 - **Guide prices, what is included and cancellation terms.** Missing information creates doubt.
 - **Directions**, with a map, parking and travel time from the airport or port.
@@ -31,7 +31,7 @@ An agency or tour operator is not looking for the same things as a traveller. Pr
 A good new website can't be improvised in a few days. This is what you can have ready before the fair:
 
 1. **Send a test enquiry** from every form and check that it arrives.
-2. **Update phone, opening hours, prices and season** on the website and on your Google profile.
+2. **Update phone, opening hours, prices and season** on the website and on your [[Google profile|perfil-empresa-google]].
 3. **Replace the first three photos** with the best ones you have.
 4. **Review the English version**, especially the home and booking pages.
 5. **Publish the trade page** and create its QR code.

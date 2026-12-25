@@ -35,7 +35,7 @@ Sie müssen nicht alles anbieten. Wählen Sie Gerichte, die schnell fertig sind,
 
 ## Derselbe Preis an der Bar, auf der Website und in der QR-Karte
 
-Der typische Fehler: Die Karnevalskarte hängt als Plakat, und der Rest wird vergessen. Gäste sehen in der [[digitalen Speisekarte|carta-digital]] einen Preis und auf der Rechnung einen anderen. Ist die Karte mit dem [[Kassensystem|tpv]] synchronisiert, ändern Sie den Preis einmal, und er erreicht alle Kanäle. Falls nicht, notieren Sie alle Orte, an denen Ihre Karte steht, und bestimmen Sie eine Person für die Aktualisierung.
+Der typische Fehler: Die Karnevalskarte hängt als Plakat, und der Rest wird vergessen. Gäste sehen in der [[digitalen Speisekarte|carta-digital]] einen Preis und auf der Rechnung einen anderen. Ist die Karte mit dem [[Kassensystem|tpv]] [[synchronisiert|sincronizacion]], ändern Sie den Preis einmal, und er erreicht alle Kanäle. Falls nicht, notieren Sie alle Orte, an denen Ihre Karte steht, und bestimmen Sie eine Person für die Aktualisierung.
 
 ## Wenn etwas ausverkauft ist
 

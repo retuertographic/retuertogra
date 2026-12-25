@@ -58,9 +58,9 @@ Liegt Ihr Betrieb in einer anderen Gemeinde, hilft diese [Liste der lokalen Feie
 
 ## Wo Sie informieren sollten
 
-1. **Google**: Tragen Sie jedes Datum im Unternehmensprofil als besondere Öffnungszeit ein. Dort schauen die meisten zuerst nach. Mehr dazu im [Leitfaden zum Unternehmensprofil](post:seo-perfil-google).
+1. **Google**: Tragen Sie jedes Datum im [[Unternehmensprofil|perfil-empresa-google]] als [[besondere Öffnungszeit|horario-especial]] ein. Dort schauen die meisten zuerst nach. Mehr dazu im [Leitfaden zum Unternehmensprofil](post:seo-perfil-google).
 2. **Ihre Website**: ein kurzer Hinweis ganz oben, mit Tag und Uhrzeit der Wiederöffnung.
-3. **WhatsApp**: eine automatische Antwort, auch wenn niemand da ist.
+3. **WhatsApp**: eine [[automatische Antwort|respuesta-automatica]], auch wenn niemand da ist.
 4. **Die Tür**: ein einfaches Schild, denn manche kommen vorbei, ohne aufs Handy zu schauen.
 
 Alle vier sollten dasselbe sagen. Geben Sie einer Person die Verantwortung, damit sich Website und Google nicht widersprechen.

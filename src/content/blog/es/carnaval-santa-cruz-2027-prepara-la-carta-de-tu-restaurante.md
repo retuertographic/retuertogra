@@ -35,7 +35,7 @@ No necesitas ofrecer lo de siempre. Elige platos que salgan rápido, se coman de
 
 ## El mismo precio en la barra, en la web y en el QR
 
-El error típico es crear la carta de Carnaval en un cartel y olvidarse del resto. El cliente mira la [[carta digital|carta-digital]] desde la calle, ve un precio y en la cuenta le aparece otro. Si la carta está sincronizada con el [[TPV|tpv]], cambias el precio una vez y llega a todos los canales. Si aún no lo está, haz una lista de los sitios donde aparece tu carta y nombra a una persona que los actualice todos.
+El error típico es crear la carta de Carnaval en un cartel y olvidarse del resto. El cliente mira la [[carta digital|carta-digital]] desde la calle, ve un precio y en la cuenta le aparece otro. Si la carta está [[sincronizada|sincronizacion]] con el [[TPV|tpv]], cambias el precio una vez y llega a todos los canales. Si aún no lo está, haz una lista de los sitios donde aparece tu carta y nombra a una persona que los actualice todos.
 
 ## Qué hacer cuando algo se agota
 

@@ -19,7 +19,7 @@ Calls don't only come on the day. They start weeks earlier, with rooms and group
 
 An [[AI voice agent|agente-voz]] speaks naturally and answers what gets asked again and again, even when your team has their hands full:
 
-- **Special opening hours**: when you open, whether you close between sittings and when the kitchen stops.
+- **[[Special opening hours|horario-especial]]**: when you open, whether you close between sittings and when the kitchen stops.
 - **Availability**: it checks for a table or room and takes the booking, as long as it's connected to your diary.
 - **Directions**: closed streets, parking and where to leave luggage.
 - **Terms**: deposit, cancellation and maximum group size.
@@ -32,7 +32,7 @@ An [[AI voice agent|agente-voz]] speaks naturally and answers what gets asked ag
 - **Serious allergies** and accessibility needs.
 - **Complaints**, and any call where the customer asks for a person.
 
-Decide which phone each case goes to and who carries it on the 8th. If that person will be behind the bar with music playing, it's better for the agent to take a note and for someone to call back at a quieter moment.
+Decide which phone [[each case goes to|derivacion-persona]] and who carries it on the 8th. If that person will be behind the bar with music playing, it's better for the agent to take a note and for someone to call back at a quieter moment.
 
 ## What you need to prepare
 

@@ -27,7 +27,7 @@ WhatsApp bookings are nearly always lost for the same reason: too much back and 
 
 1. **Say hello and ask only for the essentials**: dates, number of people and, if there are children, their ages.
 2. **Offer something specific**: one or two options with the final price and what's included. Five options are hard to choose from.
-3. **Explain how to book**: deposit, payment link and how long you'll hold the place.
+3. **Explain how to book**: deposit, [[payment link|enlace-pago]] and how long you'll hold the place.
 4. **Confirm in writing**: day, time, place, amount, cancellation and a phone number in case something comes up.
 
 Never ask for card details in the chat. Send a secure payment link or take payment on arrival.
@@ -51,12 +51,12 @@ Your team keeps the groups, special requests and questions about price. With eve
 
 ## Why direct bookings are worth it
 
-With a direct booking you don't pay an intermediary's commission, and you talk to the customer from the start. Make it easy for them to write to you:
+With a [[direct booking|reserva-directa]] you don't pay an intermediary's commission, and you talk to the customer from the start. Make it easy for them to write to you:
 
 - **A WhatsApp button on your website**, visible on mobile and with a message already written, such as "I'd like information for Easter".
-- **A link on your Google profile** and in your Instagram bio.
+- **A link on your [[Google profile|perfil-empresa-google]]** and in your Instagram bio.
 - **A [[QR code|codigo-qr]]** at reception, on the menu or on the tour leaflet.
-- **An Easter page** with dates, prices and what happens if it rains or the sea is rough.
+- **An [[Easter page|landing-page]]** with dates, prices and what happens if it rains or the sea is rough.
 
 ## What to do each week until March
 

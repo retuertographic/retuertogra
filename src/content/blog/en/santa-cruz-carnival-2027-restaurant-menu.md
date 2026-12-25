@@ -35,7 +35,7 @@ You don't need to offer everything. Choose dishes that come out fast, can be eat
 
 ## The same price at the bar, on the website and on the QR menu
 
-The classic mistake is to put the Carnival menu on a poster and forget the rest. Guests check the [[digital menu|carta-digital]] from the street, see one price and find another on the bill. If the menu is synced with your [[POS|tpv]], you change the price once and it reaches every channel. If it isn't yet, list every place your menu appears and name one person to update them all.
+The classic mistake is to put the Carnival menu on a poster and forget the rest. Guests check the [[digital menu|carta-digital]] from the street, see one price and find another on the bill. If the menu is [[synced|sincronizacion]] with your [[POS|tpv]], you change the price once and it reaches every channel. If it isn't yet, list every place your menu appears and name one person to update them all.
 
 ## What to do when something runs out
 

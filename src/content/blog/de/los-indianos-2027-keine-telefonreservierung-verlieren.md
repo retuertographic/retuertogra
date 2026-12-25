@@ -19,7 +19,7 @@ Die Anrufe kommen nicht nur an diesem Tag. Sie beginnen Wochen vorher mit Zimmer
 
 Ein [[KI-Sprachagent|agente-voz]] spricht natürlich und beantwortet, was immer wieder gefragt wird, auch wenn Ihr Team alle Hände voll zu tun hat:
 
-- **Sonderöffnungszeiten**: wann Sie öffnen, ob Sie zwischendurch schließen und wann die Küche endet.
+- **[[Sonderöffnungszeiten|horario-especial]]**: wann Sie öffnen, ob Sie zwischendurch schließen und wann die Küche endet.
 - **Verfügbarkeit**: Er prüft, ob ein Tisch oder Zimmer frei ist, und nimmt die Reservierung auf, sofern er mit Ihrem Kalender verbunden ist.
 - **Anfahrt**: gesperrte Straßen, Parkplätze und Gepäckaufbewahrung.
 - **Bedingungen**: Anzahlung, Stornierung und maximale Gruppengröße.
@@ -32,7 +32,7 @@ Ein [[KI-Sprachagent|agente-voz]] spricht natürlich und beantwortet, was immer 
 - **Schwere Allergien** und Fragen zur Barrierefreiheit.
 - **Beschwerden** und jeder Anruf, bei dem der Gast mit einem Menschen sprechen möchte.
 
-Legen Sie fest, an welches Telefon welcher Fall geht und wer es am 8. bei sich trägt. Steht diese Person bei lauter Musik an der Theke, sollte der Agent besser eine Notiz aufnehmen und jemand in einem ruhigen Moment zurückrufen.
+Legen Sie fest, an welches Telefon [[welcher Fall geht|derivacion-persona]] und wer es am 8. bei sich trägt. Steht diese Person bei lauter Musik an der Theke, sollte der Agent besser eine Notiz aufnehmen und jemand in einem ruhigen Moment zurückrufen.
 
 ## Was Sie vorbereiten müssen
 

@@ -27,7 +27,7 @@ Una reserva por WhatsApp se pierde casi siempre por el mismo motivo: demasiadas 
 
 1. **Saluda y pide lo justo**: fechas, número de personas y, si hay niños, sus edades.
 2. **Propón algo concreto**: una o dos opciones con precio final y lo que incluyen. Cinco opciones obligan a pensar.
-3. **Explica cómo se reserva**: anticipo, enlace de pago y hasta cuándo guardas el sitio.
+3. **Explica cómo se reserva**: anticipo, [[enlace de pago|enlace-pago]] y hasta cuándo guardas el sitio.
 4. **Confirma por escrito**: día, hora, lugar, importe, cancelación y un teléfono para imprevistos.
 
 No pidas nunca los datos de la tarjeta por el chat. Envía un enlace de pago seguro o cobra al llegar.
@@ -51,12 +51,12 @@ Tu equipo se queda con los grupos, las peticiones especiales y las dudas sobre p
 
 ## Por qué te interesa la reserva directa
 
-En una reserva directa no pagas la comisión de un intermediario y hablas con el cliente desde el principio. Para que te escriba a ti, pónselo fácil:
+En una [[reserva directa|reserva-directa]] no pagas la comisión de un intermediario y hablas con el cliente desde el principio. Para que te escriba a ti, pónselo fácil:
 
 - **Botón de WhatsApp en la web**, visible en el móvil y con un mensaje ya escrito, como «Quiero información para Semana Santa».
-- **Enlace en tu perfil de Google** y en la biografía de Instagram.
+- **Enlace en tu [[perfil de Google|perfil-empresa-google]]** y en la biografía de Instagram.
 - **[[Código QR|codigo-qr]]** en recepción, en la carta o en el folleto de la excursión.
-- **Una página de Semana Santa** con fechas, precios y qué pasa si llueve o hay mala mar.
+- **Una [[página de Semana Santa|landing-page]]** con fechas, precios y qué pasa si llueve o hay mala mar.
 
 ## Qué hacer cada semana hasta marzo
 

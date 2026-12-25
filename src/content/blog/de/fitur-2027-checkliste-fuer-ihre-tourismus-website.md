@@ -16,7 +16,7 @@ Wer zum ersten Mal kommt, braucht ohne Scrollen drei Antworten: was Sie anbieten
 ## Was auf einer Tourismus-Website nicht fehlen darf
 
 - **Ein Buchungs- oder Anfragebutton, der immer erreichbar ist**, auch auf dem Handy.
-- **Die Sprachen Ihrer Gäste**, von einem Menschen geprüft. Auf den Kanaren sind das neben Spanisch meist zuerst Englisch und Deutsch.
+- **[[Die Sprachen Ihrer Gäste|web-multilingue]]**, von einem Menschen geprüft. Auf den Kanaren sind das neben Spanisch meist zuerst Englisch und Deutsch.
 - **Echte, aktuelle Fotos** von Ort, Zimmer oder Ausflug.
 - **Richtpreise, enthaltene Leistungen und Stornobedingungen.** Fehlende Angaben wecken Zweifel.
 - **Anfahrt** mit Karte, Parkmöglichkeiten und Fahrzeit ab Flughafen oder Hafen.
@@ -31,7 +31,7 @@ Eine Agentur oder ein Reiseveranstalter sucht etwas anderes als ein Urlauber. Be
 Eine gute neue Website lässt sich nicht in wenigen Tagen improvisieren. Das können Sie vor der Messe schaffen:
 
 1. **Senden Sie eine Testanfrage** über jedes Formular und prüfen Sie, ob sie ankommt.
-2. **Aktualisieren Sie Telefon, Öffnungszeiten, Preise und Saison** auf der Website und im Google-Profil.
+2. **Aktualisieren Sie Telefon, Öffnungszeiten, Preise und Saison** auf der Website und im [[Google-Profil|perfil-empresa-google]].
 3. **Ersetzen Sie die ersten drei Fotos** durch Ihre besten.
 4. **Prüfen Sie die englische Version**, vor allem Startseite und Buchungsseite.
 5. **Veröffentlichen Sie die Seite für Fachbesucher** und erstellen Sie den QR-Code.

@@ -16,7 +16,7 @@ Quien llega por primera vez necesita tres respuestas sin tener que bajar por la 
 ## Lo que no puede faltar en una web turística
 
 - **Un botón de reserva o consulta siempre a mano**, también al navegar con el móvil.
-- **Versión en los idiomas de tus clientes**, revisada por una persona. Inglés y alemán suelen ser los primeros en Canarias.
+- **[[Versión en los idiomas de tus clientes|web-multilingue]]**, revisada por una persona. Inglés y alemán suelen ser los primeros en Canarias.
 - **Fotos reales y actuales** del sitio, la habitación o la excursión, sin imágenes que prometan otra cosa.
 - **Precios orientativos, qué incluye y condiciones de cancelación.** Lo que no se encuentra genera dudas.
 - **Cómo llegar**, con mapa, aparcamiento y tiempo desde el aeropuerto o el puerto.
@@ -31,7 +31,7 @@ Una agencia o un turoperador no busca lo mismo que un viajero. Prepara una pági
 Una web nueva bien hecha no se improvisa en unos días. Lo que sí puedes dejar listo antes de la feria es esto:
 
 1. **Envía una consulta de prueba** desde cada formulario y comprueba que llega.
-2. **Actualiza teléfono, horario, precios y temporada** en la web y en tu perfil de Google.
+2. **Actualiza teléfono, horario, precios y temporada** en la web y en tu [[perfil de Google|perfil-empresa-google]].
 3. **Cambia las tres primeras fotos** por las mejores que tengas.
 4. **Revisa la versión en inglés**, sobre todo la portada y la página de reservas.
 5. **Publica la página para profesionales** y genera su código QR.

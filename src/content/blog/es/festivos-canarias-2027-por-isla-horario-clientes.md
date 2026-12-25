@@ -58,9 +58,9 @@ Si tu negocio está en otro municipio, consulta su lista en la [recopilación de
 
 ## Dónde avisar para que lo vean
 
-1. **Google**: añade cada fecha como horario especial en tu perfil de empresa. Es lo primero que mira quien busca si estás abierto. Tienes más detalles en la [guía del perfil de empresa](post:seo-perfil-google).
+1. **Google**: añade cada fecha como [[horario especial|horario-especial]] en tu [[perfil de empresa|perfil-empresa-google]]. Es lo primero que mira quien busca si estás abierto. Tienes más detalles en la [guía del perfil de empresa](post:seo-perfil-google).
 2. **Tu web**: un aviso corto arriba, con el día y la hora de vuelta.
-3. **WhatsApp**: una respuesta automática que conteste aunque no haya nadie.
+3. **WhatsApp**: una [[respuesta automática|respuesta-automatica]] que conteste aunque no haya nadie.
 4. **La puerta**: un cartel sencillo, porque hay quien pasa sin mirar el móvil.
 
 Los cuatro deben decir lo mismo. Pon a una sola persona a cargo y evitarás que la web diga una cosa y Google otra.

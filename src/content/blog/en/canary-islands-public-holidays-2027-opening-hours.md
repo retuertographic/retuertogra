@@ -58,9 +58,9 @@ If your business is elsewhere, check this [list of local holidays](https://diari
 
 ## Where to announce it
 
-1. **Google**: add each date as special hours on your Business Profile. It's the first place people look. There's more in our [Business Profile guide](post:seo-perfil-google).
+1. **Google**: add each date as [[special hours|horario-especial]] on your [[Business Profile|perfil-empresa-google]]. It's the first place people look. There's more in our [Business Profile guide](post:seo-perfil-google).
 2. **Your website**: a short notice at the top, with the day and time you're back.
-3. **WhatsApp**: an automatic reply that answers even when nobody's in.
+3. **WhatsApp**: an [[automatic reply|respuesta-automatica]] that answers even when nobody's in.
 4. **The door**: a simple sign, because some people walk past without checking their phone.
 
 All four should say the same. Put one person in charge, so your website and Google don't contradict each other.

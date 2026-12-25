@@ -113,11 +113,27 @@ export const glossary: GlossaryEntry[] = [
     },
   },
   {
+    id: "derivacion-persona",
+    text: {
+      es: { term: "Derivación a una persona", def: "Paso de una llamada o un chat automático a alguien del equipo cuando el caso lo pide: una queja, un grupo grande o un cliente que quiere hablar con una persona." },
+      en: { term: "Human handoff", def: "Passing an automated call or chat to someone on the team when the case needs it: a complaint, a large group or a customer who asks for a person." },
+      de: { term: "Weiterleitung an einen Menschen", def: "Übergabe eines automatischen Anrufs oder Chats an jemanden im Team, wenn der Fall es verlangt: eine Beschwerde, eine große Gruppe oder ein Kunde, der mit einem Menschen sprechen möchte." },
+    },
+  },
+  {
     id: "dominio",
     text: {
       es: { term: "Dominio", def: "Dirección de una web en internet, como retuertographicdesign.com. Se registra a nombre del titular y se renueva periódicamente." },
       en: { term: "Domain", def: "A website's address on the internet, such as retuertographicdesign.com. It is registered to its owner and renewed periodically." },
       de: { term: "Domain", def: "Die Adresse einer Website im Internet, etwa retuertographicdesign.com. Sie wird auf den Inhaber registriert und regelmäßig verlängert." },
+    },
+  },
+  {
+    id: "email-marketing",
+    text: {
+      es: { term: "Email marketing", def: "Envío de campañas y comunicaciones por correo electrónico a personas que han dado su consentimiento, con el objetivo de informar y vender." },
+      en: { term: "Email marketing", def: "Sending campaigns and messages by email to people who have given their consent, to inform them and drive sales." },
+      de: { term: "E-Mail-Marketing", def: "Versand von Kampagnen und Mitteilungen per E-Mail an Personen, die eingewilligt haben, um zu informieren und zu verkaufen." },
     },
   },
   {
@@ -129,11 +145,11 @@ export const glossary: GlossaryEntry[] = [
     },
   },
   {
-    id: "email-marketing",
+    id: "enlace-pago",
     text: {
-      es: { term: "Email marketing", def: "Envío de campañas y comunicaciones por correo electrónico a personas que han dado su consentimiento, con el objetivo de informar y vender." },
-      en: { term: "Email marketing", def: "Sending campaigns and messages by email to people who have given their consent, to inform them and drive sales." },
-      de: { term: "E-Mail-Marketing", def: "Versand von Kampagnen und Mitteilungen per E-Mail an Personen, die eingewilligt haben, um zu informieren und zu verkaufen." },
+      es: { term: "Enlace de pago", def: "Dirección web que se envía por mensaje o correo para cobrar una compra o un anticipo. El cliente introduce los datos de su tarjeta en una página segura, nunca en el chat." },
+      en: { term: "Payment link", def: "A web address sent by message or email to collect a payment or a deposit. The customer enters their card details on a secure page, never in the chat." },
+      de: { term: "Zahlungslink", def: "Webadresse, die per Nachricht oder E-Mail verschickt wird, um eine Zahlung oder Anzahlung zu erhalten. Die Kartendaten werden auf einer sicheren Seite eingegeben, nie im Chat." },
     },
   },
   {
@@ -150,6 +166,14 @@ export const glossary: GlossaryEntry[] = [
       es: { term: "Geolocalización", def: "Identificación de la ubicación de un dispositivo para mostrar contenidos o servicios según dónde está el usuario." },
       en: { term: "Geolocation", def: "Identifying a device's location in order to show content or services based on where the user is." },
       de: { term: "Geolokalisierung", def: "Bestimmung des Standorts eines Geräts, um Inhalte oder Dienste abhängig vom Aufenthaltsort des Nutzers anzuzeigen." },
+    },
+  },
+  {
+    id: "horario-especial",
+    text: {
+      es: { term: "Horario especial", def: "Horario que se añade al perfil de empresa de Google para fechas concretas, como festivos o fiestas locales, sin cambiar el horario habitual." },
+      en: { term: "Special hours", def: "Opening hours added to a Google Business Profile for specific dates, such as public holidays or local festivals, without changing the regular hours." },
+      de: { term: "Besondere Öffnungszeiten", def: "Öffnungszeiten, die im Google-Unternehmensprofil für bestimmte Tage wie Feiertage oder lokale Feste eingetragen werden, ohne die regulären Zeiten zu ändern." },
     },
   },
   {
@@ -233,6 +257,14 @@ export const glossary: GlossaryEntry[] = [
     },
   },
   {
+    id: "perfil-empresa-google",
+    text: {
+      es: { term: "Perfil de empresa de Google", def: "Ficha gratuita con la que un negocio aparece en Google y en Google Maps: dirección, horario, teléfono, fotos y reseñas." },
+      en: { term: "Google Business Profile", def: "A free listing that shows a business on Google Search and Google Maps, with its address, opening hours, phone number, photos and reviews." },
+      de: { term: "Google-Unternehmensprofil", def: "Kostenloser Eintrag, mit dem ein Betrieb in der Google-Suche und in Google Maps erscheint: Adresse, Öffnungszeiten, Telefon, Fotos und Rezensionen." },
+    },
+  },
+  {
     id: "plugin",
     text: {
       es: { term: "Plugin", def: "Complemento que añade funciones a un CMS o a un programa. Cada plugin debe mantenerse actualizado para no abrir fallos de seguridad." },
@@ -249,11 +281,27 @@ export const glossary: GlossaryEntry[] = [
     },
   },
   {
+    id: "reserva-directa",
+    text: {
+      es: { term: "Reserva directa", def: "Reserva que el cliente hace con el propio negocio, por su web, por teléfono o por WhatsApp, sin pasar por un intermediario que cobre comisión." },
+      en: { term: "Direct booking", def: "A booking the customer makes with the business itself, through its website, by phone or on WhatsApp, without an intermediary that charges commission." },
+      de: { term: "Direktbuchung", def: "Buchung, die der Gast direkt beim Betrieb vornimmt, über die Website, per Telefon oder WhatsApp, ohne Vermittler, der eine Provision verlangt." },
+    },
+  },
+  {
     id: "responsive",
     text: {
       es: { term: "Diseño responsive", def: "Diseño que adapta una web a cualquier tamaño de pantalla, del móvil al ordenador." },
       en: { term: "Responsive design", def: "Design that adapts a website to any screen size, from phone to desktop." },
       de: { term: "Responsive Design", def: "Gestaltung, die eine Website an jede Bildschirmgröße anpasst, vom Handy bis zum Desktop." },
+    },
+  },
+  {
+    id: "respuesta-automatica",
+    text: {
+      es: { term: "Respuesta automática", def: "Mensaje que se envía solo cuando alguien escribe, por ejemplo fuera de horario, para informar de cuándo se contestará o resolver una duda frecuente." },
+      en: { term: "Automatic reply", def: "A message sent on its own when someone writes, for example outside opening hours, to say when they will get an answer or to settle a common question." },
+      de: { term: "Automatische Antwort", def: "Nachricht, die von selbst verschickt wird, wenn jemand schreibt, etwa außerhalb der Öffnungszeiten. Sie nennt den Zeitpunkt der Antwort oder klärt eine häufige Frage." },
     },
   },
   {
@@ -281,6 +329,14 @@ export const glossary: GlossaryEntry[] = [
     },
   },
   {
+    id: "sincronizacion",
+    text: {
+      es: { term: "Sincronización", def: "Mantener los mismos datos en varios sistemas a la vez. Si cambias un precio en el TPV, por ejemplo, se actualiza también en la carta digital y en la web." },
+      en: { term: "Synchronisation", def: "Keeping the same data in several systems at once. If you change a price in the POS, for example, it is also updated on the digital menu and the website." },
+      de: { term: "Synchronisierung", def: "Dieselben Daten in mehreren Systemen gleich halten. Ändern Sie zum Beispiel einen Preis in der Kasse, wird er auch in der digitalen Speisekarte und auf der Website aktualisiert." },
+    },
+  },
+  {
     id: "ssl",
     text: {
       es: { term: "Certificado SSL", def: "Certificado que cifra la conexión entre el navegador y la web. Se reconoce por el candado y la dirección que empieza por https." },
@@ -302,6 +358,14 @@ export const glossary: GlossaryEntry[] = [
       es: { term: "Experiencia de usuario (UX)", def: "Cómo vive una persona el uso de un producto digital: si le resulta fácil, rápido y útil." },
       en: { term: "User experience (UX)", def: "How a person experiences using a digital product: whether it is easy, fast and useful." },
       de: { term: "User Experience (UX)", def: "Wie eine Person die Nutzung eines digitalen Produkts erlebt: ob es einfach, schnell und nützlich ist." },
+    },
+  },
+  {
+    id: "web-multilingue",
+    text: {
+      es: { term: "Web multilingüe", def: "Web con una versión propia en cada idioma, con su dirección y sus textos adaptados, para que cada visitante la lea en el suyo y los buscadores muestren la correcta." },
+      en: { term: "Multilingual website", def: "A website with its own version in each language, with separate addresses and adapted texts, so visitors can read it in theirs and search engines show the right one." },
+      de: { term: "Mehrsprachige Website", def: "Website mit einer eigenen Version je Sprache, mit eigener Adresse und angepassten Texten, damit Besucher sie in ihrer Sprache lesen und Suchmaschinen die richtige anzeigen." },
     },
   },
   {
