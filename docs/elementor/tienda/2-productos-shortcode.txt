@@ -1,1 +1,1 @@
-[products limit="-1" columns="3" orderby="menu_order" order="ASC" visibility="visible"]
+[products limit="-1" columns="3" orderby="menu_order" order="ASC" visibility="visible" cache="false"]

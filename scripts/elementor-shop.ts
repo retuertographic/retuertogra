@@ -238,7 +238,7 @@ ${categories.map((c) => chip(c.id, t(es.categories[c.id].chip, en.categories[c.i
 </div>
 </div>`;
 
-const SHORTCODE = `[products limit="-1" columns="3" orderby="menu_order" order="ASC" visibility="visible"]`;
+const SHORTCODE = `[products limit="-1" columns="3" orderby="menu_order" order="ASC" visibility="visible" cache="false"]`;
 
 /** Runs after the shortcode. nowprocket: WP Rocket must not delay it until the first interaction. */
 const JS = `
