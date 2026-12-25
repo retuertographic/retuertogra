@@ -2,6 +2,14 @@
 
 Una sola plantilla sirve para los dos idiomas: muestra el texto que corresponde al idioma de la página (WPML).
 
+## Estado: montada el 25/12/2026
+- «Retuerto's Shop» en inglés ya lleva este diseño y su versión en español es un **duplicado de WPML**: edita solo la inglesa y la española se actualiza al guardar. Si pulsas «traducir de forma independiente» en la española, deja de sincronizarse.
+- El diseño anterior está en Elementor > Plantillas: «COPIA Retuertos Shop 2026-12-25 (antes del cambio)».
+- En Snippets hay dos fragmentos activos: uno saca los cobros ocultos de los listados públicos y el otro lleva el «Inicio» de las migas a la web principal.
+- No quites `cache="false"` del shortcode: sin él, WooCommerce mezcla los productos de los dos idiomas.
+
+Los pasos siguientes solo hacen falta para volver a montarla.
+
 ## 1. Hacer que se vea la plantilla de Templately
 La condición de «Retuerto's Shop» (Include > Archive > Product Archive) ya es la correcta. El fallo está en la lista de condiciones de Templately: al guardar una con el panel en español, la rehace solo con las plantillas que tienen versión en español, y «Retuerto's Shop» no la tiene.
 
