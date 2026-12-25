@@ -3,6 +3,31 @@ import type { Locale } from "@/i18n/config";
 /** Descriptive alt text for each stock photo, keyed by path under public/sites/retuertographicdesign/images/. */
 export const imageAlts: Record<string, Record<Locale, string>> = {
   // Blog
+  "stock/blog/fecha-carnaval-carta.webp": {
+    es: "Dueña de un bar con purpurina en la cara consulta una tableta en la barra mientras clientes disfrazados brindan detrás",
+    en: "Bar owner with glitter on her face checking a tablet at the counter while costumed customers drink behind her",
+    de: "Barbesitzerin mit Glitzer im Gesicht schaut an der Theke auf ein Tablet, dahinter kostümierte Gäste mit Getränken",
+  },
+  "stock/blog/fecha-festivos-horario.webp": {
+    es: "Tendero con delantal verde escribe en el móvil a la puerta de su tienda, junto a un calendario de pared",
+    en: "Shopkeeper in a green apron typing on his phone at the door of his shop, next to a wall calendar",
+    de: "Ladenbesitzer mit grüner Schürze tippt vor seinem Geschäft auf dem Handy, neben einem Wandkalender",
+  },
+  "stock/blog/fecha-fitur-web.webp": {
+    es: "Hombre trabajando con un portátil en la terraza de una casa rural con palmeras y el mar al fondo",
+    en: "Man working on a laptop on the terrace of a country house with palm trees and the sea in the background",
+    de: "Mann arbeitet am Laptop auf der Terrasse eines Landhauses mit Palmen und Meer im Hintergrund",
+  },
+  "stock/blog/fecha-indianos-voz.webp": {
+    es: "Recepcionista vestido de blanco y con sombrero atiende el teléfono y apunta una reserva, con gente de blanco en la calle",
+    en: "Receptionist in white clothes and a straw hat answering the phone and writing down a booking, with people dressed in white in the street",
+    de: "Rezeptionist in weißer Kleidung mit Strohhut telefoniert und notiert eine Reservierung, draußen weiß gekleidete Menschen",
+  },
+  "stock/blog/fecha-semana-santa-whatsapp.webp": {
+    es: "Pareja sonriente mira un móvil en una terraza con plataneras, montañas y el mar al fondo",
+    en: "Smiling couple looking at a phone on a terrace with banana plants, mountains and the sea behind them",
+    de: "Lächelndes Paar schaut auf einer Terrasse auf ein Handy, dahinter Bananenstauden, Berge und das Meer",
+  },
   "stock/blog/agente-voz.webp": {
     es: "Recepcionista sonriente hablando por teléfono en un mostrador con varios teléfonos y un ordenador",
     en: "Smiling receptionist talking on the phone at a desk with several phones and a computer",

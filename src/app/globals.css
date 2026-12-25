@@ -271,6 +271,7 @@
 .blog-prose table { display: block; width: 100%; overflow-x: auto; border-collapse: collapse; font-size: 15px; }
 .blog-prose th, .blog-prose td { min-width: 160px; padding: 0.7rem 0.9rem; border: 1px solid var(--line); text-align: left; vertical-align: top; }
 .blog-prose th { background: var(--surface); color: var(--ink); font-weight: 600; }
+.blog-prose blockquote { padding: 1rem 1.25rem; border-radius: 16px; background: var(--brand-soft); color: var(--ink); }
 @media (min-width: 1025px) {
   .blog-prose h2 { font-size: 30px; }
   .blog-prose h3 { font-size: 21px; }

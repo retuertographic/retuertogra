@@ -41,6 +41,7 @@ export type BlogUi = {
   relatedService: string;
   viewService: string;
   termsInArticle: string;
+  aiImage: string;
   noResults: string;
   loadMore: string;
   home: { eyebrow: string; title: string; intro: string; viewAll: string };
@@ -75,6 +76,7 @@ export const blogUi: Record<Locale, BlogUi> = {
     relatedService: "Servicio relacionado",
     viewService: "Ver el servicio",
     termsInArticle: "Términos de este artículo",
+    aiImage: "Imagen generada con IA",
     noResults: "No hay artículos en esta categoría todavía.",
     loadMore: "Ver más artículos",
     home: {
@@ -112,6 +114,7 @@ export const blogUi: Record<Locale, BlogUi> = {
     relatedService: "Related service",
     viewService: "View the service",
     termsInArticle: "Terms in this article",
+    aiImage: "AI-generated image",
     noResults: "There are no articles in this category yet.",
     loadMore: "Show more articles",
     home: {
@@ -149,6 +152,7 @@ export const blogUi: Record<Locale, BlogUi> = {
     relatedService: "Passende Leistung",
     viewService: "Leistung ansehen",
     termsInArticle: "Begriffe in diesem Artikel",
+    aiImage: "Mit KI erstelltes Bild",
     noResults: "In dieser Kategorie gibt es noch keine Artikel.",
     loadMore: "Weitere Artikel anzeigen",
     home: {

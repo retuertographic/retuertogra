@@ -17,6 +17,11 @@ import { blogHref, glossaryHref } from "./registry";
 //   product   related shop product id (optional)
 //   image     fallback photo in public/sites/retuertographicdesign/images (optional);
 //             the article's own stock photo, images/stock/blog/<id>.webp, wins when present
+//   aiImage   "true" when the photo was generated with AI (shows a note under it)
+//
+// Scheduling: an article dated in the future is left out of production builds
+// until that day (Canary Islands time). .github/workflows/publish-scheduled.yml
+// rebuilds the site every morning. `npm run dev` shows every article.
 //
 // In the body:
 //   [[visible text|term-id]]   glossary term (definition on hover / tap)
@@ -34,6 +39,7 @@ export type PostMeta = {
   category: CategoryId;
   product?: ProductId;
   image?: string;
+  aiImage?: boolean;
   minutes: number;
   href: string;
 };
@@ -58,15 +64,23 @@ function parse(file: string): { data: Record<string, string>; body: string } {
   return { data, body: match[2] };
 }
 
+/** Today in the Canary Islands, as YYYY-MM-DD. */
+const TODAY = new Intl.DateTimeFormat("en-CA", { timeZone: "Atlantic/Canary", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
+
+const isPublished = (date: string) => process.env.NODE_ENV !== "production" || date <= TODAY;
+
 const cache = new Map<Locale, Post[]>();
 
-/** All articles of a language, newest first. */
+/** Published articles of a language, newest first. */
 export function allPosts(locale: Locale): Post[] {
   const cached = cache.get(locale);
   if (cached) return cached;
   const files = fs.existsSync(dir(locale)) ? fs.readdirSync(dir(locale)).filter((f) => f.endsWith(".md")) : [];
   const posts = files
     .map((f) => render(locale, f.replace(/\.md$/, ""), parse(path.join(dir(locale), f))))
+    // Rendered first, filtered later: a mistake in a scheduled article fails the
+    // build when it is pushed, not on the morning it goes live.
+    .filter((p) => isPublished(p.date))
     .sort((a, b) => b.date.localeCompare(a.date));
   cache.set(locale, posts);
   return posts;
@@ -121,6 +135,7 @@ function render(locale: Locale, slug: string, { data, body }: { data: Record<str
       },
       link(token: Tokens.Link) {
         const href = resolveLink(locale, token.href, slug);
+        if (!href) return this.parser.parseInline(token.tokens);
         const external = /^https?:\/\//.test(href);
         const attrs = external ? ' target="_blank" rel="noopener noreferrer"' : "";
         return `<a href="${href}"${attrs}>${this.parser.parseInline(token.tokens)}</a>`;
@@ -140,6 +155,7 @@ function render(locale: Locale, slug: string, { data, body }: { data: Record<str
     category: data.category as CategoryId,
     product: (data.product || undefined) as ProductId | undefined,
     image: articlePhoto(data.id ?? slug) ?? (data.image ? `${ASSET_BASE}/${data.image}` : undefined),
+    aiImage: data.aiImage === "true",
     minutes: Math.max(1, Math.ceil(words / 200)),
     href: blogHref(locale, slug),
     html: marked.parse(withTerms, { async: false }),
@@ -148,7 +164,8 @@ function render(locale: Locale, slug: string, { data, body }: { data: Record<str
   };
 }
 
-function resolveLink(locale: Locale, href: string, slug: string): string {
+/** Final URL of an article link, or null when it points to a post that is not published yet. */
+function resolveLink(locale: Locale, href: string, slug: string): string | null {
   const [kind, id] = href.split(":");
   switch (kind) {
     case "product":
@@ -164,7 +181,7 @@ function resolveLink(locale: Locale, href: string, slug: string): string {
         .map((f) => ({ slug: f.replace(/\.md$/, ""), data: parse(path.join(dir(locale), f)).data }))
         .find((p) => p.data.id === id);
       if (!target) throw new Error(`Unknown post "${id}" linked from ${locale}/${slug}.md`);
-      return blogHref(locale, target.slug);
+      return isPublished(target.data.date) ? blogHref(locale, target.slug) : null;
     }
     default:
       return href;
