@@ -57,7 +57,7 @@ export function PageShell({
         quoteHref={quoteHref(locale)}
         // The home page has its own search box (same layout as the shop home).
         searchHref={activeHref === siteHref(locale) ? `${siteHref(locale)}#buscar` : shopRouteHref(locale, { type: "home" }, "#buscar")}
-        strings={{ ...dict.header, quote: ui.quoteShort, search: ui.search.open }}
+        strings={{ ...dict.header, shop: dict.footer.shop.label, quote: ui.quoteShort, search: ui.search.open }}
         blogMenu={blogMenu(locale)}
       />
       <main className="flex-1 overflow-x-clip">{children}</main>

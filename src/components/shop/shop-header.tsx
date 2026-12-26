@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { ChevronDown, Menu, Search, ShoppingCart, X } from "lucide-react";
+import { ChevronDown, Menu, Search, Store, X } from "lucide-react";
 import { useEffect, useState } from "react";
 import { ASSET_BASE, wooShopUrl } from "@/config/site";
 import { type Locale, localeConfig, locales } from "@/i18n/config";
@@ -16,7 +16,7 @@ type ShopHeaderProps = {
   nav: NavItem[];
   /** Shared hamburger menu (see main-menu.ts). */
   menu: NavItem[];
-  /** Menu entry for the shop ("Tienda"), marked as current. */
+  /** href of the current section in the hamburger menu. */
   menuActiveHref?: string;
   /** href of the nav item to mark as active (green underline). */
   activeHref?: string;
@@ -24,7 +24,7 @@ type ShopHeaderProps = {
   alternates: Alternates;
   quoteHref: string;
   searchHref: string;
-  strings: { switchTo: string; cart: string; toggleMenu: string; quote: string; search: string };
+  strings: { switchTo: string; cart: string; shop: string; toggleMenu: string; quote: string; search: string };
   /** Desktop dropdown of the nav item whose href matches: latest articles + glossary. */
   blogMenu: BlogMenu;
 };
@@ -39,11 +39,27 @@ export type BlogMenu = {
 
 const circle = "flex size-10 items-center justify-center rounded-full border border-line bg-white text-ink transition-colors hover:border-ink";
 
-/** Cart icon: goes straight to the WooCommerce product grid, where orders are paid. */
-function CartLink({ label, className }: { label: string; className?: string }) {
+/** Desktop nav spacing: longer labels get tighter gaps so the bar fits from 1025px. */
+const navGap: Record<Locale, { link: string; underline: string }> = {
+  es: { link: "px-[7px]", underline: "after:inset-x-[7px]" },
+  en: { link: "px-2.5", underline: "after:inset-x-2.5" },
+  de: { link: "px-1.5", underline: "after:inset-x-1.5" },
+};
+
+/** "Shop" button: goes straight to the WooCommerce product grid, where orders are paid. Icon only on mobile. */
+function ShopLink({ href, label, title }: { href: string; label: string; title: string }) {
   return (
-    <a href={wooShopUrl} aria-label={label} title={label} className={className}>
-      <ShoppingCart className="size-[18px]" strokeWidth={1.8} aria-hidden="true" />
+    <a
+      href={href}
+      aria-label={title}
+      title={title}
+      className={cn(
+        circle,
+        "shrink-0 min-[1025px]:w-auto min-[1025px]:gap-1.5 min-[1025px]:border-brand-dark min-[1025px]:px-3.5 min-[1025px]:text-brand-dark min-[1025px]:hover:border-brand-dark min-[1025px]:hover:bg-brand-soft",
+      )}
+    >
+      <Store className="size-[18px]" strokeWidth={1.8} aria-hidden="true" />
+      <span className="hidden font-figtree text-[15px] font-semibold min-[1025px]:inline">{label}</span>
     </a>
   );
 }
@@ -156,8 +172,9 @@ export function ShopHeader({ locale, nav, menu, menuActiveHref, activeHref, home
           {nav.map((item) => {
             const active = item.href === activeHref;
             const link = cn(
-              "relative flex h-full items-center gap-1 whitespace-nowrap px-2 font-figtree text-[15px] font-medium transition-colors xl:px-3.5",
-              active ? "text-brand-dark after:absolute after:inset-x-2 after:bottom-0 after:h-[3px] after:rounded-full after:bg-brand xl:after:inset-x-3.5" : "text-ink hover:text-brand-dark",
+              "relative flex h-full items-center gap-1 whitespace-nowrap font-figtree text-[15px] font-medium transition-colors",
+              navGap[locale].link,
+              active ? cn("text-brand-dark after:absolute after:bottom-0 after:h-[3px] after:rounded-full after:bg-brand", navGap[locale].underline) : "text-ink hover:text-brand-dark",
             );
             if (item.href === blogMenu.href) {
               return (
@@ -200,10 +217,10 @@ export function ShopHeader({ locale, nav, menu, menuActiveHref, activeHref, home
             );
           })}
         </nav>
-        <div className="hidden items-center gap-3 min-[1025px]:flex">
+        <div className="hidden shrink-0 items-center gap-2 min-[1025px]:flex">
           {langMenu}
-          <CartLink label={strings.cart} className={circle} />
-          <a href={quoteHref} className={cn(btn.primary, "h-11 whitespace-nowrap px-5 max-[1199px]:hidden")}>
+          <ShopLink href={wooShopUrl(locale)} label={strings.shop} title={strings.cart} />
+          <a href={quoteHref} className={cn(btn.primary, "h-11 whitespace-nowrap px-4 max-[1199px]:hidden")}>
             {strings.quote}
           </a>
         </div>
@@ -214,7 +231,7 @@ export function ShopHeader({ locale, nav, menu, menuActiveHref, activeHref, home
             <Search className="size-[18px]" strokeWidth={1.8} aria-hidden="true" />
           </a>
           {langMenu}
-          <CartLink label={strings.cart} className={circle} />
+          <ShopLink href={wooShopUrl(locale)} label={strings.shop} title={strings.cart} />
           <button
             type="button"
             aria-label={strings.toggleMenu}

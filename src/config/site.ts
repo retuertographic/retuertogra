@@ -60,10 +60,11 @@ export const wooProductUrl = (slug: string) => `${WOO_ORIGIN}/product/${slug}/`;
 export const customPaymentUrl = (locale: string) =>
   locale === "es" ? `${WOO_ORIGIN}/es/producto/abono-personalizado/` : `${WOO_ORIGIN}/product/custom-payment-amount/`;
 /**
- * WooCommerce product grid where orders are paid. The header cart icon links
- * here (never to an empty cart page on this site).
+ * WooCommerce product grid where orders are paid. The "Shop" button in the
+ * header and the hamburger menu link here (never to an empty cart page on this
+ * site). The store has no German version, so German gets the English one.
  */
-export const wooShopUrl = `${WOO_ORIGIN}/shop/`;
+export const wooShopUrl = (locale: string) => (locale === "es" ? `${WOO_ORIGIN}/es/shop/` : `${WOO_ORIGIN}/shop/`);
 
 /**
  * Live chat widget ("Contact us" button) loaded on every page by

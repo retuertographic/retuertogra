@@ -2,6 +2,7 @@ import { aboutCopy } from "@/about/copy";
 import { aboutHref } from "@/about/routes";
 import { postMetas } from "@/blog/content";
 import { blogHref, blogUi, glossaryHref } from "@/blog/registry";
+import { wooShopUrl } from "@/config/site";
 import type { Locale } from "@/i18n/config";
 import { type NavItem, dictionaries } from "@/i18n/dictionaries";
 import { siteHref } from "@/i18n/routing";
@@ -49,16 +50,16 @@ export function siteNav(locale: Locale): NavItem[] {
   ];
 }
 
-/** Hamburger menu (mobile): main sections; the shop and blog list their sub-pages (collapsed). */
+/** Hamburger menu (mobile): main sections; services and blog list their sub-pages (collapsed). */
 export function mainMenu(locale: Locale): NavItem[] {
   const { ui, categories: categoryCopy } = shopCopy[locale];
   const blog = blogUi[locale];
   return [
     { label: ui.home, href: siteHref(locale) },
+    { label: dictionaries[locale].footer.shop.label, href: wooShopUrl(locale), highlight: true },
     {
-      label: dictionaries[locale].footer.shop.label,
+      label: ui.services,
       href: shopRouteHref(locale, { type: "home" }),
-      highlight: true,
       children: [
         { label: ui.products, href: shopRouteHref(locale, { type: "products" }) },
         ...categories.map((c) => ({
