@@ -64,6 +64,8 @@ export function siteGraphJsonLd(locale: Locale) {
         },
         // Based in Tenerife, serving clients anywhere.
         areaServed: "Worldwide",
+        // Sister brand for La Palma; its own site declares this company as parentOrganization.
+        subOrganization: { "@type": "ProfessionalService", "@id": "https://lapalmaweb.com/#organization", name: "LaPalmaWeb", url: "https://lapalmaweb.com/" },
         knowsLanguage: ["es", "en", "de"],
         contactPoint: [
           { "@type": "ContactPoint", contactType: "customer service", telephone: BUSINESS.phoneEs, email: BUSINESS.email, availableLanguage: ["es", "en", "de"], url: `https://wa.me/${BUSINESS.whatsapp}` },

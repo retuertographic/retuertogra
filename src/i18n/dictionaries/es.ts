@@ -19,6 +19,7 @@ export const es: Dictionary = {
     slogan: "Conectando experiencias",
     about:
       "Conectamos la experiencia de vender, informar, dar soporte y comunicar con quienes quieres que te escuchen. Conocemos diferentes sectores, pensamos como tus clientes y cuidamos lo visual: si no entra por los ojos, no conecta.",
+    sisterBrand: { text: "Nuestra marca para negocios de La Palma:", label: "LaPalmaWeb", href: "https://lapalmaweb.com/" },
     shop: { label: "Tienda", href: shopHref("es") },
     information: "Información",
     infoLinks: legalFooterLinks("es"),

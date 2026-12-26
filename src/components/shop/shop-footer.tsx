@@ -40,6 +40,12 @@ export function ShopFooter({ locale, alternates }: { locale: Locale; alternates:
           </a>
           <p className="mt-5 font-poppins text-[17px] font-semibold text-brand-dark">{footer.slogan}</p>
           <p className={cn(link, "mt-2 max-w-[320px] hover:text-muted")}>{footer.about}</p>
+          <p className={cn(link, "mt-3 max-w-[320px] hover:text-muted")}>
+            {footer.sisterBrand.text}{" "}
+            <a href={footer.sisterBrand.href} className="font-semibold text-ink underline underline-offset-4 hover:text-brand-dark">
+              {footer.sisterBrand.label}
+            </a>
+          </p>
           {socials.length > 0 && (
             <ul className="mt-6 flex gap-2.5">
               {socials.map(({ network, url }) => {

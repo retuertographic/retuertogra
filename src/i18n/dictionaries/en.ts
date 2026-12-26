@@ -14,6 +14,7 @@ export const en: Dictionary = {
     slogan: "Connecting experiences",
     about:
       "We connect the experience of selling, informing, supporting and communicating with the people you want listening. We know different sectors, we think like your customers and we care about the visuals: if it doesn't catch the eye, it doesn't connect.",
+    sisterBrand: { text: "Our brand for businesses on La Palma:", label: "LaPalmaWeb", href: "https://lapalmaweb.com/en/" },
     shop: { label: "Shop", href: shopHref("en") },
     information: "Information",
     infoLinks: legalFooterLinks("en"),

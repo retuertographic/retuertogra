@@ -16,6 +16,7 @@ export const de: Dictionary = {
     slogan: "Erlebnisse verbinden",
     about:
       "Wir verbinden das Erlebnis des Verkaufens, Informierens, Unterstützens und Kommunizierens mit den Menschen, von denen Sie gehört werden möchten. Wir kennen verschiedene Branchen, denken wie Ihre Kunden und achten auf das Visuelle: Was nicht ins Auge fällt, verbindet nicht.",
+    sisterBrand: { text: "Unsere Marke für Betriebe auf La Palma:", label: "LaPalmaWeb", href: "https://lapalmaweb.com/de/" },
     shop: { label: "Shop", href: shopHref("de") },
     information: "Informationen",
     infoLinks: legalFooterLinks("de"),

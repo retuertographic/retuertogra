@@ -9,6 +9,8 @@ export type Dictionary = {
   footer: {
     slogan: string;
     about: string;
+    /** Sister brand for the island of La Palma (lapalmaweb.com). */
+    sisterBrand: { text: string; label: string; href: string };
     shop: { label: string; href: string };
     information: string;
     infoLinks: { label: string; href: string }[];
