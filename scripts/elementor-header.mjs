@@ -46,7 +46,36 @@ const CSS = `
 .rgd-hb .wpml-ls .wpml-ls-link{width:auto;padding:0 8px;border:0}
 .rgd-hb .wpml-ls .wpml-ls-native{position:static;width:auto;height:auto;clip-path:none}
 }
+/* Botón Tienda/Shop y espacio para que quepa todo desde 1025px */
+.rgd-h a.rgd-h__shop{display:none;height:40px;align-items:center;justify-content:center;gap:6px;white-space:nowrap;border:1px solid var(--brand-dark);border-radius:999px;padding:0 14px;background:#fff;font-size:15px;font-weight:600;color:var(--brand-dark);transition:background .15s}
+.rgd-h a.rgd-h__shop:hover{background:var(--brand-soft);color:var(--brand-dark)}
+.rgd-h__shop svg{display:none}
+@media (min-width:1025px){
+.rgd-h a.rgd-h__shop{display:flex}
+.rgd-hb .rgd-h a.rgd-h__link{padding:0 7px}
+.rgd-hb .rgd-h__tools{gap:8px}
+}
+@media (min-width:1025px) and (max-width:1319px){
+.rgd-hb .wpml-ls .wpml-ls-native{position:absolute;width:1px;height:1px;clip-path:inset(50%)}
+}
+@media (min-width:1320px){
+.rgd-hb>.e-con-inner{max-width:1280px}
+.rgd-h__shop svg{display:block}
+}
 `;
+
+/** Store page of each language, and the label of the services catalogue in the hamburger menu. */
+const SHOP = {
+  es: { url: "https://shop.retuertographicdesign.com/es/shop/", label: "Tienda", services: "Servicios" },
+  en: { url: "https://shop.retuertographicdesign.com/shop/", label: "Shop", services: "Services" },
+};
+const storeIcon =
+  '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l2-5h14l2 5M3 9a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0M5 12v8h14v-8M10 20v-5h4v5"/></svg>';
+
+const swap = (s, from, to) => {
+  if (s.split(from).length !== 2) throw new Error(`expected once: ${from}`);
+  return s.replace(from, () => to);
+};
 
 const px = (n) => ({ unit: "px", top: `${n}`, right: "16", bottom: `${n}`, left: "16", isLinked: false });
 
@@ -75,7 +104,18 @@ for (const lang of ["es", "en"]) {
   const script = tail.slice(tail.indexOf("<script>")).trim();
 
   const first = `${style}\n${bar}\n  </div>\n</header>`;
-  const last = `<div class="rgd-h rgd-h--tools">\n${tools}\n${mobile}\n</div>\n${script.replace('document.querySelector(".rgd-h")', 'document.querySelector(".rgd-h--tools")')}`;
+  let last = `<div class="rgd-h rgd-h--tools">\n${tools}\n${mobile}\n</div>\n${script.replace('document.querySelector(".rgd-h")', 'document.querySelector(".rgd-h--tools")')}`;
+
+  // Shop button before "Get a quote", and its own entry in the hamburger menu.
+  const shop = SHOP[lang];
+  const catalogue = `<a href="https://retuertographicdesign.com/${lang === "es" ? "tienda" : "shop"}/">${shop.label}</a>`;
+  last = swap(last, '<a class="rgd-h__quote"', `<a class="rgd-h__shop" href="${shop.url}">${storeIcon}${shop.label}</a>\n      <a class="rgd-h__quote"`);
+  last = swap(last, `aria-label="${shop.label}"`, `aria-label="${shop.services}"`);
+  last = swap(
+    last,
+    `<div class="rgd-h__mitem"><div class="rgd-h__mrow">${catalogue}`,
+    `<div class="rgd-h__mitem"><div class="rgd-h__mrow"><a href="${shop.url}" style="color:var(--brand-dark)">${shop.label}</a></div></div><div class="rgd-h__mitem"><div class="rgd-h__mrow">${catalogue.replace(shop.label + "<", shop.services + "<")}`,
+  );
 
   const w = (id, widgetType, settings) => ({ id, elType: "widget", settings, elements: [], widgetType });
   const template = {

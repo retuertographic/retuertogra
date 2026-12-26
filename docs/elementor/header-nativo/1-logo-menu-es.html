@@ -118,6 +118,22 @@
 .rgd-hb .wpml-ls .wpml-ls-link{width:auto;padding:0 8px;border:0}
 .rgd-hb .wpml-ls .wpml-ls-native{position:static;width:auto;height:auto;clip-path:none}
 }
+/* Botón Tienda/Shop y espacio para que quepa todo desde 1025px */
+.rgd-h a.rgd-h__shop{display:none;height:40px;align-items:center;justify-content:center;gap:6px;white-space:nowrap;border:1px solid var(--brand-dark);border-radius:999px;padding:0 14px;background:#fff;font-size:15px;font-weight:600;color:var(--brand-dark);transition:background .15s}
+.rgd-h a.rgd-h__shop:hover{background:var(--brand-soft);color:var(--brand-dark)}
+.rgd-h__shop svg{display:none}
+@media (min-width:1025px){
+.rgd-h a.rgd-h__shop{display:flex}
+.rgd-hb .rgd-h a.rgd-h__link{padding:0 7px}
+.rgd-hb .rgd-h__tools{gap:8px}
+}
+@media (min-width:1025px) and (max-width:1319px){
+.rgd-hb .wpml-ls .wpml-ls-native{position:absolute;width:1px;height:1px;clip-path:inset(50%)}
+}
+@media (min-width:1320px){
+.rgd-hb>.e-con-inner{max-width:1280px}
+.rgd-h__shop svg{display:block}
+}
 </style>
 <header class="rgd-h">
   <div class="rgd-h__bar">
