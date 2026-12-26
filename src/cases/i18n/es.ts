@@ -10,6 +10,8 @@ export const ui: CasesUi = {
   result: "El resultado",
   services: "Servicios utilizados",
   visit: "Ver el proyecto",
+  photoBy: "Foto",
+  photoCropped: "recortada",
   readCase: "Leer el caso",
   homeTitle: "Casos de éxito",
   homeIntro: "Qué problema tenían, qué hicimos y qué consiguieron.",

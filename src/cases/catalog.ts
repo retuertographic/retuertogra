@@ -12,7 +12,18 @@ const list: CaseStudy[] = [
   { id: "etiquetas-canarias", industry: "graphic-arts", products: ["custom-website", "whatsapp-chatbot", "seo-geo-llmo"] },
   { id: "el-capricho", industry: "retail", products: ["menu-pos-sync", "system-integrations", "custom-website"], url: "https://elcaprichodecostadelsilencio.com/" },
   { id: "bombay-babu", industry: "hospitality", products: ["custom-website", "whatsapp-chatbot", "menu-pos-sync"] },
-  { id: "el-puertito", industry: "associations", products: ["custom-website", "whatsapp-chatbot"], url: "https://elpuertitosemueve.com/socios/" },
+  {
+    id: "el-puertito",
+    industry: "associations",
+    products: ["custom-website", "whatsapp-chatbot"],
+    url: "https://elpuertitosemueve.com/socios/",
+    photoCredit: {
+      author: "trolvag",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Puerto_de_Guimar_-_panoramio_(1).jpg",
+      license: "CC BY-SA 3.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
+    },
+  },
 ];
 
 const withImage = (c: CaseStudy) => ({ ...c, image: stockPhoto("cases", c.id, getIndustry(c.industry).image) });

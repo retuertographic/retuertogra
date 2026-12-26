@@ -19,6 +19,9 @@ Sustituidas con fotos de stock propias, cada una distinta:
 - Sectores (`stock/industries/`): los 12, incluida agricultura.
 - Casos (`stock/cases/`): el-capricho, bombay-babu, el-puertito, ireauto,
   ctr-mecanica, braut y etiquetas-canarias.
+  `el-puertito` es una foto real de El Puertito de Güímar (trolvag, Wikimedia
+  Commons, CC BY-SA 3.0): el crédito es obligatorio y sale de `photoCredit` en
+  `src/cases/catalog.ts`. Si se cambia por una foto propia, quitar ese campo.
 - «Quiénes somos»: `about-team.webp` (equipo conversando alrededor de una mesa).
 
 Los textos alternativos están en `src/content/image-alts.ts` (casos incluidos) y,

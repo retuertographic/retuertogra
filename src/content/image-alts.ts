@@ -567,9 +567,9 @@ export const imageAlts: Record<string, Record<Locale, string>> = {
     de: "Schalen mit verschiedenen indischen Gerichten auf einem Holztisch",
   },
   "stock/cases/el-puertito.webp": {
-    es: "Costa de Tenerife con pequeños pueblos junto al mar",
-    en: "Tenerife coastline with small seaside villages",
-    de: "Küste Teneriffas mit kleinen Dörfern am Meer",
+    es: "Muelle de El Puertito de Güímar con las casas de colores del pueblo al fondo",
+    en: "Pier at El Puertito de Güímar with the village's colourful houses behind",
+    de: "Mole von El Puertito de Güímar mit den bunten Häusern des Ortes im Hintergrund",
   },
   "stock/cases/ireauto.webp": {
     es: "Pintor con traje y mascarilla de protección pinta un coche en un taller de chapa",

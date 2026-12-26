@@ -65,6 +65,11 @@ export function CaseCards({ locale, ids, heading: Heading = "h3" }: { locale: Lo
           <article key={cs.id} className={cn(card, "group relative flex flex-col overflow-hidden")}>
             <div className="relative aspect-[16/10] overflow-hidden">
               <Image src={cs.image} alt="" fill sizes="(min-width: 1025px) 380px, (min-width: 640px) 50vw, 100vw" className="object-cover transition-transform duration-300 group-hover:scale-[1.03]" />
+              {cs.photoCredit && (
+                <p className="absolute bottom-2 right-2 rounded-full bg-ink/70 px-2.5 py-1 font-figtree text-[11px] leading-none text-white">
+                  {ui.photoBy}: {cs.photoCredit.author} · {cs.photoCredit.license}
+                </p>
+              )}
             </div>
             <div className="flex flex-1 flex-col p-5 min-[1025px]:p-6">
               <p className="font-figtree text-xs font-bold uppercase tracking-[0.12em] text-brand-dark">{c.client} · {c.sector}</p>
@@ -185,9 +190,21 @@ export function CasePage({ locale, id }: { locale: Locale; id: string }) {
                 </a>
               )}
             </div>
-            <div className="relative aspect-[4/3] overflow-hidden rounded-[24px]">
-              <Image src={cs.image} alt={photoAlt(cs.image, locale)} fill priority sizes="(min-width: 1025px) 480px, 100vw" className="object-cover" />
-            </div>
+            <figure>
+              <div className="relative aspect-[4/3] overflow-hidden rounded-[24px]">
+                <Image src={cs.image} alt={photoAlt(cs.image, locale)} fill priority sizes="(min-width: 1025px) 480px, 100vw" className="object-cover" />
+              </div>
+              {cs.photoCredit && (
+                <figcaption className="mt-3 font-figtree text-[13px] leading-[1.4] text-muted">
+                  {ui.photoBy}:{" "}
+                  <a href={cs.photoCredit.sourceUrl} target="_blank" rel="noopener noreferrer" className="underline hover:text-ink">{cs.photoCredit.author}</a>
+                  {" · "}
+                  <a href={cs.photoCredit.licenseUrl} target="_blank" rel="license noopener noreferrer" className="underline hover:text-ink">{cs.photoCredit.license}</a>
+                  {" · "}
+                  {ui.photoCropped}
+                </figcaption>
+              )}
+            </figure>
           </div>
           {c.metrics && c.metrics.length > 0 && (
             <div className="mt-10 grid gap-3 min-[640px]:grid-cols-3">
