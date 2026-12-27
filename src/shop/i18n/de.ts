@@ -224,6 +224,33 @@ export const de: ShopCopy = {
         "Verbesserung von Geschwindigkeit und Benutzerfreundlichkeit.",
         "Wartung und Weiterentwicklung bestehender Projekte.",
       ],
+      landing: {
+        title: "Webdesign auf Teneriffa",
+        metaDescription:
+          "Webdesign auf Teneriffa für Unternehmen: Firmenwebsites, Onlineshops und Portale auf Deutsch, Spanisch und Englisch. Schriftliches, unverbindliches Angebot.",
+        kinds: {
+          title: "Drei Arten von Websites, drei Aufgaben",
+          items: [
+            { title: "Unternehmenswebsite", body: "Damit man Sie kennenlernt und anruft. Sie erklärt, was Sie tun, für wen und wie man Sie erreicht, in der Reihenfolge, in der Ihre Kunden fragen." },
+            { title: "Onlineshop", body: "Damit Sie auch nach Ladenschluss verkaufen. Klare Produktseiten, einfacher Einkauf am Handy und ein Dashboard für Produkte und Bestellungen." },
+            { title: "Portal oder Kundenbereich", body: "Damit jeder Kunde mit eigenem Zugang Dokumente, Anfragen oder Buchungen findet, statt alte E-Mails zu durchsuchen." },
+          ],
+        },
+        process: {
+          title: "Vom ersten Gespräch zur fertigen Website",
+          intro: "Sie wissen, wo das Projekt steht und was als Nächstes kommt.",
+          items: [
+            { title: "Sie erzählen uns Ihre Idee", body: "Was Sie verkaufen, an wen und was an Ihrer jetzigen Website nicht funktioniert. Per Formular, WhatsApp oder im Gespräch." },
+            { title: "Sie erhalten ein Angebot", body: "Schriftlich: was enthalten ist, was es kostet und wie wir vorgehen. Unverbindlich." },
+            { title: "Wir gestalten und entwickeln", body: "Wir passen die Website an Mobilgeräte an und achten auf die Ladezeit. Bei Bedarf verbinden wir sie mit Ihren Programmen." },
+            { title: "Wir veröffentlichen und bleiben dran", body: "Wir bringen die Website online und kümmern uns auf Wunsch um Wartung und Verbesserungen." },
+          ],
+        },
+        cases: {
+          title: "Websites aus unserer Arbeit",
+          intro: "Drei Kunden auf Teneriffa mit ganz unterschiedlichen Anforderungen. Wir zeigen jeweils das Problem und die Lösung.",
+        },
+      },
     },
     geo: {
       slug: "geolokalisierung",

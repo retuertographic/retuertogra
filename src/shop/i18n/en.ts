@@ -223,6 +223,33 @@ export const en: ShopCopy = {
         "Speed and usability improvements.",
         "Maintenance and evolution of existing projects.",
       ],
+      landing: {
+        title: "Web design in Tenerife",
+        metaDescription:
+          "Web design in Tenerife for businesses: company websites, online shops and portals in English, Spanish and German. Written proposal, no strings attached.",
+        kinds: {
+          title: "Three kinds of website, three jobs to do",
+          items: [
+            { title: "Company website", body: "So people get to know you and get in touch. It explains what you do, who it's for and how to reach you, in the order your customers ask." },
+            { title: "Online shop", body: "So you can sell when the doors are closed too. Clear product pages, easy buying on a phone and a dashboard for products and orders." },
+            { title: "Portal or private area", body: "So each client has their own login for documents, requests or bookings, and nobody has to dig through old emails." },
+          ],
+        },
+        process: {
+          title: "From the first chat to a live website",
+          intro: "You'll know where the project stands and what comes next.",
+          items: [
+            { title: "You tell us the idea", body: "What you sell, who buys it and what isn't working on your current site. Use the form, WhatsApp or a meeting." },
+            { title: "We send a proposal", body: "In writing: what's included, what it costs and how we'll do it. No strings attached." },
+            { title: "We design and build", body: "We adapt the site to mobile and look after its speed. If you need it, we connect it to the tools you use." },
+            { title: "We launch and stay on", body: "We put the site live and, if you like, take care of maintaining and improving it." },
+          ],
+        },
+        cases: {
+          title: "Websites we've built",
+          intro: "Three clients in Tenerife with very different needs. Each story covers the problem and how we solved it.",
+        },
+      },
     },
     geo: {
       slug: "geolocation",

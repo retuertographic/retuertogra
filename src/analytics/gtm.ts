@@ -1,3 +1,5 @@
+import { BUSINESS } from "@/config/site";
+
 // Google Analytics 4 and Google Tag Manager, gated by the cookie notice
 // (src/consent/store.ts).
 //
@@ -10,6 +12,9 @@
 // - Contact and purchase actions are sent as GA4 events and pushed to the
 //   dataLayer for GTM triggers: whatsapp_click, whatsapp_form_submit,
 //   quote_open, booking_open, shop_click, phone_click, email_click.
+// - link_url never carries the query string: WhatsApp links hold the visitor's
+//   message there (name, phone, email). The "open WhatsApp again" button
+//   (data-wa-reopen) and the article share links are not counted as messages.
 // - The Google Ads tag (AW-…) is configured on the same gtag.js, only with
 //   "marketing" consent.
 // - The OpenAI Ads pixel (oaiq) loads only with "marketing" consent; it
@@ -53,13 +58,14 @@ w.addEventListener("cmplz_status_change",apply);
 d.addEventListener("click",function(e){
 var a=e.target&&e.target.closest&&e.target.closest("a,button");if(!a)return;
 var h=a.getAttribute("href")||"",ev=null;
-if(/wa\\.me|whatsapp\\.com/.test(h))ev="whatsapp_click";
+if(a.hasAttribute("data-wa-reopen"))return;
+if(h.indexOf("https://wa.me/${BUSINESS.whatsapp}")===0)ev="whatsapp_click";
 else if(a.hasAttribute("data-booking"))ev="booking_open";
 else if(a.hasAttribute("data-quote")||/#form$/.test(h))ev="quote_open";
 else if(/\\/\\/shop\\.|\\/product\\/|\\/cart\\/|\\/checkout\\//.test(h))ev="shop_click";
 else if(h.indexOf("tel:")===0)ev="phone_click";
 else if(h.indexOf("mailto:")===0)ev="email_click";
-if(ev)w.rgdTrack(ev,{link_url:h||undefined,link_text:(a.textContent||"").trim().slice(0,80)});
+if(ev)w.rgdTrack(ev,{link_url:h.split("?")[0]||undefined,link_text:(a.textContent||"").trim().slice(0,80)});
 },true);
 })(window,document);`;
 

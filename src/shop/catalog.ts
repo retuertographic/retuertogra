@@ -12,7 +12,7 @@ const stock = (kind: "categories" | "products", id: string) => `${ASSET_BASE}/st
 const categoryList: Omit<Category, "image">[] = [
   { id: "automation", icon: "bot" },
   { id: "apps", icon: "smartphone" },
-  { id: "web", icon: "code" },
+  { id: "web", icon: "code", cases: ["el-capricho", "bombay-babu", "el-puertito"] },
   { id: "geo", icon: "map" },
   { id: "pos", icon: "qr" },
   { id: "marketing", icon: "megaphone" },

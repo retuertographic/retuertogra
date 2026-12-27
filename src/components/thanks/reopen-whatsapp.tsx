@@ -36,7 +36,7 @@ export function ReportSubmit() {
 export function ReopenWhatsapp({ label, fallbackHref }: { label: string; fallbackHref: string }) {
   const href = useSyncExternalStore(noop, lastWhatsapp, () => null) ?? fallbackHref;
   return (
-    <a href={href} target="_blank" rel="noopener noreferrer" className={cn(btn.primary, "gap-2")}>
+    <a href={href} target="_blank" rel="noopener noreferrer" data-wa-reopen className={cn(btn.primary, "gap-2")}>
       <WhatsAppIcon className="size-5" />
       {label}
     </a>

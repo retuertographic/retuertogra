@@ -5,7 +5,7 @@ import { cn } from "@/lib/utils";
 import { categories, getCategory, getProduct, hasFixedPrice, products, productsInCategory } from "@/shop/catalog";
 import { shopCopy } from "@/shop/i18n";
 import { shopRouteHref } from "@/shop/routes";
-import type { CategoryId, ProductId } from "@/shop/types";
+import type { CategoryId, CategoryLanding, ProductId } from "@/shop/types";
 import { Breadcrumbs, type Crumb } from "./breadcrumbs";
 import { categoryCardData, productCardData } from "./card-data";
 import { ContactForm } from "@/components/contact/contact-form";
@@ -15,7 +15,8 @@ import { ProductActions } from "./product-actions";
 import { ProductCard } from "./product-card";
 import { ShopCta } from "./shop-home";
 import { FaqSection } from "@/components/faq/faq-section";
-import { productFaqs } from "@/faq";
+import { CaseCards } from "@/components/cases/case-pages";
+import { categoryFaqs, productFaqs } from "@/faq";
 import { itemListJsonLd, serviceJsonLd } from "./structured-data";
 import { btn, card, Container, Eyebrow, Icon, text, WhatsAppIcon } from "./ui";
 import { photoAlt } from "@/content/image-alts";
@@ -95,6 +96,46 @@ function CategoryGrid({ locale, exclude }: { locale: Locale; exclude?: CategoryI
   );
 }
 
+/** Kinds of project, as three plain cards (category pages with `landing` copy). */
+function CategoryKinds({ kinds }: { kinds: CategoryLanding["kinds"] }) {
+  return (
+    <section className="py-10 min-[1025px]:py-24">
+      <Container>
+        <h2 className={text.h2}>{kinds.title}</h2>
+        <div className="mt-8 grid gap-4 min-[1025px]:mt-12 min-[1025px]:grid-cols-3 min-[1025px]:gap-6">
+          {kinds.items.map((k) => (
+            <div key={k.title} className="rounded-[20px] border border-line bg-white p-5 min-[1025px]:p-6">
+              <h3 className={text.h3}>{k.title}</h3>
+              <p className={cn(text.small, "mt-2")}>{k.body}</p>
+            </div>
+          ))}
+        </div>
+      </Container>
+    </section>
+  );
+}
+
+/** Numbered steps: how a project runs. */
+function CategoryProcess({ process }: { process: CategoryLanding["process"] }) {
+  return (
+    <section className="py-10 min-[1025px]:py-24">
+      <Container>
+        <h2 className={text.h2}>{process.title}</h2>
+        <p className={cn(text.body, "mt-3 max-w-[760px]")}>{process.intro}</p>
+        <ol className="mt-8 grid gap-6 min-[640px]:grid-cols-2 min-[1025px]:mt-12 min-[1025px]:grid-cols-4">
+          {process.items.map((step, i) => (
+            <li key={step.title}>
+              <span aria-hidden="true" className="flex size-10 items-center justify-center rounded-full bg-brand-dark font-poppins text-lg font-bold text-white">{i + 1}</span>
+              <h3 className={cn(text.h3, "mt-4")}>{step.title}</h3>
+              <p className={cn(text.small, "mt-2")}>{step.body}</p>
+            </li>
+          ))}
+        </ol>
+      </Container>
+    </section>
+  );
+}
+
 export function CategoryPage({ locale, id }: { locale: Locale; id: CategoryId }) {
   const { ui, categories: categoryCopy } = shopCopy[locale];
   const category = getCategory(id);
@@ -107,7 +148,7 @@ export function CategoryPage({ locale, id }: { locale: Locale; id: CategoryId })
           <Breadcrumbs items={[home(locale), { label: t.name, href: shopRouteHref(locale, { type: "category", id }) }]} />
           <div className="mt-8 grid items-center gap-10 min-[1025px]:grid-cols-[1fr_440px]">
             <div>
-              <h1 className={text.h1}>{t.name}</h1>
+              <h1 className={text.h1}>{t.landing?.title ?? t.name}</h1>
               <p className={cn(text.body, "mt-5")}>{t.description}</p>
               <div className="mt-8 flex flex-col gap-3 min-[480px]:flex-row">
                 <a href={quoteHref(locale)} className={btn.primary}>{ui.cta.quote}</a>
@@ -123,7 +164,9 @@ export function CategoryPage({ locale, id }: { locale: Locale; id: CategoryId })
         </Container>
       </section>
 
-      <section className="py-10 min-[1025px]:py-24">
+      {t.landing && <CategoryKinds kinds={t.landing.kinds} />}
+
+      <section className={cn("py-10 min-[1025px]:py-24", t.landing && "bg-surface")}>
         <Container>
           <h2 className={text.h2}>{ui.sections.servicesIncluded}</h2>
           <ul className="mt-8 grid gap-x-10 gap-y-4 min-[640px]:grid-cols-2">
@@ -137,6 +180,8 @@ export function CategoryPage({ locale, id }: { locale: Locale; id: CategoryId })
         </Container>
       </section>
 
+      {t.landing && <CategoryProcess process={t.landing.process} />}
+
       {items.length > 0 && (
         <section className="bg-surface py-10 min-[1025px]:py-24">
           <Container>
@@ -147,6 +192,20 @@ export function CategoryPage({ locale, id }: { locale: Locale; id: CategoryId })
           </Container>
         </section>
       )}
+
+      {t.landing && category.cases && (
+        <section className="py-10 min-[1025px]:py-24">
+          <Container>
+            <h2 className={text.h2}>{t.landing.cases.title}</h2>
+            <p className={cn(text.body, "mt-3 max-w-[760px]")}>{t.landing.cases.intro}</p>
+            <div className="mt-8 min-[1025px]:mt-12">
+              <CaseCards locale={locale} ids={category.cases} />
+            </div>
+          </Container>
+        </section>
+      )}
+
+      <FaqSection locale={locale} faqs={categoryFaqs[locale][id]} className="bg-surface" />
 
       <section className="py-10 min-[1025px]:py-24">
         <Container>

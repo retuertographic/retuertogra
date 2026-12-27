@@ -66,6 +66,8 @@ export type Category = {
   id: CategoryId;
   icon: "bot" | "smartphone" | "code" | "map" | "qr" | "megaphone" | "palette" | "wrench";
   image?: string;
+  /** Published cases shown on the category page (needs `landing` copy). */
+  cases?: string[];
 };
 
 // ---- Copy (one object per locale in src/shop/i18n) ----
@@ -84,6 +86,17 @@ export type CategoryCopy = {
   /** Commercial description shown on the category page. */
   description: string;
   services: string[];
+  /** Extra blocks for a category that is also the landing page of a search (web design). */
+  landing?: CategoryLanding;
+};
+
+export type CategoryLanding = {
+  /** Page h1 (the category name is used in menus and breadcrumbs). */
+  title: string;
+  metaDescription: string;
+  kinds: { title: string; items: { title: string; body: string }[] };
+  process: { title: string; intro: string; items: { title: string; body: string }[] };
+  cases: { title: string; intro: string };
 };
 
 export type ProductCopy = {

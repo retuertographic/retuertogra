@@ -223,6 +223,33 @@ export const es: ShopCopy = {
         "Mejoras de velocidad y usabilidad.",
         "Mantenimiento y evolución de proyectos existentes.",
       ],
+      landing: {
+        title: "Diseño web en Tenerife",
+        metaDescription:
+          "Diseño web en Tenerife para empresas: webs corporativas, tiendas online y portales, en español, inglés y alemán. Propuesta por escrito y sin compromiso.",
+        kinds: {
+          title: "Tres webs, tres maneras de trabajar",
+          items: [
+            { title: "Web corporativa", body: "Para que te conozcan y te llamen. Explica qué haces, para quién y cómo contactar, con los textos ordenados según lo que pregunta tu clientela." },
+            { title: "Tienda online", body: "Para vender también cuando el local está cerrado. Fichas claras, compra sencilla desde el móvil y un panel para gestionar productos y pedidos." },
+            { title: "Portal o área privada", body: "Para dar a cada cliente su propio acceso a documentos, solicitudes o reservas, y dejar de buscarlos en el correo." },
+          ],
+        },
+        process: {
+          title: "De la primera charla a la web publicada",
+          intro: "Sabes en qué punto está el proyecto y qué toca después.",
+          items: [
+            { title: "Nos cuentas la idea", body: "Qué vendes, a quién y qué no funciona en tu web de ahora. Por formulario, por WhatsApp o en una reunión." },
+            { title: "Te pasamos la propuesta", body: "Por escrito: qué incluye, qué cuesta y cómo lo haremos. Sin compromiso." },
+            { title: "Diseñamos y desarrollamos", body: "Adaptamos la web al móvil y cuidamos la velocidad. La conectamos con tus programas si hace falta." },
+            { title: "Publicamos y seguimos", body: "Ponemos la web en marcha y, si quieres, nos encargamos de mantenerla y mejorarla." },
+          ],
+        },
+        cases: {
+          title: "Webs que hemos hecho",
+          intro: "Tres clientes de Tenerife con necesidades muy distintas. En cada caso contamos el problema y cómo lo resolvimos.",
+        },
+      },
     },
     geo: {
       slug: "geolocalizacion",

@@ -5,6 +5,7 @@ import { type Locale, localeConfig } from "@/i18n/config";
 import { siteHref } from "@/i18n/routing";
 import { getCategory, getProduct } from "@/shop/catalog";
 import { shopCopy } from "@/shop/i18n";
+import { shopTitles } from "@/shop/i18n/titles";
 import { type ShopRoute, shopAlternates, shopRouteHref } from "@/shop/routes";
 import { lowestPrice } from "./price";
 
@@ -176,11 +177,11 @@ export function shopMetadata(locale: Locale, route: ShopRoute): Metadata {
       ({ metaTitle: title, metaDescription: description } = copy.pages.contact);
       break;
     case "category":
-      title = `${copy.categories[route.id].name} | ${copy.ui.shopName}`;
-      description = copy.categories[route.id].summary;
+      title = `${shopTitles[locale].categories[route.id]} | ${BUSINESS.name}`;
+      description = copy.categories[route.id].landing?.metaDescription ?? copy.categories[route.id].summary;
       break;
     case "product":
-      title = `${copy.products[route.id].name} | ${copy.ui.shopName}`;
+      title = `${shopTitles[locale].products[route.id]} | ${BUSINESS.name}`;
       description = copy.products[route.id].summary;
       break;
   }
