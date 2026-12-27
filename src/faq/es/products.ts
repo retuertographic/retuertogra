@@ -217,6 +217,16 @@ export const faqs: ProductFaqs = {
       a: "El precio es un presupuesto a medida según el alcance. Solicítalo con el formulario y te enviamos una propuesta sin compromiso.",
     },
   ],
+  "viewer-3d": [
+    {
+      q: "¿Hace falta instalar una app para ver la realidad aumentada?",
+      a: "No hace falta una app de tu empresa. El iPhone usa su propio visor y Android usa el navegador o los servicios de realidad aumentada de Google. El móvil tiene que ser compatible.",
+    },
+    {
+      q: "¿Qué necesitáis para crear el modelo 3D?",
+      a: "Si ya tienes archivos 3D o planos del producto, partimos de ellos. Si no, podemos modelarlo a partir de fotos y medidas.",
+    },
+  ],
   "video-guide": [
     {
       q: "¿Cómo funciona la guía de vídeos geolocalizada?",

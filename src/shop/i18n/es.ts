@@ -547,6 +547,23 @@ export const es: ShopCopy = {
       ],
       audience: "Empresas que necesitan una web nueva o modernizar la que ya tienen.",
     },
+    "viewer-3d": {
+      slug: "visor-3d-realidad-aumentada",
+      name: "Visor 3D y realidad aumentada",
+      shortName: "Visor 3D y realidad aumentada",
+      summary: "Tus clientes giran el producto en 3D desde tu web y lo ven a tamaño real en su casa o local con la cámara del móvil.",
+      problem: "Con fotos planas cuesta imaginar el tamaño y el aspecto real de un producto, y esa duda frena la compra o la petición de presupuesto.",
+      features: [
+        "Modelo 3D que se gira y se amplía con el dedo o el ratón.",
+        "Realidad aumentada a tamaño real en móviles Android y iPhone compatibles.",
+        "Sin instalar una app propia: se abre desde la ficha del producto.",
+        "Código QR para pasar del ordenador al móvil.",
+        "Preparación del modelo 3D a partir de tus planos, fotos o archivos.",
+        "Integración en tu web actual o en una nueva.",
+      ],
+      audience: "Rotulación e imprenta, mobiliario, decoración, maquinaria, parques infantiles y cualquier empresa que venda productos con volumen.",
+      notes: ["El precio depende del número de productos, de si ya tienes modelos 3D y de su nivel de detalle."],
+    },
     "video-guide": {
       slug: "guia-videos",
       name: "Guía de vídeos geolocalizada",

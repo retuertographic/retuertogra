@@ -547,6 +547,23 @@ export const de: ShopCopy = {
       ],
       audience: "Unternehmen, die eine neue Website brauchen oder ihre bestehende modernisieren möchten.",
     },
+    "viewer-3d": {
+      slug: "3d-viewer-augmented-reality",
+      name: "3D-Viewer und Augmented Reality",
+      shortName: "3D-Viewer und Augmented Reality",
+      summary: "Ihre Kunden drehen das Produkt auf Ihrer Website in 3D und sehen es über die Handykamera in Originalgröße im eigenen Raum.",
+      problem: "Mit flachen Fotos lässt sich die echte Größe und Wirkung eines Produkts schwer vorstellen. Dieser Zweifel bremst Käufe und Anfragen.",
+      features: [
+        "3D-Modell, das sich per Finger oder Maus drehen und vergrößern lässt.",
+        "Augmented Reality in Originalgröße auf kompatiblen Android-Smartphones und iPhones.",
+        "Keine eigene App nötig: Die Ansicht öffnet sich auf der Produktseite.",
+        "QR-Code für den Wechsel vom Computer aufs Smartphone.",
+        "Erstellung des 3D-Modells aus Ihren Plänen, Fotos oder Dateien.",
+        "Einbindung in Ihre bestehende oder eine neue Website.",
+      ],
+      audience: "Werbetechnik und Druck, Möbel, Dekoration, Maschinen, Spielplätze und alle Unternehmen, die physische Produkte verkaufen.",
+      notes: ["Der Preis hängt von der Anzahl der Produkte, vorhandenen 3D-Modellen und dem Detailgrad ab."],
+    },
     "video-guide": {
       slug: "geolokalisierter-video-guide",
       name: "Geolokalisierter Video-Guide",

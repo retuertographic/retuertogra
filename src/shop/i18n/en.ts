@@ -546,6 +546,23 @@ export const en: ShopCopy = {
       ],
       audience: "Companies that need a new website or want to modernise their current one.",
     },
+    "viewer-3d": {
+      slug: "3d-viewer-augmented-reality",
+      name: "3D viewer and augmented reality",
+      shortName: "3D viewer and augmented reality",
+      summary: "Your customers turn the product in 3D on your website and see it at real size in their own space through their phone camera.",
+      problem: "Flat photos make it hard to picture a product's real size and look, and that doubt holds back purchases and quote requests.",
+      features: [
+        "3D model that turns and zooms by touch or mouse.",
+        "Real-size augmented reality on compatible Android phones and iPhones.",
+        "No app of your own to install: it opens from the product page.",
+        "QR code to move from computer to phone.",
+        "3D model prepared from your drawings, photos or files.",
+        "Integration into your current website or a new one.",
+      ],
+      audience: "Signage and print, furniture, décor, machinery, playgrounds and any company selling physical products.",
+      notes: ["The price depends on the number of products, whether you already have 3D models and their level of detail."],
+    },
     "video-guide": {
       slug: "geolocated-video-guide",
       name: "Geolocated video guide",

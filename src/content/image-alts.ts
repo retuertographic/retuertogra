@@ -489,6 +489,11 @@ export const imageAlts: Record<string, Record<Locale, string>> = {
     en: "Smiling man working on a laptop in a café with shelves of coffee",
     de: "Lächelnder Mann arbeitet in einem Café mit Kaffeeregalen am Laptop",
   },
+  "stock/products/viewer-3d.webp": {
+    es: "Modelo 3D de un roll-up de Retuerto Graphic Design",
+    en: "3D model of a Retuerto Graphic Design roll-up banner",
+    de: "3D-Modell eines Roll-ups von Retuerto Graphic Design",
+  },
   "stock/products/data-protection.webp": {
     es: "Mano sostiene un candado verde delante del teclado de un portátil",
     en: "Hand holding a green padlock in front of a laptop keyboard",

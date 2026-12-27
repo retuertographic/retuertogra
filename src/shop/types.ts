@@ -21,6 +21,7 @@ export const productIds = [
   "oidococina",
   "custom-apps",
   "custom-website",
+  "viewer-3d",
   "video-guide",
   "canarygps",
   "menu-pos-sync",
@@ -53,6 +54,8 @@ export type Product = {
   /** WooCommerce products where the purchase happens (slug of /product/<slug>/). */
   woo?: { slug: string; amount: number; period?: BillingPeriod }[];
   image?: string;
+  /** GLB file under public/…/models: shows a 3D / AR viewer instead of the photo. */
+  model?: string;
   /** Icon for the image placeholder when there is no photo (defaults to the category icon). */
   icon?: "mail" | "trending";
   /** Shown on the shop home and in the main-site catalog. */

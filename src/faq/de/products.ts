@@ -217,6 +217,16 @@ export const faqs: ProductFaqs = {
       a: "Der Preis richtet sich nach dem Projektumfang. Fordern Sie über das Formular ein Angebot an und wir senden Ihnen ein unverbindliches Angebot.",
     },
   ],
+  "viewer-3d": [
+    {
+      q: "Muss man für Augmented Reality eine App installieren?",
+      a: "Eine App Ihres Unternehmens ist nicht nötig. Das iPhone nutzt seinen eigenen Viewer, Android den Browser oder die Augmented-Reality-Dienste von Google. Das Smartphone muss kompatibel sein.",
+    },
+    {
+      q: "Was brauchen Sie für das 3D-Modell?",
+      a: "Wenn Sie bereits 3D-Dateien oder Pläne des Produkts haben, arbeiten wir damit. Andernfalls können wir es anhand von Fotos und Maßen modellieren.",
+    },
+  ],
   "video-guide": [
     {
       q: "Wie funktioniert der geolokalisierte Video-Guide?",

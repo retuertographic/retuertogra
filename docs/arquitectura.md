@@ -30,6 +30,10 @@ primer segmento de la URL (`es`, `tienda`, `laden`…) decide idioma y área seg
 
 - **Añadir un producto:** añade su id en `productIds` (`src/shop/types.ts`), su entrada en `src/shop/catalog.ts`
   y sus textos en los tres archivos de `src/shop/i18n/`. `npm run typecheck` avisa si falta alguno.
+- **Visor 3D / realidad aumentada en un producto:** guarda el modelo (`.glb`, en metros y a tamaño real) en
+  `public/sites/retuertographicdesign/models/` y añade `model: "…"` al producto en `catalog.ts` (ejemplo: `viewer-3d`).
+  La foto del producto se usa mientras carga. Componente: `src/components/shop/model-viewer.tsx`; textos:
+  `src/shop/viewer-copy.ts` (la línea `hint` describe el roll-up: cámbiala si añades otro modelo).
 - **Enlazar la compra con WooCommerce:** en el producto de `catalog.ts`, añade
   `woo: [{ slug: "<slug-del-producto-en-woocommerce>", amount: 99 }]`. Aparece el botón «Comprar ahora».
 - **Formularios:** contacto, presupuesto (pop-up) y reserva de reunión (pop-up) envían la solicitud

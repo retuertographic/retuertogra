@@ -217,6 +217,16 @@ export const faqs: ProductFaqs = {
       a: "Pricing is a custom quote based on scope. Request one using the form and we'll send you a no-obligation proposal.",
     },
   ],
+  "viewer-3d": [
+    {
+      q: "Do people need to install an app to use augmented reality?",
+      a: "They don't need an app from your company. iPhones use their own viewer, and Android uses the browser or Google's augmented reality services. The phone has to be compatible.",
+    },
+    {
+      q: "What do you need to create the 3D model?",
+      a: "If you already have 3D files or drawings of the product, we start from those. If not, we can model it from photos and measurements.",
+    },
+  ],
   "video-guide": [
     {
       q: "How does the geolocated video guide work?",

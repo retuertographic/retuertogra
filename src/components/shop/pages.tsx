@@ -10,6 +10,7 @@ import { Breadcrumbs, type Crumb } from "./breadcrumbs";
 import { categoryCardData, productCardData } from "./card-data";
 import { ContactForm } from "@/components/contact/contact-form";
 import { JsonLd } from "./json-ld";
+import { ModelViewer } from "./model-viewer";
 import { meetingHref, quoteHref, whatsappHref } from "./links";
 import { ProductActions } from "./product-actions";
 import { ProductCard } from "./product-card";
@@ -20,6 +21,9 @@ import { categoryFaqs, productFaqs } from "@/faq";
 import { itemListJsonLd, serviceJsonLd } from "./structured-data";
 import { btn, card, Container, Eyebrow, Icon, text, WhatsAppIcon } from "./ui";
 import { photoAlt } from "@/content/image-alts";
+import { SITE_ORIGIN } from "@/config/site";
+import { qrSvg } from "@/lib/qr";
+import { viewerCopy } from "@/shop/viewer-copy";
 
 const home = (locale: Locale): Crumb => ({
   label: shopCopy[locale].ui.breadcrumbHome,
@@ -253,24 +257,34 @@ export function ProductPage({ locale, id }: { locale: Locale; id: ProductId }) {
         <Container>
           <div className="grid items-start gap-10 min-[1025px]:grid-cols-[1fr_380px] min-[1025px]:gap-16">
             <div>
-              <div className="relative aspect-[16/9] overflow-hidden rounded-[20px] border border-line">
-                {product.image ? (
-                  <Image src={product.image} alt={photoAlt(product.image, locale)} fill className="object-cover" sizes="(min-width: 1025px) 760px, 100vw" />
-                ) : (
-                  <div
-                    className={cn(
-                      "flex size-full items-center justify-center",
-                      card.placeholder.tone === "brand"
-                        ? "bg-[radial-gradient(circle_at_30%_20%,#a6d46a_0%,var(--brand)_45%,var(--brand-dark)_100%)] text-white"
-                        : "bg-[radial-gradient(circle_at_70%_30%,#3a3a3a_0%,var(--ink)_60%,#141414_100%)] text-brand",
-                    )}
-                  >
-                    <span className="flex size-24 items-center justify-center rounded-full bg-white/15 ring-1 ring-white/30">
-                      <Icon name={card.placeholder.icon} className="size-10" />
-                    </span>
-                  </div>
-                )}
-              </div>
+              {product.model && product.image ? (
+                <ModelViewer
+                  src={product.model}
+                  poster={product.image}
+                  alt={photoAlt(product.image, locale)}
+                  qrSvg={qrSvg(new URL(shopRouteHref(locale, { type: "product", id }), SITE_ORIGIN).href)}
+                  copy={viewerCopy[locale]}
+                />
+              ) : (
+                <div className="relative aspect-[16/9] overflow-hidden rounded-[20px] border border-line">
+                  {product.image ? (
+                    <Image src={product.image} alt={photoAlt(product.image, locale)} fill className="object-cover" sizes="(min-width: 1025px) 760px, 100vw" />
+                  ) : (
+                    <div
+                      className={cn(
+                        "flex size-full items-center justify-center",
+                        card.placeholder.tone === "brand"
+                          ? "bg-[radial-gradient(circle_at_30%_20%,#a6d46a_0%,var(--brand)_45%,var(--brand-dark)_100%)] text-white"
+                          : "bg-[radial-gradient(circle_at_70%_30%,#3a3a3a_0%,var(--ink)_60%,#141414_100%)] text-brand",
+                      )}
+                    >
+                      <span className="flex size-24 items-center justify-center rounded-full bg-white/15 ring-1 ring-white/30">
+                        <Icon name={card.placeholder.icon} className="size-10" />
+                      </span>
+                    </div>
+                  )}
+                </div>
+              )}
 
               <h2 className={cn(text.h2, "mt-12")}>{ui.sections.problem}</h2>
               <p className={cn(text.body, "mt-4")}>{t.problem}</p>

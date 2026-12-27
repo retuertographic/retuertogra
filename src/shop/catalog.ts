@@ -36,6 +36,7 @@ const productList: Omit<Product, "image">[] = [
   { id: "custom-apps", category: "apps", price: { kind: "quote" }, primaryCta: "meeting" },
   // Web development
   { id: "custom-website", category: "web", price: { kind: "quote" }, primaryCta: "quote" },
+  { id: "viewer-3d", category: "web", price: { kind: "quote" }, primaryCta: "quote", model: `${ASSET_BASE.replace(/images$/, "models")}/rollup-rgd.glb` },
   // Geolocation & tourism
   { id: "video-guide", category: "geo", price: { kind: "quote" }, primaryCta: "meeting" },
   { id: "canarygps", category: "geo", price: { kind: "quote" }, primaryCta: "quote" },
@@ -77,7 +78,7 @@ export const products: Product[] = productList.map((p) => ({ ...p, image: stock(
 export const solutionGroups: { id: SolutionGroupId; icon: Category["icon"]; products: ProductId[] }[] = [
   { id: "automation", icon: "bot", products: ["chat-crm", "voice-agent", "invoice-automation", "system-integrations", "menu-pos-sync"] },
   { id: "apps", icon: "smartphone", products: ["bodyshop-app", "citizen-incidents", "oidococina", "custom-apps"] },
-  { id: "web-geo", icon: "code", products: ["custom-website", "video-guide", "canarygps"] },
+  { id: "web-geo", icon: "code", products: ["custom-website", "viewer-3d", "video-guide", "canarygps"] },
   { id: "marketing-design", icon: "megaphone", products: ["seo-geo-llmo", "social-content", "video-production", "ad-campaigns", "brand-identity"] },
 ];
 
