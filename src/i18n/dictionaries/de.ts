@@ -7,7 +7,7 @@ import type { Dictionary } from "./types";
 export const de: Dictionary = {
   meta: {
     title:
-      "Retuerto Graphic Design | Maßgeschneiderte Technologie und Marketing – von Teneriffa in die Welt",
+      "Webdesign, KI und Marketing auf Teneriffa | Retuerto Graphic Design",
     description:
       "Wir verbinden Technologie und Marketing zu maßgeschneiderten Websites, Apps, KI, Design und Kampagnen, die verkaufen, informieren und unterstützen – damit Sie die Menschen erreichen, von denen Sie gehört werden möchten.",
   },

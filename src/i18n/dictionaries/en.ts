@@ -5,7 +5,7 @@ import type { Dictionary } from "./types";
 export const en: Dictionary = {
   meta: {
     title:
-      "Retuerto Graphic Design | Tailored technology and marketing, from Tenerife to the world",
+      "Web design, AI and marketing in Tenerife | Retuerto Graphic Design",
     description:
       "We combine technology and marketing in tailored websites, apps, AI, design and campaigns that sell, inform and support, so you reach the people you want listening.",
   },
