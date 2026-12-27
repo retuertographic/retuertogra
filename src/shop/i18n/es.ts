@@ -525,7 +525,7 @@ export const es: ShopCopy = {
         "Subida de PNG, JPG y WebP desde el ordenador o el móvil.",
         "Medidas en centímetros, copias, giro y distribución automática.",
         "Avisos de baja resolución, diseños superpuestos o fuera de la plancha.",
-        "Eliminación de fondos blancos o negros y conversión en semitono.",
+        "Eliminación de fondos lisos blancos o negros y conversión en semitono.",
         "Descarga en PNG transparente a 300 ppp.",
         "Proyectos que se guardan y se vuelven a abrir.",
       ],

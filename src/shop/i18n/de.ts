@@ -525,7 +525,7 @@ export const de: ShopCopy = {
         "Upload von PNG, JPG und WebP am Computer oder Smartphone.",
         "Maße in Zentimetern, Kopien, Drehen und automatische Anordnung.",
         "Hinweise bei geringer Auflösung, Überlappungen oder Motiven außerhalb des Bogens.",
-        "Entfernen weißer oder schwarzer Hintergründe und Umwandlung in Halbton.",
+        "Entfernen einfarbig weißer oder schwarzer Hintergründe und Umwandlung in Halbton.",
         "Download als transparentes PNG mit 300 dpi.",
         "Projekte lassen sich speichern und wieder öffnen.",
       ],

@@ -373,12 +373,13 @@ export function DtfStudio({ copy }: { copy: DtfCopy }) {
                 </div>
                 <label className={cn(label, "mt-3")}>
                   {copy.background}
-                  <select className={field} value={d.effects.knockout} disabled={busy} onChange={(e) => void updateDesign(d, { effects: { ...d.effects, knockout: e.target.value as Knockout } })}>
+                  <select className={field} aria-describedby={`${d.id}-bg`} value={d.effects.knockout} disabled={busy} onChange={(e) => void updateDesign(d, { effects: { ...d.effects, knockout: e.target.value as Knockout } })}>
                     <option value="none">{copy.bgNone}</option>
                     <option value="white">{copy.bgWhite}</option>
                     <option value="black">{copy.bgBlack}</option>
                   </select>
                 </label>
+                <p id={`${d.id}-bg`} className="mt-1.5 font-figtree text-sm leading-[1.45] text-muted">{copy.backgroundHint}</p>
                 <label className="mt-2 flex min-h-11 items-center gap-3 font-figtree text-sm text-ink">
                   <input type="checkbox" className="size-5 shrink-0 accent-brand-dark" checked={d.effects.halftone} disabled={busy} onChange={(e) => void updateDesign(d, { effects: { ...d.effects, halftone: e.target.checked } })} />
                   {copy.halftone}

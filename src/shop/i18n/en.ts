@@ -524,7 +524,7 @@ export const en: ShopCopy = {
         "PNG, JPG and WebP upload from computer or phone.",
         "Sizes in centimetres, copies, rotation and automatic layout.",
         "Warnings for low resolution, overlapping designs or designs off the sheet.",
-        "White or black background removal and halftone conversion.",
+        "Plain white or black background removal and halftone conversion.",
         "Transparent PNG download at 300 dpi.",
         "Projects that can be saved and reopened.",
       ],
