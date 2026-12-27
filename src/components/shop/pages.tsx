@@ -10,6 +10,7 @@ import { Breadcrumbs, type Crumb } from "./breadcrumbs";
 import { categoryCardData, productCardData } from "./card-data";
 import { ContactForm } from "@/components/contact/contact-form";
 import { JsonLd } from "./json-ld";
+import { ModelDownloads } from "./model-downloads";
 import { ModelViewer } from "./model-viewer";
 import { meetingHref, quoteHref, whatsappHref } from "./links";
 import { ProductActions } from "./product-actions";
@@ -285,6 +286,7 @@ export function ProductPage({ locale, id }: { locale: Locale; id: ProductId }) {
                   )}
                 </div>
               )}
+              {product.modelDownloads && <ModelDownloads files={product.modelDownloads} copy={viewerCopy[locale]} />}
 
               <h2 className={cn(text.h2, "mt-12")}>{ui.sections.problem}</h2>
               <p className={cn(text.body, "mt-4")}>{t.problem}</p>

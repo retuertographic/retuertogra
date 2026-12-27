@@ -32,6 +32,7 @@ primer segmento de la URL (`es`, `tienda`, `laden`…) decide idioma y área seg
   y sus textos en los tres archivos de `src/shop/i18n/`. `npm run typecheck` avisa si falta alguno.
 - **Visor 3D / realidad aumentada en un producto:** guarda el modelo (`.glb`, en metros y a tamaño real) en
   `public/sites/retuertographicdesign/models/` y añade `model: "…"` al producto en `catalog.ts` (ejemplo: `viewer-3d`).
+  Con `modelDownloads` aparece el botón «Descargar modelo 3D» (GLB, USDZ, OBJ en ZIP, STL); sin él no se muestra.
   La foto del producto se usa mientras carga. Componente: `src/components/shop/model-viewer.tsx`; textos:
   `src/shop/viewer-copy.ts` (la línea `hint` describe el roll-up: cámbiala si añades otro modelo).
 - **Enlazar la compra con WooCommerce:** en el producto de `catalog.ts`, añade

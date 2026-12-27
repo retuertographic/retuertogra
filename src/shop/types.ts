@@ -46,6 +46,8 @@ export type Price =
 
 export type PrimaryCta = "buy" | "quote" | "meeting" | "availability";
 
+export type ModelFormat = "glb" | "usdz" | "obj" | "stl";
+
 export type Product = {
   id: ProductId;
   category: CategoryId;
@@ -56,6 +58,8 @@ export type Product = {
   image?: string;
   /** GLB file under public/…/models: shows a 3D / AR viewer instead of the photo. */
   model?: string;
+  /** Files offered in "Download 3D model" below the viewer; leave it out to hide the button. */
+  modelDownloads?: { format: ModelFormat; url: string }[];
   /** Icon for the image placeholder when there is no photo (defaults to the category icon). */
   icon?: "mail" | "trending";
   /** Shown on the shop home and in the main-site catalog. */

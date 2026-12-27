@@ -1,4 +1,5 @@
 import type { Locale } from "@/i18n/config";
+import type { ModelFormat } from "./types";
 
 /** Labels of the 3D / augmented reality viewer (components/shop/model-viewer.tsx). */
 export type ViewerCopy = {
@@ -13,6 +14,9 @@ export type ViewerCopy = {
   qrTitle: string;
   qrBody: string;
   qrAlt: string;
+  download: string;
+  /** What each format is for. */
+  formats: Record<ModelFormat, string>;
 };
 
 export const viewerCopy: Record<Locale, ViewerCopy> = {
@@ -28,6 +32,13 @@ export const viewerCopy: Record<Locale, ViewerCopy> = {
     qrTitle: "Colócalo en tu local",
     qrBody: "Escanea el código con el móvil, abre la página y toca «Verlo en mi espacio». Necesitas un móvil compatible con realidad aumentada.",
     qrAlt: "Código QR para abrir esta página en el móvil",
+    download: "Descargar modelo 3D",
+    formats: {
+      glb: "Web, Android y Blender",
+      usdz: "iPhone, iPad y Mac",
+      obj: "Programas de diseño 3D (ZIP con textura)",
+      stl: "Impresión 3D (en milímetros, sin color)",
+    },
   },
   en: {
     zoomIn: "Zoom in",
@@ -41,6 +52,13 @@ export const viewerCopy: Record<Locale, ViewerCopy> = {
     qrTitle: "Place it in your premises",
     qrBody: "Scan the code with your phone, open the page and tap “View in my space”. You need a phone that supports augmented reality.",
     qrAlt: "QR code to open this page on your phone",
+    download: "Download 3D model",
+    formats: {
+      glb: "Web, Android and Blender",
+      usdz: "iPhone, iPad and Mac",
+      obj: "3D design software (ZIP with texture)",
+      stl: "3D printing (in millimetres, no colour)",
+    },
   },
   de: {
     zoomIn: "Vergrößern",
@@ -54,5 +72,12 @@ export const viewerCopy: Record<Locale, ViewerCopy> = {
     qrTitle: "In Ihren Räumen aufstellen",
     qrBody: "Scannen Sie den Code mit dem Smartphone, öffnen Sie die Seite und tippen Sie auf „In meinem Raum ansehen“. Sie benötigen ein Smartphone, das Augmented Reality unterstützt.",
     qrAlt: "QR-Code, um diese Seite auf dem Smartphone zu öffnen",
+    download: "3D-Modell herunterladen",
+    formats: {
+      glb: "Web, Android und Blender",
+      usdz: "iPhone, iPad und Mac",
+      obj: "3D-Designprogramme (ZIP mit Textur)",
+      stl: "3D-Druck (in Millimetern, ohne Farbe)",
+    },
   },
 };

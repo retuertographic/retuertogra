@@ -9,6 +9,9 @@ import type { Category, CategoryId, Product, ProductId, SolutionGroupId } from "
 /** Stock photo (Magnific/Freepik) stored under public/.../images/stock/<kind>/<id>.webp. */
 const stock = (kind: "categories" | "products", id: string) => `${ASSET_BASE}/stock/${kind}/${id}.webp`;
 
+/** 3D model stored under public/…/models/<file>. */
+const model3d = (file: string) => `${ASSET_BASE.replace(/images$/, "models")}/${file}`;
+
 const categoryList: Omit<Category, "image">[] = [
   { id: "automation", icon: "bot" },
   { id: "apps", icon: "smartphone" },
@@ -36,7 +39,19 @@ const productList: Omit<Product, "image">[] = [
   { id: "custom-apps", category: "apps", price: { kind: "quote" }, primaryCta: "meeting" },
   // Web development
   { id: "custom-website", category: "web", price: { kind: "quote" }, primaryCta: "quote" },
-  { id: "viewer-3d", category: "web", price: { kind: "quote" }, primaryCta: "quote", model: `${ASSET_BASE.replace(/images$/, "models")}/rollup-rgd.glb` },
+  {
+    id: "viewer-3d",
+    category: "web",
+    price: { kind: "quote" },
+    primaryCta: "quote",
+    model: model3d("rollup-rgd.glb"),
+    modelDownloads: [
+      { format: "glb", url: model3d("rollup-rgd.glb") },
+      { format: "usdz", url: model3d("rollup-rgd.usdz") },
+      { format: "obj", url: model3d("rollup-rgd-obj.zip") },
+      { format: "stl", url: model3d("rollup-rgd.stl") },
+    ],
+  },
   // Geolocation & tourism
   { id: "video-guide", category: "geo", price: { kind: "quote" }, primaryCta: "meeting" },
   { id: "canarygps", category: "geo", price: { kind: "quote" }, primaryCta: "quote" },
