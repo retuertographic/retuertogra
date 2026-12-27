@@ -34,6 +34,8 @@ export function ModelViewer({ src, poster, alt, qrSvg, copy }: { src: string; po
       ([entry]) => {
         if (!entry.isIntersecting) return;
         observer.disconnect();
+        // Browsers without 3D graphics keep the photo.
+        if (!document.createElement("canvas").getContext("webgl2")) return setStatus("error");
         import("@google/model-viewer").then(() => setActive(true)).catch(() => setStatus("error"));
       },
       { rootMargin: "200px" },
