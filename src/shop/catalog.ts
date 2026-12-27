@@ -36,6 +36,7 @@ const productList: Omit<Product, "image">[] = [
   { id: "bodyshop-app", category: "apps", price: { kind: "quote" }, primaryCta: "meeting" },
   { id: "citizen-incidents", category: "apps", price: { kind: "quote" }, primaryCta: "meeting" },
   { id: "oidococina", category: "apps", price: { kind: "quote" }, primaryCta: "quote" },
+  { id: "dtf-builder", category: "apps", price: { kind: "quote" }, primaryCta: "quote", demo: "dtf" },
   { id: "custom-apps", category: "apps", price: { kind: "quote" }, primaryCta: "meeting" },
   // Web development
   { id: "custom-website", category: "web", price: { kind: "quote" }, primaryCta: "quote" },
@@ -92,7 +93,7 @@ export const products: Product[] = productList.map((p) => ({ ...p, image: stock(
 
 export const solutionGroups: { id: SolutionGroupId; icon: Category["icon"]; products: ProductId[] }[] = [
   { id: "automation", icon: "bot", products: ["chat-crm", "voice-agent", "invoice-automation", "system-integrations", "menu-pos-sync"] },
-  { id: "apps", icon: "smartphone", products: ["bodyshop-app", "citizen-incidents", "oidococina", "custom-apps"] },
+  { id: "apps", icon: "smartphone", products: ["bodyshop-app", "citizen-incidents", "oidococina", "dtf-builder", "custom-apps"] },
   { id: "web-geo", icon: "code", products: ["custom-website", "viewer-3d", "video-guide", "canarygps"] },
   { id: "marketing-design", icon: "megaphone", products: ["seo-geo-llmo", "social-content", "video-production", "ad-campaigns", "brand-identity"] },
 ];

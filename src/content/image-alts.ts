@@ -489,6 +489,11 @@ export const imageAlts: Record<string, Record<Locale, string>> = {
     en: "Smiling man working on a laptop in a café with shelves of coffee",
     de: "Lächelnder Mann arbeitet in einem Café mit Kaffeeregalen am Laptop",
   },
+  "stock/products/dtf-builder.webp": {
+    es: "Plancha DTF con varios diseños distribuidos en el maquetador online",
+    en: "DTF sheet with several designs arranged in the online builder",
+    de: "DTF-Bogen mit mehreren im Online-Editor angeordneten Motiven",
+  },
   "stock/products/viewer-3d.webp": {
     es: "Modelo 3D de un roll-up de Retuerto Graphic Design",
     en: "3D model of a Retuerto Graphic Design roll-up banner",

@@ -173,6 +173,20 @@ export const faqs: ProductFaqs = {
       a: "Request a quote using the form. Pricing is a custom quote based on scope, and we'll send you a no-obligation proposal.",
     },
   ],
+  "dtf-builder": [
+    {
+      q: "Do customers have to install anything?",
+      a: "No. It works in the browser on a computer or phone. Images are processed on the device itself.",
+    },
+    {
+      q: "Can it be adapted to my sheet sizes and brand?",
+      a: "Yes. We set the sheet width and length, margins, colours and logo to match your business.",
+    },
+    {
+      q: "Does it improve image resolution?",
+      a: "No. The file is exported at 300 dpi, but enlarging a small image does not create new detail. That is why it warns you when the resolution is low.",
+    },
+  ],
   "custom-apps": [
     {
       q: "What kind of applications do you build?",

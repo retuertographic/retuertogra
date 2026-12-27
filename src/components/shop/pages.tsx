@@ -10,6 +10,8 @@ import { Breadcrumbs, type Crumb } from "./breadcrumbs";
 import { categoryCardData, productCardData } from "./card-data";
 import { ContactForm } from "@/components/contact/contact-form";
 import { JsonLd } from "./json-ld";
+import { DtfStudio } from "@/components/dtf/dtf-studio";
+import { dtfCopy } from "@/dtf/copy";
 import { ModelDownloads } from "./model-downloads";
 import { ModelViewer } from "./model-viewer";
 import { meetingHref, quoteHref, whatsappHref } from "./links";
@@ -253,6 +255,16 @@ export function ProductPage({ locale, id }: { locale: Locale; id: ProductId }) {
           </div>
         </Container>
       </section>
+
+      {product.demo === "dtf" && (
+        <section id="demo" className="scroll-mt-24 bg-surface pb-10 min-[1025px]:pb-16">
+          <Container>
+            <h2 className={text.h2}>{dtfCopy[locale].title}</h2>
+            <p className={cn(text.body, "mb-6 mt-3 max-w-[760px]")}>{dtfCopy[locale].intro}</p>
+            <DtfStudio copy={dtfCopy[locale]} />
+          </Container>
+        </section>
+      )}
 
       <section className="py-10 min-[1025px]:py-16">
         <Container>

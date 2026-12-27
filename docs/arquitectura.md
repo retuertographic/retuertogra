@@ -35,6 +35,9 @@ primer segmento de la URL (`es`, `tienda`, `laden`…) decide idioma y área seg
   Con `modelDownloads` aparece el botón «Descargar modelo 3D» (GLB, USDZ, OBJ en ZIP, STL); sin él no se muestra.
   La foto del producto se usa mientras carga. Componente: `src/components/shop/model-viewer.tsx`; textos:
   `src/shop/viewer-copy.ts` (la línea `hint` describe el roll-up: cámbiala si añades otro modelo).
+- **Maquetador DTF (`dtf-builder`):** herramienta propia, hecha desde cero. Interfaz en `src/components/dtf/dtf-studio.tsx`;
+  distribución, imagen, exportación PNG y textos en `src/dtf/`. Se muestra en la ficha con `demo: "dtf"` en `catalog.ts`.
+  Todo se procesa en el navegador; no hay servidor ni subida de archivos.
 - **Enlazar la compra con WooCommerce:** en el producto de `catalog.ts`, añade
   `woo: [{ slug: "<slug-del-producto-en-woocommerce>", amount: 99 }]`. Aparece el botón «Comprar ahora».
 - **Formularios:** contacto, presupuesto (pop-up) y reserva de reunión (pop-up) envían la solicitud

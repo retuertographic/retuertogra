@@ -515,6 +515,23 @@ export const de: ShopCopy = {
       ],
       audience: "Gastronomieprojekte, Küchen und Restaurants, die Inhalte veröffentlichen.",
     },
+    "dtf-builder": {
+      slug: "dtf-druckbogen-editor",
+      name: "Online-Editor für DTF-Druckbögen",
+      shortName: "Online-Editor für DTF-Druckbögen",
+      summary: "Ihre Kunden gestalten ihren DTF-Bogen in Originalmaßen auf Ihrer Website und laden eine druckfertige Datei herunter.",
+      problem: "DTF-Aufträge als Meterware kommen oft als einzelne Dateien mit unklaren Maßen und geringer Auflösung an. Ihr Team verliert Zeit mit dem Anordnen und mit Rückfragen.",
+      features: [
+        "Upload von PNG, JPG und WebP am Computer oder Smartphone.",
+        "Maße in Zentimetern, Kopien, Drehen und automatische Anordnung.",
+        "Hinweise bei geringer Auflösung, Überlappungen oder Motiven außerhalb des Bogens.",
+        "Entfernen weißer oder schwarzer Hintergründe und Umwandlung in Halbton.",
+        "Download als transparentes PNG mit 300 dpi.",
+        "Projekte lassen sich speichern und wieder öffnen.",
+      ],
+      audience: "Druckereien, Textilveredler und Shops, die DTF-Transfers als Meterware verkaufen.",
+      notes: ["Wir installieren den Editor auf Ihrer Website mit Ihrer Marke und Ihren Bogenmaßen. Der Preis hängt von den gewünschten Erweiterungen ab, etwa Tarife, Bestellungen oder Zahlungen."],
+    },
     "custom-apps": {
       slug: "individuelle-apps",
       name: "Individuelle Web-, Mobile- und PWA-Apps",

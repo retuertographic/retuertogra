@@ -10,7 +10,7 @@ export type Industry = { id: IndustryId; image: string; products: ProductId[]; c
 
 
 const list: Omit<Industry, "image">[] = [
-  { id: "graphic-arts", products: ["system-integrations", "custom-website", "whatsapp-chatbot", "invoice-automation"], cases: ["etiquetas-canarias"] },
+  { id: "graphic-arts", products: ["dtf-builder", "system-integrations", "custom-website", "whatsapp-chatbot"], cases: ["etiquetas-canarias"] },
   { id: "workshops", products: ["bodyshop-app", "voice-agent", "whatsapp-chatbot", "custom-website"], cases: ["ireauto", "ctr-mecanica"] },
   { id: "agriculture", products: ["custom-apps", "system-integrations", "custom-website", "seo-geo-llmo"], cases: [] },
   { id: "hospitality", products: ["menu-pos-sync", "voice-agent", "whatsapp-chatbot", "social-content"], cases: ["bombay-babu"] },

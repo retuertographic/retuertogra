@@ -514,6 +514,23 @@ export const en: ShopCopy = {
       ],
       audience: "Food projects, kitchens and restaurants that publish content.",
     },
+    "dtf-builder": {
+      slug: "dtf-gang-sheet-builder",
+      name: "Online DTF gang sheet builder",
+      shortName: "Online DTF gang sheet builder",
+      summary: "Your customers lay out their DTF sheet on your website, at real sizes, and download a print-ready file.",
+      problem: "DTF orders by the metre arrive as loose files with unconfirmed sizes and low resolution. Your team loses time building sheets and asking for corrections.",
+      features: [
+        "PNG, JPG and WebP upload from computer or phone.",
+        "Sizes in centimetres, copies, rotation and automatic layout.",
+        "Warnings for low resolution, overlapping designs or designs off the sheet.",
+        "White or black background removal and halftone conversion.",
+        "Transparent PNG download at 300 dpi.",
+        "Projects that can be saved and reopened.",
+      ],
+      audience: "Print shops, garment decorators and shops that sell DTF transfers by the metre.",
+      notes: ["We install it on your website with your brand and sheet sizes. The price depends on what you want to add, such as rates, orders or payments."],
+    },
     "custom-apps": {
       slug: "custom-apps",
       name: "Custom web, mobile and PWA apps",

@@ -173,6 +173,20 @@ export const faqs: ProductFaqs = {
       a: "Fordern Sie über das Formular ein Angebot an. Der Preis richtet sich nach dem Projektumfang, und Sie erhalten ein unverbindliches Angebot.",
     },
   ],
+  "dtf-builder": [
+    {
+      q: "Müssen Kunden etwas installieren?",
+      a: "Nein. Der Editor läuft im Browser am Computer oder Smartphone. Die Bilder werden direkt auf dem Gerät verarbeitet.",
+    },
+    {
+      q: "Lässt er sich an meine Maße und meine Marke anpassen?",
+      a: "Ja. Wir passen Breite und Länge des Bogens, Ränder, Farben und Logo an Ihr Unternehmen an.",
+    },
+    {
+      q: "Verbessert er die Auflösung der Bilder?",
+      a: "Nein. Die Datei wird mit 300 dpi ausgegeben, aber das Vergrößern eines kleinen Bildes erzeugt keine neuen Details. Deshalb erscheint bei geringer Auflösung ein Hinweis.",
+    },
+  ],
   "custom-apps": [
     {
       q: "Welche Art von Anwendungen entwickeln Sie?",

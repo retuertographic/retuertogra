@@ -173,6 +173,20 @@ export const faqs: ProductFaqs = {
       a: "Solicita un presupuesto con el formulario. El precio es a medida según el alcance y te enviamos una propuesta sin compromiso.",
     },
   ],
+  "dtf-builder": [
+    {
+      q: "¿Los clientes tienen que instalar algo?",
+      a: "No. Funciona en el navegador del ordenador o del móvil. Las imágenes se procesan en el propio dispositivo.",
+    },
+    {
+      q: "¿Se puede adaptar a mis medidas y a mi marca?",
+      a: "Sí. Ajustamos el ancho y el largo de la plancha, los márgenes, los colores y el logotipo a tu negocio.",
+    },
+    {
+      q: "¿Mejora la resolución de las imágenes?",
+      a: "No. El archivo sale a 300 ppp, pero ampliar una imagen pequeña no crea detalle nuevo. Por eso avisa cuando la resolución es baja.",
+    },
+  ],
   "custom-apps": [
     {
       q: "¿Qué tipo de aplicaciones desarrolláis?",

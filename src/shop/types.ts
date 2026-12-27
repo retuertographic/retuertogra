@@ -20,6 +20,7 @@ export const productIds = [
   "citizen-incidents",
   "oidococina",
   "custom-apps",
+  "dtf-builder",
   "custom-website",
   "viewer-3d",
   "video-guide",
@@ -58,6 +59,8 @@ export type Product = {
   image?: string;
   /** GLB file under public/…/models: shows a 3D / AR viewer instead of the photo. */
   model?: string;
+  /** Working tool shown on the product page, under the title. */
+  demo?: "dtf";
   /** Files offered in "Download 3D model" below the viewer; leave it out to hide the button. */
   modelDownloads?: { format: ModelFormat; url: string }[];
   /** Icon for the image placeholder when there is no photo (defaults to the category icon). */

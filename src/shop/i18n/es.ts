@@ -515,6 +515,23 @@ export const es: ShopCopy = {
       ],
       audience: "Proyectos gastronómicos, cocinas y negocios de restauración que publican contenidos.",
     },
+    "dtf-builder": {
+      slug: "maquetador-dtf",
+      name: "Maquetador online para DTF",
+      shortName: "Maquetador online para DTF",
+      summary: "Tus clientes montan su plancha DTF en tu web, con medidas reales, y descargan el archivo listo para imprimir.",
+      problem: "Los pedidos de DTF por metros llegan con archivos sueltos, medidas sin confirmar y baja resolución. Tu equipo pierde tiempo montando planchas y pidiendo correcciones.",
+      features: [
+        "Subida de PNG, JPG y WebP desde el ordenador o el móvil.",
+        "Medidas en centímetros, copias, giro y distribución automática.",
+        "Avisos de baja resolución, diseños superpuestos o fuera de la plancha.",
+        "Eliminación de fondos blancos o negros y conversión en semitono.",
+        "Descarga en PNG transparente a 300 ppp.",
+        "Proyectos que se guardan y se vuelven a abrir.",
+      ],
+      audience: "Imprentas, talleres de personalización textil y tiendas que venden DTF por metros.",
+      notes: ["Lo instalamos en tu web con tu marca y tus medidas de plancha. El precio depende de lo que quieras añadir, como tarifas, pedidos o pagos."],
+    },
     "custom-apps": {
       slug: "aplicaciones-a-medida",
       name: "Aplicaciones web, móviles y PWA a medida",
