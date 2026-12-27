@@ -276,7 +276,7 @@ export function DtfStudio({ copy }: { copy: DtfCopy }) {
         },
         (done) => setProgress(Math.round(done * 100)),
       );
-      save(blob, `dtf-${sheet.w}x${sheet.l}cm-300ppp.png`);
+      save(blob, `retuerto-graphic-design-dtf-${sheet.w}x${sheet.l}cm-300ppp.png`);
       setNotice({ text: fill(copy.exported, { w: sheet.w, l: sheet.l, size: (blob.size / 1048576).toFixed(1) }), error: false });
     } catch {
       setNotice({ text: copy.exportError, error: true });
@@ -295,7 +295,7 @@ export function DtfStudio({ copy }: { copy: DtfCopy }) {
         return { id, name, w, h, effects, image };
       }),
     );
-    save(new Blob([JSON.stringify({ kind: "dtf-sheet", version: 1, sheet, pieces, manual: state.manual, designs: data })], { type: "application/json" }), "plancha-dtf.json");
+    save(new Blob([JSON.stringify({ kind: "dtf-sheet", version: 1, sheet, pieces, manual: state.manual, designs: data })], { type: "application/json" }), "retuerto-graphic-design-proyecto-dtf.json");
   };
 
   const openProject = async (file: File) => {
