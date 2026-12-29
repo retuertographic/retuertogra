@@ -35,6 +35,9 @@ primer segmento de la URL (`es`, `tienda`, `laden`…) decide idioma y área seg
   Con `modelDownloads` aparece el botón «Descargar modelo 3D» (GLB, USDZ, OBJ en ZIP, STL); sin él no se muestra.
   La foto del producto se usa mientras carga. Componente: `src/components/shop/model-viewer.tsx`; textos:
   `src/shop/viewer-copy.ts` (la línea `hint` describe el roll-up: cámbiala si añades otro modelo).
+- **Personalizador (`product-customiser`):** demo abierta. Aquí solo está compilado
+  (`public/…/mockups/customiser.*.js`); el código fuente se guarda en un repositorio privado y no debe subirse a este.
+  Lo carga `src/components/shop/product-customiser.tsx` y se muestra en la ficha con `demo: "customiser"`.
 - **Maquetador DTF (`dtf-builder`):** herramienta propia, hecha desde cero. Interfaz en `src/components/dtf/dtf-studio.tsx`;
   distribución, imagen, exportación PNG y textos en `src/dtf/`. Se muestra en la ficha con `demo: "dtf"` en `catalog.ts`.
   Todo se procesa en el navegador; no hay servidor ni subida de archivos.

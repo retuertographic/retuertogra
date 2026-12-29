@@ -38,6 +38,8 @@ const internal = {
   "/book-an-appointment/": "/shop/contact/",
   "/shopx/": "/shop/",
   "/store-manager/": "/shop/",
+  // Short address of the product customiser, easy to dictate
+  "/configuradordeproductos/": "/tienda/diseno-grafico/personalizador-de-productos/",
   // Spanish
   "/es/contact/": "/tienda/contacto/",
   "/es/tienda/": "/tienda/",

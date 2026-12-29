@@ -76,6 +76,7 @@ const productList: Omit<Product, "image">[] = [
   { id: "video-production", category: "marketing", price: { kind: "quote" }, primaryCta: "availability" },
   { id: "ad-campaigns", category: "marketing", price: { kind: "quote" }, primaryCta: "quote" },
   // Graphic design
+  { id: "product-customiser", category: "design", price: { kind: "quote" }, primaryCta: "quote", demo: "customiser" },
   { id: "brand-identity", category: "design", price: { kind: "quote" }, primaryCta: "quote" },
   // Maintenance & support
   { id: "web-maintenance", category: "maintenance", price: { kind: "from", amount: 99, period: "month" }, primaryCta: "buy", featured: true },
@@ -95,7 +96,7 @@ export const solutionGroups: { id: SolutionGroupId; icon: Category["icon"]; prod
   { id: "automation", icon: "bot", products: ["chat-crm", "voice-agent", "invoice-automation", "system-integrations", "menu-pos-sync"] },
   { id: "apps", icon: "smartphone", products: ["bodyshop-app", "citizen-incidents", "oidococina", "dtf-builder", "custom-apps"] },
   { id: "web-geo", icon: "code", products: ["custom-website", "viewer-3d", "video-guide", "canarygps"] },
-  { id: "marketing-design", icon: "megaphone", products: ["seo-geo-llmo", "social-content", "video-production", "ad-campaigns", "brand-identity"] },
+  { id: "marketing-design", icon: "megaphone", products: ["seo-geo-llmo", "social-content", "video-production", "ad-campaigns", "product-customiser", "brand-identity"] },
 ];
 
 /** "Subscription" badge for monthly plans, "Custom" for quote-based services. */

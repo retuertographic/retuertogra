@@ -397,6 +397,20 @@ export const faqs: ProductFaqs = {
       a: "Der Preis für die Betreuung richtet sich nach dem Projektumfang. Fordern Sie ein Angebot an und wir senden Ihnen ein unverbindliches Angebot.",
     },
   ],
+  "product-customiser": [
+    {
+      q: "Wer legt die Preise fest?",
+      a: "Sie. Sie bestimmen Grundpreis, Aufpreise und Mengenrabatte, das System berechnet die Summe. Kunden können sie nicht ändern.",
+    },
+    {
+      q: "Lassen sich weitere Produkte und Varianten ergänzen?",
+      a: "Ja. Wir richten jedes Produkt mit eigenen Optionen ein, etwa Größen, Papiere, Veredelungen oder Seitenzahl.",
+    },
+    {
+      q: "Eignet sich die Vorschau für den Druck?",
+      a: "Nein. Sie dient zur Kontrolle des Designs. Gedruckt wird mit den Originaldateien.",
+    },
+  ],
   "brand-identity": [
     {
       q: "Was umfasst der Service für Corporate Identity?",

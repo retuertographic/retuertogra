@@ -489,6 +489,11 @@ export const imageAlts: Record<string, Record<Locale, string>> = {
     en: "Smiling man working on a laptop in a café with shelves of coffee",
     de: "Lächelnder Mann arbeitet in einem Café mit Kaffeeregalen am Laptop",
   },
+  "stock/products/product-customiser.webp": {
+    es: "Calendario, taza, camiseta y tarjetas con un diseño de ejemplo",
+    en: "Calendar, mug, T-shirt and cards with a sample design",
+    de: "Kalender, Tasse, T-Shirt und Karten mit einem Beispieldesign",
+  },
   "stock/products/dtf-builder.webp": {
     es: "Plancha DTF con varios diseños distribuidos en el maquetador online",
     en: "DTF sheet with several designs arranged in the online builder",

@@ -13,6 +13,8 @@ import { JsonLd } from "./json-ld";
 import { DtfStudio } from "@/components/dtf/dtf-studio";
 import { dtfCopy } from "@/dtf/copy";
 import { ModelDownloads } from "./model-downloads";
+import { ProductCustomiser } from "./product-customiser";
+import { customiserCopy } from "@/customiser/copy";
 import { ModelViewer } from "./model-viewer";
 import { meetingHref, quoteHref, whatsappHref } from "./links";
 import { ProductActions } from "./product-actions";
@@ -262,6 +264,16 @@ export function ProductPage({ locale, id }: { locale: Locale; id: ProductId }) {
             <h2 className={text.h2}>{dtfCopy[locale].title}</h2>
             <p className={cn(text.body, "mb-6 mt-3 max-w-[760px]")}>{dtfCopy[locale].intro}</p>
             <DtfStudio copy={dtfCopy[locale]} />
+          </Container>
+        </section>
+      )}
+
+      {product.demo === "customiser" && (
+        <section id="demo" className="scroll-mt-24 bg-surface pb-10 min-[1025px]:pb-16">
+          <Container>
+            <h2 className={text.h2}>{customiserCopy[locale].title}</h2>
+            <p className={cn(text.body, "mb-6 mt-3 max-w-[760px]")}>{customiserCopy[locale].intro}</p>
+            <ProductCustomiser locale={locale} />
           </Container>
         </section>
       )}

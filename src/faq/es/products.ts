@@ -397,6 +397,20 @@ export const faqs: ProductFaqs = {
       a: "La gestión tiene presupuesto a medida según el alcance. Solicítalo y te enviamos una propuesta sin compromiso.",
     },
   ],
+  "product-customiser": [
+    {
+      q: "¿Quién decide los precios?",
+      a: "Tú. Defines el precio base, los suplementos y los descuentos por cantidad, y el sistema calcula el total. El cliente no puede cambiarlos.",
+    },
+    {
+      q: "¿Se pueden añadir otros productos y variantes?",
+      a: "Sí. Preparamos cada producto con sus opciones, como tamaños, papeles, acabados o número de páginas.",
+    },
+    {
+      q: "¿La vista previa sirve para imprimir?",
+      a: "No. Es una imagen para comprobar el diseño. Para imprimir se usan los archivos originales.",
+    },
+  ],
   "brand-identity": [
     {
       q: "¿Qué incluye el servicio de identidad corporativa?",

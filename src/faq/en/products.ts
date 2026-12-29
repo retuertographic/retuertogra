@@ -397,6 +397,20 @@ export const faqs: ProductFaqs = {
       a: "Management has a custom quote based on scope. Request one and we'll send you a no-obligation proposal.",
     },
   ],
+  "product-customiser": [
+    {
+      q: "Who sets the prices?",
+      a: "You do. You define the base price, supplements and quantity discounts, and the system works out the total. Customers cannot change them.",
+    },
+    {
+      q: "Can other products and options be added?",
+      a: "Yes. We set up each product with its own options, such as sizes, papers, finishes or number of pages.",
+    },
+    {
+      q: "Can the preview be used for printing?",
+      a: "No. It is an image for checking the design. The original files are used for printing.",
+    },
+  ],
   "brand-identity": [
     {
       q: "What does the corporate identity service include?",

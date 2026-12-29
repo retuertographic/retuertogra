@@ -31,6 +31,7 @@ export const productIds = [
   "ad-campaigns",
   "email-marketing",
   "seo-geo-llmo",
+  "product-customiser",
   "brand-identity",
   "web-maintenance",
   "data-protection",
@@ -60,7 +61,7 @@ export type Product = {
   /** GLB file under public/…/models: shows a 3D / AR viewer instead of the photo. */
   model?: string;
   /** Working tool shown on the product page, under the title. */
-  demo?: "dtf";
+  demo?: "dtf" | "customiser";
   /** Files offered in "Download 3D model" below the viewer; leave it out to hide the button. */
   modelDownloads?: { format: ModelFormat; url: string }[];
   /** Icon for the image placeholder when there is no photo (defaults to the category icon). */
