@@ -14,6 +14,7 @@ import { DtfStudio } from "@/components/dtf/dtf-studio";
 import { dtfCopy } from "@/dtf/copy";
 import { ModelDownloads } from "./model-downloads";
 import { ProductCustomiser } from "./product-customiser";
+import { ToolGuard } from "./tool-guard";
 import { customiserCopy } from "@/customiser/copy";
 import { ModelViewer } from "./model-viewer";
 import { meetingHref, quoteHref, whatsappHref } from "./links";
@@ -263,7 +264,9 @@ export function ProductPage({ locale, id }: { locale: Locale; id: ProductId }) {
           <Container>
             <h2 className={text.h2}>{dtfCopy[locale].title}</h2>
             <p className={cn(text.body, "mb-6 mt-3 max-w-[760px]")}>{dtfCopy[locale].intro}</p>
-            <DtfStudio copy={dtfCopy[locale]} />
+            <ToolGuard locale={locale}>
+              <DtfStudio copy={dtfCopy[locale]} />
+            </ToolGuard>
           </Container>
         </section>
       )}
@@ -283,13 +286,15 @@ export function ProductPage({ locale, id }: { locale: Locale; id: ProductId }) {
           <div className="grid items-start gap-10 min-[1025px]:grid-cols-[1fr_380px] min-[1025px]:gap-16">
             <div>
               {product.model && product.image ? (
-                <ModelViewer
-                  src={product.model}
-                  poster={product.image}
-                  alt={photoAlt(product.image, locale)}
-                  qrSvg={qrSvg(new URL(shopRouteHref(locale, { type: "product", id }), SITE_ORIGIN).href)}
-                  copy={viewerCopy[locale]}
-                />
+                <ToolGuard locale={locale}>
+                  <ModelViewer
+                    src={product.model}
+                    poster={product.image}
+                    alt={photoAlt(product.image, locale)}
+                    qrSvg={qrSvg(new URL(shopRouteHref(locale, { type: "product", id }), SITE_ORIGIN).href)}
+                    copy={viewerCopy[locale]}
+                  />
+                </ToolGuard>
               ) : (
                 <div className="relative aspect-[16/9] overflow-hidden rounded-[20px] border border-line">
                   {product.image ? (
