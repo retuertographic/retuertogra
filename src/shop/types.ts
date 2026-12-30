@@ -73,6 +73,9 @@ export type Product = {
 export const solutionGroupIds = ["automation", "apps", "web-geo", "marketing-design"] as const;
 export type SolutionGroupId = (typeof solutionGroupIds)[number];
 
+export const menuGroupIds = ["web", "apps", "automation", "marketing"] as const;
+export type MenuGroupId = (typeof menuGroupIds)[number];
+
 export type Category = {
   id: CategoryId;
   icon: "bot" | "smartphone" | "code" | "map" | "qr" | "megaphone" | "palette" | "wrench";
@@ -127,7 +130,8 @@ export type ProductCopy = {
 
 export type ShopUi = {
   shopName: string;
-  breadcrumbHome: string;
+  /** First breadcrumb of the catalogue page: the shop. */
+  breadcrumbShop: string;
   services: string;
   products: string;
   projects: string;
@@ -183,6 +187,8 @@ export type ShopUi = {
   viewServices: string;
   viewAllServices: string;
   viewCatalog: string;
+  /** Services panel of the main menu. */
+  menu: { groups: Record<MenuGroupId, string>; tryIt: string };
   featuredEyebrow: string;
   ctaEyebrow: string;
   steps: { title: string; items: { title: string; body: string }[] };
@@ -192,6 +198,28 @@ export type ShopUi = {
   /** Prefilled WhatsApp text on a product page; "{product}" is replaced. */
   whatsappProductMessage: string;
   floatingWhatsapp: string;
+};
+
+/** Filters and sorting of the full catalogue. */
+export type CatalogBrowserCopy = {
+  search: string;
+  placeholder: string;
+  type: string;
+  types: { services: string; features: string; all: string };
+  category: string;
+  sector: string;
+  price: string;
+  prices: { all: string; priced: string; quote: string };
+  sort: string;
+  sorts: { recommended: string; name: string; buy: string };
+  any: string;
+  anySector: string;
+  tryable: string;
+  results: string;
+  result: string;
+  none: string;
+  clear: string;
+  featureBadge: string;
 };
 
 export type ShopPageCopy = {
@@ -222,11 +250,9 @@ export type ShopPageCopy = {
     metaDescription: string;
     title: string;
     intro: string;
-    pricedTitle: string;
-    customTitle: string;
+    browser: CatalogBrowserCopy;
   };
   contact: {
-    slug: string;
     metaTitle: string;
     metaDescription: string;
     title: string;

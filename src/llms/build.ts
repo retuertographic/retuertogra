@@ -14,7 +14,10 @@ import { industriesHref } from "@/industries/routes";
 import { legalDocs, legalHref } from "@/legal/registry";
 import { categories, productsInCategory } from "@/shop/catalog";
 import { shopCopy } from "@/shop/i18n";
-import { shopRouteHref } from "@/shop/routes";
+import { featureHref, shopRouteHref } from "@/shop/routes";
+import { featureCopy } from "@/stores/content";
+import { storesCopy } from "@/stores/copy";
+import { featureGroupIds, features } from "@/stores/registry";
 import { industryFaqs, productFaqs } from "@/faq";
 import type { Faq } from "@/faq/types";
 import { plainFaqText } from "@/faq/text";
@@ -78,6 +81,23 @@ function services(full: boolean): string[] {
   });
 }
 
+/** "Online stores" service: its functions, by group. */
+function stores(full: boolean): string[] {
+  const t = storesCopy[L];
+  return [
+    "",
+    `### ${t.name}`,
+    "",
+    link(t.name, shopRouteHref(L, { type: "stores" }), t.summary),
+    ...featureGroupIds.flatMap((g) => {
+      const items = features.filter((f) => f.group === g).map((f) => ({ ...f, copy: featureCopy[L][f.id] }));
+      return full
+        ? ["", `#### ${t.groups[g].name}`, "", ...items.map((f) => link(f.copy.name, featureHref(L, f.id), f.copy.summary))]
+        : [`- ${t.groups[g].name}: ${items.map((f) => f.copy.name).join(", ")}`];
+    }),
+  ];
+}
+
 function sectors(full: boolean): string[] {
   const copy = industriesCopy[L].industries;
   return industries.flatMap((i) => {
@@ -131,6 +151,7 @@ function moreLinks(): string[] {
   return [
     link(aboutCopy[L].title, aboutHref(L), aboutCopy[L].metaDescription),
     link(docs.faq.title, legalHref(L, "faq"), docs.faq.description),
+    link("Catálogo completo", shopRouteHref(L, { type: "products" }), "Todos los servicios y funciones, con buscador, filtros y orden"),
     link("Contacto", shopRouteHref(L, { type: "contact" }), "Formulario por WhatsApp y reserva de reuniones"),
     link("Diccionario", glossaryHref(L), "Glosario de términos de diseño, web, marketing e IA"),
     link(docs.privacy.title, legalHref(L, "privacy")),
@@ -150,6 +171,7 @@ export function buildLlmsTxt(full: boolean): string {
     "",
     "## Servicios",
     ...services(full),
+    ...stores(full),
     "",
     "## Sectores",
     ...(full ? [] : [""]),

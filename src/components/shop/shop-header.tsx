@@ -8,7 +8,7 @@ import { type Locale, localeConfig, locales } from "@/i18n/config";
 import type { NavItem } from "@/i18n/dictionaries";
 import type { Alternates } from "@/i18n/routing";
 import { cn } from "@/lib/utils";
-import { MobileMenu } from "@/components/layout/mobile-menu";
+import { MenuBadge, MobileMenu } from "@/components/layout/mobile-menu";
 import { btn } from "./ui";
 
 type ShopHeaderProps = {
@@ -27,6 +27,16 @@ type ShopHeaderProps = {
   strings: { switchTo: string; cart: string; shop: string; toggleMenu: string; quote: string; search: string };
   /** Desktop dropdown of the nav item whose href matches: latest articles + glossary. */
   blogMenu: BlogMenu;
+  /** Desktop panel of the nav item whose href matches: every service, by category. */
+  servicesMenu: ServicesMenu;
+};
+
+export type ServicesMenu = {
+  href: string;
+  /** Each column holds whole categories; the services are their children. */
+  columns: NavItem[][];
+  all: { label: string; href: string };
+  catalog: { label: string; href: string };
 };
 
 export type BlogMenu = {
@@ -91,7 +101,41 @@ function BlogDropdown({ menu }: { menu: BlogMenu }) {
   );
 }
 
-export function ShopHeader({ locale, nav, menu, menuActiveHref, activeHref, homeHref, alternates, quoteHref, searchHref, strings, blogMenu }: ShopHeaderProps) {
+/** Services panel (desktop hover / keyboard focus), as wide as the header. */
+function ServicesPanel({ menu }: { menu: ServicesMenu }) {
+  return (
+    <div className="max-h-[calc(100dvh-6rem)] overflow-y-auto rounded-2xl border border-line bg-white p-5 shadow-lg">
+      <div className="grid grid-cols-4 gap-x-5">
+        {menu.columns.map((column) => (
+          <div key={column[0].href} className="space-y-4">
+            {column.map((category) => (
+              <div key={category.href}>
+                <a href={category.href} className="block px-2.5 font-poppins text-[15px] font-semibold text-brand-dark hover:text-ink">{category.label}</a>
+                <ul className="mt-1">
+                  {category.children?.map((service) => (
+                    <li key={service.href}>
+                      <a href={service.href} className="block rounded-lg px-2.5 py-1.5 font-figtree text-[14px] leading-snug text-ink hover:bg-brand-soft hover:text-brand-dark">
+                        {service.label}
+                        {service.badge && " "}
+                        {service.badge && <MenuBadge label={service.badge} />}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+        ))}
+      </div>
+      <div className="mt-4 flex items-center justify-between border-t border-line px-2.5 pt-4 font-figtree text-sm font-semibold">
+        <a href={menu.all.href} className="text-brand-dark hover:text-ink">{menu.all.label} →</a>
+        <a href={menu.catalog.href} className="text-ink hover:text-brand-dark">{menu.catalog.label} →</a>
+      </div>
+    </div>
+  );
+}
+
+export function ShopHeader({ locale, nav, menu, menuActiveHref, activeHref, homeHref, alternates, quoteHref, searchHref, strings, blogMenu, servicesMenu }: ShopHeaderProps) {
   const [menuOpen, setMenuOpen] = useState(false);
   const [langOpen, setLangOpen] = useState(false);
   const current = localeConfig[locale];
@@ -155,7 +199,7 @@ export function ShopHeader({ locale, nav, menu, menuActiveHref, activeHref, home
 
   return (
     <header className="sticky top-0 z-50 border-b border-line bg-white/95 backdrop-blur">
-      <div className="mx-auto flex h-16 w-full max-w-[1200px] items-center gap-4 px-4 min-[1025px]:h-20 min-[1025px]:px-6">
+      <div className="relative mx-auto flex h-16 w-full max-w-[1200px] items-center gap-4 px-4 min-[1025px]:h-20 min-[1025px]:px-6">
         <a href={homeHref} className="shrink-0" aria-label="Retuerto Graphic Design">
           <Image
             src={`${ASSET_BASE}/logo.png`}
@@ -176,6 +220,19 @@ export function ShopHeader({ locale, nav, menu, menuActiveHref, activeHref, home
               navGap[locale].link,
               active ? cn("text-brand-dark after:absolute after:bottom-0 after:h-[3px] after:rounded-full after:bg-brand", navGap[locale].underline) : "text-ink hover:text-brand-dark",
             );
+            if (item.href === servicesMenu.href) {
+              return (
+                <div key={item.label} className="group h-full">
+                  <a href={item.href} className={link} aria-haspopup="true" aria-current={active ? "page" : undefined}>
+                    {item.label}
+                    <ChevronDown className="size-3.5 transition-transform group-hover:rotate-180" aria-hidden="true" />
+                  </a>
+                  <div className="invisible absolute inset-x-6 top-full z-50 pt-2 opacity-0 transition-opacity group-focus-within:visible group-focus-within:opacity-100 group-hover:visible group-hover:opacity-100">
+                    <ServicesPanel menu={servicesMenu} />
+                  </div>
+                </div>
+              );
+            }
             if (item.href === blogMenu.href) {
               return (
                 <div key={item.label} className="group relative h-full">

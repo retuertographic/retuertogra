@@ -18,10 +18,13 @@ import {
 } from "@/components/shop/pages";
 import { ShopHomePage } from "@/components/shop/shop-home";
 import { shopMetadata } from "@/components/shop/structured-data";
+import { FeaturePage, StoresPage } from "@/components/stores/stores-pages";
 import { type Locale, localeConfig, locales } from "@/i18n/config";
 import { resolveSegment } from "@/i18n/routing";
 import { type LegalDocId, englishLegalSegments, legalDocIds, legalDocs, resolveLegalSlug } from "@/legal/registry";
 import { shopCopy } from "@/shop/i18n";
+import { featureCopy } from "@/stores/content";
+import { storesCopy } from "@/stores/copy";
 import { CasePage, CasesIndexPage, caseMetadata, casesIndexMetadata } from "@/components/cases/case-pages";
 import { IndustriesIndexPage, IndustryPage, industriesIndexMetadata, industryMetadata } from "@/components/industries/industry-pages";
 import { casesCopy } from "@/cases/i18n";
@@ -36,7 +39,7 @@ type Params = { segment: string; slug?: string[] };
 
 export function generateStaticParams(): Params[] {
   return locales.flatMap((locale) => {
-    const { siteSegment, shopSegment } = localeConfig[locale];
+    const { siteSegment } = localeConfig[locale];
     const legalSlugs = legalDocIds.map((id) => legalDocs[locale][id].slug);
     const blogPaths = [
       [blogSlug[locale]],
@@ -60,7 +63,10 @@ export function generateStaticParams(): Params[] {
           ...legalSlugs.map((slug) => ({ segment: slug, slug: [] })),
           ...blogPaths.map(([first, ...rest]) => ({ segment: first, slug: rest })),
         ];
-    const shop = allShopRoutes().map((route) => ({ segment: shopSegment, slug: shopPath(locale, route) }));
+    const shop = allShopRoutes().map((route) => {
+      const [segment, ...slug] = shopPath(locale, route);
+      return { segment, slug };
+    });
     return [...site, ...shop];
   });
 }
@@ -114,7 +120,7 @@ function resolve({ segment, slug = [] }: Params): Resolved | null {
     if (slug.length === 0) return { kind: "home", locale: area.locale };
     return resolveSitePath(area.locale, slug);
   }
-  const route = resolveShopRoute(area.locale, slug);
+  const route = resolveShopRoute(area.locale, [segment, ...slug]);
   return route ? { kind: "shop", locale: area.locale, route } : null;
 }
 
@@ -185,10 +191,7 @@ export default async function SegmentPage({ params }: PageProps<"/[segment]/[[..
   }
   const { locale, route } = resolved;
 
-  const productName = route.type === "product" ? shopCopy[locale].products[route.id].name : null;
-  const whatsappText = productName
-    ? shopCopy[locale].ui.whatsappProductMessage.replace("{product}", productName)
-    : undefined;
+  const whatsappText = pageWhatsappText(locale, route);
 
   return (
     <PageShell locale={locale} alternates={shopAlternates(route)} activeHref={activeNavHref(locale, route)} whatsappText={whatsappText}>
@@ -199,12 +202,23 @@ export default async function SegmentPage({ params }: PageProps<"/[segment]/[[..
       {route.type === "contact" && <ContactPage locale={locale} />}
       {route.type === "category" && <CategoryPage locale={locale} id={route.id} />}
       {route.type === "product" && <ProductPage locale={locale} id={route.id} />}
+      {route.type === "stores" && <StoresPage locale={locale} />}
+      {route.type === "feature" && <FeaturePage locale={locale} id={route.id} />}
     </PageShell>
   );
 }
 
-/** Shop nav item to underline: Contact or Services (everything else, products included). */
-function activeNavHref(locale: Locale, route: ShopRoute): string {
+/** Prefilled WhatsApp text that names the page's service. */
+function pageWhatsappText(locale: Locale, route: ShopRoute): string | undefined {
+  if (route.type === "product") return shopCopy[locale].ui.whatsappProductMessage.replace("{product}", shopCopy[locale].products[route.id].name);
+  if (route.type === "stores") return storesCopy[locale].whatsapp.replace("{name}", storesCopy[locale].name);
+  if (route.type === "feature") return storesCopy[locale].whatsapp.replace("{name}", featureCopy[locale][route.id].name);
+  return undefined;
+}
+
+/** Nav item to underline: Contact or Services; the catalogue belongs to the shop, outside the menu. */
+function activeNavHref(locale: Locale, route: ShopRoute): string | undefined {
+  if (route.type === "products") return undefined;
   if (route.type === "contact") return shopRouteHref(locale, { type: "contact" });
   return shopRouteHref(locale, { type: "home" });
 }

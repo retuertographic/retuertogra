@@ -12,9 +12,11 @@ import { ContactForm } from "./contact-form";
 // JavaScript the link still goes to the form on the contact page.
 const QUOTE_LINKS = "a[data-quote], a[href$='#form']:not([data-booking])";
 
-export function QuoteDialog({ locale, ui, whatsappText }: { locale: Locale; ui: ShopUi; whatsappText: string }) {
+export function QuoteDialog({ locale, ui, whatsappText, chosenLabel }: { locale: Locale; ui: ShopUi; whatsappText: string; chosenLabel: string }) {
   const close = contactCopy(locale).booking.close;
   const [open, setOpen] = useState(false);
+  /** Store functions picked on the "Online stores" page (data-quote-items). */
+  const [items, setItems] = useState<string[]>([]);
   const panel = useRef<HTMLDivElement>(null);
   const opener = useRef<HTMLElement | null>(null);
 
@@ -24,6 +26,7 @@ export function QuoteDialog({ locale, ui, whatsappText }: { locale: Locale; ui: 
       if (!link || e.defaultPrevented || e.metaKey || e.ctrlKey || e.shiftKey) return;
       e.preventDefault();
       opener.current = link;
+      setItems(link.dataset.quoteItems?.split("|") ?? []);
       setOpen(true);
     };
     document.addEventListener("click", onClick);
@@ -48,6 +51,8 @@ export function QuoteDialog({ locale, ui, whatsappText }: { locale: Locale; ui: 
 
   if (!open) return null;
 
+  const chosen = items.length ? `${chosenLabel}: ${items.join(", ")}` : "";
+
   return (
     <div className="fixed inset-0 z-[1000002] flex items-end justify-center min-[640px]:items-center min-[640px]:p-6">
       <button type="button" aria-label={close} onClick={() => setOpen(false)} className="absolute inset-0 bg-ink/50" />
@@ -69,7 +74,8 @@ export function QuoteDialog({ locale, ui, whatsappText }: { locale: Locale; ui: 
           </button>
         </div>
         <div className="overflow-y-auto px-5 pb-6 pt-5 min-[640px]:px-7">
-          <ContactForm locale={locale} intro={whatsappText} idPrefix="quote" />
+          {chosen && <p className="mb-5 rounded-xl bg-brand-soft px-4 py-3 font-figtree text-sm leading-[1.5] text-ink">{chosen}</p>}
+          <ContactForm locale={locale} intro={chosen ? `${whatsappText}\n${chosen}` : whatsappText} idPrefix="quote" />
         </div>
       </div>
     </div>

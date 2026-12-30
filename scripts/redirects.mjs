@@ -5,8 +5,8 @@
 //
 // Old URLs come from https://retuertographicdesign.com/wp-sitemap.xml and the
 // site menus. Paths that the new site already serves with the same address
-// (/shop/, /blog/, /faq/, /case-studies/, legal pages, /es/ legal pages…) need
-// no redirect. Demo content of the old theme (furniture posts, hello-world,
+// (/services/, /contact/, /blog/, /faq/, /case-studies/, legal pages, /es/ legal
+// pages…) need no redirect. Demo content of the old theme (furniture posts, hello-world,
 // templately pages) is left to 404 on purpose.
 
 import fs from "node:fs";
@@ -22,28 +22,61 @@ const wooOrigin = (process.env.NEXT_PUBLIC_WOO_ORIGIN || "https://shop.retuertog
 /** Old path → new path on this site. */
 const internal = {
   // English (WordPress default language)
-  "/services/": "/shop/products/",
-  "/graphic-design-branding/": "/shop/graphic-design/",
-  "/web-development/": "/shop/web-development/",
-  "/e-commerce-optimization/": "/shop/web-development/",
-  "/mobile-apps/": "/shop/web-mobile-applications/",
-  "/ai-automations/": "/shop/automation/",
-  "/video-production/": "/shop/marketing-social-media/video-production/",
-  "/digital-marketing-ad-campaigns/": "/shop/marketing-social-media/ad-campaigns/",
+  "/graphic-design-branding/": "/services/graphic-design/",
+  "/web-development/": "/services/web-development/",
+  "/e-commerce-optimization/": "/services/online-stores/",
+  "/mobile-apps/": "/services/web-mobile-applications/",
+  "/ai-automations/": "/services/automation/",
+  "/video-production/": "/services/marketing-social-media/video-production/",
+  "/digital-marketing-ad-campaigns/": "/services/marketing-social-media/ad-campaigns/",
   // /about-us/ is served again by the new "About us" page.
   "/about-us-2/": "/about-us/",
   "/about-us-3/": "/about-us/",
   "/retuerto-graphic-design/": "/",
-  "/contact/": "/shop/contact/",
-  "/book-an-appointment/": "/shop/contact/",
-  "/shopx/": "/shop/",
-  "/store-manager/": "/shop/",
+  "/book-an-appointment/": "/contact/",
+  "/shopx/": "/shop/catalogue/",
+  "/store-manager/": "/shop/catalogue/",
   // Short address of the product customiser, easy to dictate
-  "/configuradordeproductos/": "/tienda/diseno-grafico/personalizador-de-productos/",
+  "/configuradordeproductos/": "/servicios/desarrollo-web/personalizador-de-productos/",
   // Spanish
-  "/es/contact/": "/tienda/contacto/",
-  "/es/tienda/": "/tienda/",
+  "/es/contact/": "/contacto/",
+  "/es/tienda/": "/tienda/catalogo/",
+  // The shop areas now hold only the catalogue
+  "/shop/": "/shop/catalogue/",
+  "/shop/products/": "/shop/catalogue/",
+  "/shop/contact/": "/contact/",
+  "/tienda/": "/tienda/catalogo/",
+  "/tienda/productos/": "/tienda/catalogo/",
+  "/tienda/contacto/": "/contacto/",
+  "/laden/": "/laden/katalog/",
+  "/laden/produkte/": "/laden/katalog/",
+  "/laden/kontakt/": "/kontakt/",
+  // The customiser moved from graphic design to web development
+  "/shop/graphic-design/online-product-customiser/": "/services/web-development/online-product-customiser/",
+  "/tienda/diseno-grafico/personalizador-de-productos/": "/servicios/desarrollo-web/personalizador-de-productos/",
+  "/laden/grafikdesign/produktkonfigurator/": "/leistungen/webentwicklung/produktkonfigurator/",
 };
+
+/**
+ * Until December 2026 the services lived under the shop area: every category and
+ * service page keeps a redirect from its old address (/tienda/<path>/ →
+ * /servicios/<path>/). Pages created after the move are listed in `skip`.
+ */
+const movedAreas = [
+  { from: "shop", to: "services", skip: ["online-stores", "web-development/online-product-customiser"] },
+  { from: "tienda", to: "servicios", skip: ["tiendas-online", "desarrollo-web/personalizador-de-productos"] },
+  { from: "laden", to: "leistungen", skip: ["onlineshops", "webentwicklung/produktkonfigurator"] },
+];
+
+for (const { from, to, skip } of movedAreas) {
+  const root = path.join(OUT, to);
+  for (const entry of fs.readdirSync(root, { recursive: true, withFileTypes: true })) {
+    if (!entry.isFile() || entry.name !== "index.html") continue;
+    const page = path.relative(root, entry.parentPath).split(path.sep).join("/");
+    if (!page || skip.some((s) => page === s || page.startsWith(`${s}/`))) continue;
+    internal[`/${from}/${page}/`] = `/${to}/${page}/`;
+  }
+}
 
 /** WooCommerce pages: they move with the store (shop.retuertographicdesign.com). */
 const woo = [
@@ -69,7 +102,7 @@ function page(target, canonical) {
 <link rel="canonical" href="${escape(canonical)}">
 <meta name="robots" content="noindex, follow">
 <meta http-equiv="refresh" content="0; url=${t}">
-<script>location.replace(${JSON.stringify(target)} + location.hash)</script>
+<script>location.replace(${JSON.stringify(target)} + location.search + location.hash)</script>
 </head>
 <body><p><a href="${t}">${t}</a></p></body>
 </html>

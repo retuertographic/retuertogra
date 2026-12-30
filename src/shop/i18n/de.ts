@@ -3,8 +3,8 @@ import type { ShopCopy } from "../types";
 // Translated from the Spanish/English copy; worth a review by a native speaker.
 export const de: ShopCopy = {
   ui: {
-    shopName: "Retuerto Graphic Design Shop",
-    breadcrumbHome: "Shop",
+    shopName: "Retuerto Graphic Design",
+    breadcrumbShop: "Shop",
     services: "Leistungen",
     products: "Produkte",
     projects: "Projekte",
@@ -69,6 +69,7 @@ export const de: ShopCopy = {
     viewServices: "Leistungen ansehen",
     viewAllServices: "Alle Leistungen ansehen",
     viewCatalog: "Gesamten Katalog ansehen",
+    menu: { groups: { web: "Web und Wartung", apps: "Anwendungen", automation: "Automatisierung und KI", marketing: "Marketing und Design" }, tryIt: "Ausprobieren" },
     featuredEyebrow: "Besonders gefragt",
     ctaEyebrow: "Erlebnisse verbinden · Sprechen wir",
     steps: {
@@ -91,7 +92,7 @@ export const de: ShopCopy = {
   },
   pages: {
     home: {
-      metaTitle: "Shop für digitale Leistungen | Retuerto Graphic Design",
+      metaTitle: "Digitale Leistungen: Web, Apps, KI, Marketing | Retuerto Graphic Design",
       metaDescription:
         "KI-Automatisierung, Web- und Mobile-Apps, Webentwicklung, Marketing, Grafikdesign und Wartung. Sofort buchbare Leistungen und individuelle Projekte.",
       eyebrow: "Erlebnisse verbinden",
@@ -132,18 +133,35 @@ export const de: ShopCopy = {
       ctaBody: "Erzählen Sie uns von Ihrer Idee und von wem Sie gehört werden möchten – wir helfen bei Lösung, Umfang und Budget.",
     },
     products: {
-      slug: "produkte",
-      metaTitle: "Produkte und Leistungen | Retuerto Graphic Design Shop",
+      slug: "katalog",
+      metaTitle: "Gesamter Leistungskatalog | Retuerto Graphic Design",
       metaDescription:
-        "Alle Produkte und Leistungen von Retuerto Graphic Design: sofort buchbare Leistungen und individuelle Lösungen.",
-      title: "Produkte und Leistungen",
-      intro: "Unser gesamter Katalog: sofort buchbare Leistungen und individuelle Lösungen.",
-      pricedTitle: "Sofort buchbare Leistungen",
-      customTitle: "Individuelle Leistungen",
+        "Der gesamte Katalog von Retuerto Graphic Design auf einer Seite: Leistungen und Funktionen für Onlineshops, mit Suche, Filtern und Sortierung.",
+      title: "Gesamter Katalog",
+      intro: "Alles, was wir anbieten, auf einer Seite. Suchen, filtern und sortieren Sie, bis Sie das Passende finden.",
+      browser: {
+        search: "Katalog durchsuchen",
+        placeholder: "Was braucht Ihr Unternehmen?",
+        type: "Anzeigen",
+        types: { services: "Leistungen", features: "Funktionen für Onlineshops", all: "Alles" },
+        category: "Kategorie",
+        sector: "Branche",
+        price: "Preis",
+        prices: { all: "Alle", priced: "Mit Preis", quote: "Auf Anfrage" },
+        sort: "Sortieren",
+        sorts: { recommended: "Empfohlen", name: "Name, A bis Z", buy: "Online buchbare zuerst" },
+        any: "Alle",
+        anySector: "Alle",
+        tryable: "Auf der Website ausprobierbar",
+        results: "{n} Ergebnisse",
+        result: "1 Ergebnis",
+        none: "Nichts entspricht diesen Filtern.",
+        clear: "Filter zurücksetzen",
+        featureBadge: "Shop-Funktion",
+      },
     },
     contact: {
-      slug: "kontakt",
-      metaTitle: "Kontakt und Angebote | Retuerto Graphic Design Shop",
+      metaTitle: "Kontakt und Angebote | Retuerto Graphic Design",
       metaDescription:
         "Fordern Sie ein Angebot an, vereinbaren Sie einen Termin oder schreiben Sie uns per WhatsApp. Retuerto Graphic Design, Santa Cruz de Tenerife.",
       title: "Kontakt und Angebote",

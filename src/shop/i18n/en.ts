@@ -2,8 +2,8 @@ import type { ShopCopy } from "../types";
 
 export const en: ShopCopy = {
   ui: {
-    shopName: "Retuerto Graphic Design Shop",
-    breadcrumbHome: "Shop",
+    shopName: "Retuerto Graphic Design",
+    breadcrumbShop: "Shop",
     services: "Services",
     products: "Products",
     projects: "Projects",
@@ -68,6 +68,7 @@ export const en: ShopCopy = {
     viewServices: "View services",
     viewAllServices: "View all services",
     viewCatalog: "View full catalogue",
+    menu: { groups: { web: "Web and maintenance", apps: "Applications", automation: "Automation and AI", marketing: "Marketing and design" }, tryIt: "Try it" },
     featuredEyebrow: "Most requested",
     ctaEyebrow: "Connecting experiences · Let's talk",
     steps: {
@@ -90,7 +91,7 @@ export const en: ShopCopy = {
   },
   pages: {
     home: {
-      metaTitle: "Digital services shop | Retuerto Graphic Design",
+      metaTitle: "Digital services: web, apps, AI and marketing | Retuerto Graphic Design",
       metaDescription:
         "AI automation, web and mobile apps, web development, marketing, graphic design and maintenance. Ready-to-order services and tailored projects.",
       eyebrow: "Connecting experiences",
@@ -131,18 +132,35 @@ export const en: ShopCopy = {
       ctaBody: "Tell us your idea and who you want listening, and we'll help you define the solution, scope and budget.",
     },
     products: {
-      slug: "products",
-      metaTitle: "Products and services | Retuerto Graphic Design Shop",
+      slug: "catalogue",
+      metaTitle: "Full service catalogue | Retuerto Graphic Design",
       metaDescription:
-        "All Retuerto Graphic Design products and services: ready-to-order services and tailored solutions.",
-      title: "Products and services",
-      intro: "Our full catalogue: ready-to-order services and custom solutions.",
-      pricedTitle: "Ready-to-order services",
-      customTitle: "Custom services",
+        "The whole Retuerto Graphic Design catalogue on one page: services and online store features, with search, filters and sorting.",
+      title: "Full catalogue",
+      intro: "Everything we do, on a single page. Search, filter and sort until you find what you need.",
+      browser: {
+        search: "Search the catalogue",
+        placeholder: "What does your business need?",
+        type: "Show",
+        types: { services: "Services", features: "Online store features", all: "Everything" },
+        category: "Category",
+        sector: "Sector",
+        price: "Price",
+        prices: { all: "Any", priced: "With a price", quote: "On quotation" },
+        sort: "Sort by",
+        sorts: { recommended: "Recommended", name: "Name, A to Z", buy: "Buy online first" },
+        any: "All",
+        anySector: "All",
+        tryable: "Can be tried on the website",
+        results: "{n} results",
+        result: "1 result",
+        none: "Nothing matches those filters.",
+        clear: "Clear filters",
+        featureBadge: "Store feature",
+      },
     },
     contact: {
-      slug: "contact",
-      metaTitle: "Contact and quotes | Retuerto Graphic Design Shop",
+      metaTitle: "Contact and quotes | Retuerto Graphic Design",
       metaDescription:
         "Request a quote, book a meeting or message us on WhatsApp. Retuerto Graphic Design, Santa Cruz de Tenerife.",
       title: "Contact and quotes",

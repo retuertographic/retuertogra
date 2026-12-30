@@ -1,0 +1,486 @@
+[
+ {
+  "id": "marketplace-multivendedor",
+  "group": "modelos-de-negocio",
+  "page": {
+   "es": "marketplace-multivendedor",
+   "en": "multi-vendor-marketplace",
+   "de": "marktplatz-mehrere-verkaeufer"
+  }
+ },
+ {
+  "id": "suscripciones-y-pagos-recurrentes",
+  "group": "modelos-de-negocio",
+  "page": {
+   "es": "suscripciones-y-pagos-recurrentes",
+   "en": "subscriptions-recurring-payments",
+   "de": "abonnements-wiederkehrende-zahlungen"
+  }
+ },
+ {
+  "id": "reservas-y-citas",
+  "group": "modelos-de-negocio",
+  "page": {
+   "es": "reservas-y-citas",
+   "en": "online-bookings-appointments",
+   "de": "online-buchungen-termine"
+  }
+ },
+ {
+  "id": "subastas-online",
+  "group": "modelos-de-negocio"
+ },
+ {
+  "id": "membresias-y-contenido-privado",
+  "group": "modelos-de-negocio",
+  "page": {
+   "es": "membresias-y-contenido-privado",
+   "en": "memberships-private-content",
+   "de": "mitgliedschaften-geschuetzte-inhalte"
+  }
+ },
+ {
+  "id": "entradas-para-eventos",
+  "group": "modelos-de-negocio",
+  "page": {
+   "es": "entradas-para-eventos",
+   "en": "event-ticket-sales",
+   "de": "ticketverkauf-veranstaltungen"
+  }
+ },
+ {
+  "id": "reparto-automatico-de-pagos",
+  "group": "modelos-de-negocio"
+ },
+ {
+  "id": "pagos-masivos-de-comisiones",
+  "group": "modelos-de-negocio"
+ },
+ {
+  "id": "panel-de-gestion-simplificado",
+  "group": "modelos-de-negocio"
+ },
+ {
+  "id": "pago-con-tarjeta",
+  "group": "cobros-y-pagos",
+  "page": {
+   "es": "pago-con-tarjeta",
+   "en": "secure-card-payments",
+   "de": "sichere-kartenzahlung"
+  }
+ },
+ {
+  "id": "pago-expres-con-monedero-digital",
+  "group": "cobros-y-pagos"
+ },
+ {
+  "id": "depositos-y-senales",
+  "group": "cobros-y-pagos",
+  "page": {
+   "es": "depositos-y-senales",
+   "en": "deposits-part-payments",
+   "de": "anzahlungen"
+  }
+ },
+ {
+  "id": "punto-de-venta-tpv",
+  "group": "cobros-y-pagos",
+  "page": {
+   "es": "punto-de-venta-tpv",
+   "en": "connected-point-of-sale",
+   "de": "verbundene-kasse"
+  }
+ },
+ {
+  "id": "prevencion-del-fraude",
+  "group": "cobros-y-pagos"
+ },
+ {
+  "id": "metodos-de-pago-condicionados",
+  "group": "cobros-y-pagos"
+ },
+ {
+  "id": "monedero-y-saldo-de-cliente",
+  "group": "cobros-y-pagos"
+ },
+ {
+  "id": "precios-segun-metodo-de-pago",
+  "group": "cobros-y-pagos"
+ },
+ {
+  "id": "seguimiento-de-pedidos",
+  "group": "envios-y-logistica"
+ },
+ {
+  "id": "facturas-y-albaranes",
+  "group": "envios-y-logistica",
+  "page": {
+   "es": "facturas-y-albaranes",
+   "en": "automatic-invoices-delivery-notes",
+   "de": "automatische-rechnungen-lieferscheine"
+  }
+ },
+ {
+  "id": "estados-de-pedido-a-medida",
+  "group": "envios-y-logistica"
+ },
+ {
+  "id": "fecha-de-entrega",
+  "group": "envios-y-logistica",
+  "page": {
+   "es": "fecha-de-entrega",
+   "en": "delivery-date-selection",
+   "de": "liefertermin-waehlen"
+  }
+ },
+ {
+  "id": "avisos-por-sms",
+  "group": "envios-y-logistica"
+ },
+ {
+  "id": "tarifas-de-envio",
+  "group": "envios-y-logistica"
+ },
+ {
+  "id": "envio-a-varias-direcciones",
+  "group": "envios-y-logistica"
+ },
+ {
+  "id": "solicitud-de-presupuesto",
+  "group": "ficha-de-producto",
+  "page": {
+   "es": "solicitud-de-presupuesto",
+   "en": "quote-requests",
+   "de": "angebotsanfrage"
+  }
+ },
+ {
+  "id": "opciones-de-personalizacion",
+  "group": "ficha-de-producto"
+ },
+ {
+  "id": "selector-visual-de-variantes",
+  "group": "ficha-de-producto"
+ },
+ {
+  "id": "comparador-de-productos",
+  "group": "ficha-de-producto"
+ },
+ {
+  "id": "pestanas-de-informacion",
+  "group": "ficha-de-producto"
+ },
+ {
+  "id": "video-y-audio-de-producto",
+  "group": "ficha-de-producto"
+ },
+ {
+  "id": "lista-de-espera",
+  "group": "ficha-de-producto"
+ },
+ {
+  "id": "subida-de-archivos",
+  "group": "ficha-de-producto"
+ },
+ {
+  "id": "productos-configurables-por-piezas",
+  "group": "ficha-de-producto",
+  "page": {
+   "es": "productos-configurables-por-piezas",
+   "en": "build-your-own-configurator",
+   "de": "produktkonfigurator-einzelteile"
+  }
+ },
+ {
+  "id": "comprados-juntos",
+  "group": "ficha-de-producto"
+ },
+ {
+  "id": "cantidades-minimas-y-maximas",
+  "group": "ficha-de-producto"
+ },
+ {
+  "id": "zoom-de-imagen",
+  "group": "ficha-de-producto"
+ },
+ {
+  "id": "guia-de-tallas",
+  "group": "ficha-de-producto"
+ },
+ {
+  "id": "cuenta-atras-de-ofertas",
+  "group": "ficha-de-producto"
+ },
+ {
+  "id": "precio-libre",
+  "group": "ficha-de-producto"
+ },
+ {
+  "id": "proteccion-de-imagenes",
+  "group": "ficha-de-producto"
+ },
+ {
+  "id": "etiqueta-energetica",
+  "group": "ficha-de-producto"
+ },
+ {
+  "id": "marcas-y-fabricantes",
+  "group": "ficha-de-producto"
+ },
+ {
+  "id": "codigos-de-barras-y-qr",
+  "group": "ficha-de-producto"
+ },
+ {
+  "id": "etiquetas-destacadas",
+  "group": "ficha-de-producto"
+ },
+ {
+  "id": "lista-de-deseos",
+  "group": "promociones-y-marketing"
+ },
+ {
+  "id": "tarjetas-regalo",
+  "group": "promociones-y-marketing",
+  "page": {
+   "es": "tarjetas-regalo",
+   "en": "gift-cards",
+   "de": "geschenkkarten"
+  }
+ },
+ {
+  "id": "modo-catalogo",
+  "group": "promociones-y-marketing",
+  "page": {
+   "es": "modo-catalogo",
+   "en": "catalogue-mode",
+   "de": "katalogmodus"
+  }
+ },
+ {
+  "id": "puntos-y-recompensas",
+  "group": "promociones-y-marketing",
+  "page": {
+   "es": "puntos-y-recompensas",
+   "en": "points-rewards",
+   "de": "punkte-praemien"
+  }
+ },
+ {
+  "id": "descuentos-y-promociones",
+  "group": "promociones-y-marketing"
+ },
+ {
+  "id": "programa-de-afiliados",
+  "group": "promociones-y-marketing"
+ },
+ {
+  "id": "packs-de-productos",
+  "group": "promociones-y-marketing"
+ },
+ {
+  "id": "tarifas-por-tipo-de-cliente",
+  "group": "promociones-y-marketing",
+  "page": {
+   "es": "tarifas-por-tipo-de-cliente",
+   "en": "prices-by-customer-type",
+   "de": "preise-nach-kundentyp"
+  }
+ },
+ {
+  "id": "recuperacion-de-carritos",
+  "group": "promociones-y-marketing",
+  "page": {
+   "es": "recuperacion-de-carritos",
+   "en": "abandoned-basket-recovery",
+   "de": "warenkorb-rueckgewinnung"
+  }
+ },
+ {
+  "id": "cupones-automaticos-por-email",
+  "group": "promociones-y-marketing"
+ },
+ {
+  "id": "newsletter-segmentada",
+  "group": "promociones-y-marketing"
+ },
+ {
+  "id": "automatizacion-de-email-y-crm",
+  "group": "promociones-y-marketing"
+ },
+ {
+  "id": "ventanas-emergentes",
+  "group": "promociones-y-marketing"
+ },
+ {
+  "id": "notificaciones-en-vivo",
+  "group": "promociones-y-marketing"
+ },
+ {
+  "id": "mensajes-en-el-carrito",
+  "group": "promociones-y-marketing"
+ },
+ {
+  "id": "aviso-de-anadido-al-carrito",
+  "group": "promociones-y-marketing"
+ },
+ {
+  "id": "vistos-recientemente",
+  "group": "promociones-y-marketing"
+ },
+ {
+  "id": "resenas-y-valoraciones",
+  "group": "clientes-y-confianza"
+ },
+ {
+  "id": "recordatorio-de-resenas",
+  "group": "clientes-y-confianza"
+ },
+ {
+  "id": "devoluciones-y-reembolsos",
+  "group": "clientes-y-confianza",
+  "page": {
+   "es": "devoluciones-y-reembolsos",
+   "en": "returns-refunds",
+   "de": "retouren-erstattungen"
+  }
+ },
+ {
+  "id": "preguntas-y-respuestas",
+  "group": "clientes-y-confianza"
+ },
+ {
+  "id": "preguntas-frecuentes",
+  "group": "clientes-y-confianza"
+ },
+ {
+  "id": "encuestas-de-pedidos-sin-terminar",
+  "group": "clientes-y-confianza"
+ },
+ {
+  "id": "acceso-con-redes-sociales",
+  "group": "acceso-y-registro"
+ },
+ {
+  "id": "acceso-y-registro-rapido",
+  "group": "acceso-y-registro"
+ },
+ {
+  "id": "area-de-cliente-personalizada",
+  "group": "diseno-y-navegacion"
+ },
+ {
+  "id": "filtros-de-producto",
+  "group": "diseno-y-navegacion"
+ },
+ {
+  "id": "buscador-inteligente",
+  "group": "diseno-y-navegacion"
+ },
+ {
+  "id": "pago-por-pasos",
+  "group": "diseno-y-navegacion"
+ },
+ {
+  "id": "formulario-de-pago-a-medida",
+  "group": "diseno-y-navegacion"
+ },
+ {
+  "id": "vista-rapida",
+  "group": "diseno-y-navegacion"
+ },
+ {
+  "id": "menu-de-categorias-desplegable",
+  "group": "diseno-y-navegacion"
+ },
+ {
+  "id": "carruseles-de-producto",
+  "group": "diseno-y-navegacion"
+ },
+ {
+  "id": "desplazamiento-infinito",
+  "group": "diseno-y-navegacion"
+ },
+ {
+  "id": "pagina-de-gracias",
+  "group": "diseno-y-navegacion"
+ },
+ {
+  "id": "compra-en-un-clic",
+  "group": "diseno-y-navegacion"
+ },
+ {
+  "id": "guardar-para-despues",
+  "group": "diseno-y-navegacion"
+ },
+ {
+  "id": "compra-rapida-de-productos-digitales",
+  "group": "diseno-y-navegacion"
+ },
+ {
+  "id": "localizador-de-tiendas",
+  "group": "diseno-y-navegacion"
+ },
+ {
+  "id": "hoja-de-pedido-rapido",
+  "group": "diseno-y-navegacion"
+ },
+ {
+  "id": "edicion-masiva-de-productos",
+  "group": "gestion-y-administracion"
+ },
+ {
+  "id": "preventa-de-productos",
+  "group": "gestion-y-administracion"
+ },
+ {
+  "id": "emails-con-tu-marca",
+  "group": "gestion-y-administracion"
+ },
+ {
+  "id": "donaciones-online",
+  "group": "gestion-y-administracion"
+ },
+ {
+  "id": "publicacion-en-google-shopping",
+  "group": "gestion-y-administracion",
+  "page": {
+   "es": "publicacion-en-google-shopping",
+   "en": "google-shopping-catalogue",
+   "de": "google-shopping-katalog"
+  }
+ },
+ {
+  "id": "cambio-automatico-de-perfil",
+  "group": "gestion-y-administracion"
+ },
+ {
+  "id": "iva-europeo-y-fiscalidad",
+  "group": "gestion-y-administracion",
+  "page": {
+   "es": "iva-europeo-y-fiscalidad",
+   "en": "eu-vat-regional-taxes",
+   "de": "eu-mehrwertsteuer-steuerzonen"
+  }
+ },
+ {
+  "id": "numeracion-de-pedidos",
+  "group": "gestion-y-administracion"
+ },
+ {
+  "id": "costes-y-margenes",
+  "group": "gestion-y-administracion"
+ },
+ {
+  "id": "avisos-de-escritorio",
+  "group": "gestion-y-administracion"
+ },
+ {
+  "id": "multidivisa",
+  "group": "gestion-y-administracion"
+ },
+ {
+  "id": "condiciones-legales-en-la-compra",
+  "group": "gestion-y-administracion"
+ }
+]

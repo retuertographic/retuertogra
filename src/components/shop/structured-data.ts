@@ -8,6 +8,8 @@ import { shopCopy } from "@/shop/i18n";
 import { shopTitles } from "@/shop/i18n/titles";
 import { type ShopRoute, shopAlternates, shopRouteHref } from "@/shop/routes";
 import { lowestPrice } from "./price";
+import { featureCopy } from "@/stores/content";
+import { featureImage, storesCopy, storesImage } from "@/stores/copy";
 
 const absolute = (href: string) => (href.startsWith("http") ? href : `${SITE_ORIGIN}${href}`);
 
@@ -84,7 +86,7 @@ export function siteGraphJsonLd(locale: Locale) {
   };
 }
 
-export function serviceJsonLd(locale: Locale, route: Extract<ShopRoute, { type: "category" | "product" }>) {
+export function serviceJsonLd(locale: Locale, route: Extract<ShopRoute, { type: "category" | "product" | "stores" | "feature" }>) {
   const copy = shopCopy[locale];
   const provider = orgRef;
   const url = absolute(shopRouteHref(locale, route));
@@ -92,6 +94,12 @@ export function serviceJsonLd(locale: Locale, route: Extract<ShopRoute, { type: 
   if (route.type === "category") {
     const text = copy.categories[route.id];
     return { "@context": "https://schema.org", "@type": "Service", name: text.name, description: text.summary, url, image: absolute(getCategory(route.id).image!), provider, inLanguage: locale };
+  }
+
+  if (route.type === "stores" || route.type === "feature") {
+    const { name, summary } = route.type === "stores" ? storesCopy[locale] : featureCopy[locale][route.id];
+    const image = route.type === "stores" ? storesImage : featureImage(route.id);
+    return { "@context": "https://schema.org", "@type": "Service", name, description: summary, url, image: absolute(image), provider, inLanguage: locale, category: storesCopy[locale].name };
   }
 
   const product = getProduct(route.id);
@@ -161,7 +169,23 @@ export function serviceJsonLd(locale: Locale, route: Extract<ShopRoute, { type: 
   };
 }
 
-/** <title>, description, canonical, hreflang and Open Graph for a shop page. */
+/** Main image of a page (link previews, sitemap); undefined for listings. */
+export function shopRouteImage(route: ShopRoute): string | undefined {
+  switch (route.type) {
+    case "product":
+      return getProduct(route.id).image;
+    case "category":
+      return getCategory(route.id).image;
+    case "stores":
+      return storesImage;
+    case "feature":
+      return featureImage(route.id);
+    default:
+      return undefined;
+  }
+}
+
+/** <title>, description, canonical, hreflang and Open Graph for a service, contact or catalogue page. */
 export function shopMetadata(locale: Locale, route: ShopRoute): Metadata {
   const copy = shopCopy[locale];
   let title: string;
@@ -184,11 +208,17 @@ export function shopMetadata(locale: Locale, route: ShopRoute): Metadata {
       title = `${shopTitles[locale].products[route.id]} | ${BUSINESS.name}`;
       description = copy.products[route.id].summary;
       break;
+    case "stores":
+      title = `${storesCopy[locale].metaTitle} | ${BUSINESS.name}`;
+      description = storesCopy[locale].summary;
+      break;
+    case "feature":
+      title = `${featureCopy[locale][route.id].name} | ${BUSINESS.name}`;
+      description = featureCopy[locale][route.id].summary;
+      break;
   }
   const alternates = shopAlternates(route);
-  const preview = previewImage(
-    route.type === "product" ? getProduct(route.id).image : route.type === "category" ? getCategory(route.id).image : undefined,
-  );
+  const preview = previewImage(shopRouteImage(route));
   return {
     metadataBase: new URL(SITE_ORIGIN),
     title,

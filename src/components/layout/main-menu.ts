@@ -6,10 +6,13 @@ import { wooShopUrl } from "@/config/site";
 import type { Locale } from "@/i18n/config";
 import { type NavItem, dictionaries } from "@/i18n/dictionaries";
 import { siteHref } from "@/i18n/routing";
-import { categories } from "@/shop/catalog";
+import { isTryable, menuGroups, productsInCategory } from "@/shop/catalog";
 import { shopCopy } from "@/shop/i18n";
 import { shopRouteHref } from "@/shop/routes";
-import type { BlogMenu } from "@/components/shop/shop-header";
+import type { CategoryId } from "@/shop/types";
+import { storesCopy } from "@/stores/copy";
+import { storesCategory } from "@/stores/registry";
+import type { BlogMenu, ServicesMenu } from "@/components/shop/shop-header";
 import { casesCopy } from "@/cases/i18n";
 import { casesHref } from "@/cases/routes";
 import { industriesCopy } from "@/industries/i18n";
@@ -26,22 +29,39 @@ const aboutItem = (locale: Locale): NavItem => ({ label: aboutCopy[locale].nav, 
 
 // Navigation partials, shared by every page (home, shop, blog, glossary, legal).
 
-/** Desktop navigation bar. */
+/** A category of the Services menu with its services; children come in catalogue order. */
+function categoryItem(locale: Locale, id: CategoryId): NavItem {
+  const { ui, categories: categoryCopy, products: productCopy } = shopCopy[locale];
+  return {
+    label: categoryCopy[id].shortName,
+    href: shopRouteHref(locale, { type: "category", id }),
+    children: [
+      ...(id === storesCategory ? [{ label: storesCopy[locale].name, href: shopRouteHref(locale, { type: "stores" }) }] : []),
+      ...productsInCategory(id).map((p) => ({
+        label: productCopy[p.id].shortName ?? productCopy[p.id].name,
+        href: shopRouteHref(locale, { type: "product", id: p.id }),
+        ...(isTryable(p) && { badge: ui.menu.tryIt }),
+      })),
+    ],
+  };
+}
+
+/** Desktop "Services" panel: four columns with every category and its services. */
+export function servicesMenu(locale: Locale): ServicesMenu {
+  const { ui } = shopCopy[locale];
+  return {
+    href: shopRouteHref(locale, { type: "home" }),
+    columns: menuGroups.map((g) => g.categories.map((id) => categoryItem(locale, id))),
+    all: { label: ui.viewAllServices, href: shopRouteHref(locale, { type: "home" }) },
+    catalog: { label: ui.viewCatalog, href: shopRouteHref(locale, { type: "products" }) },
+  };
+}
+
+/** Desktop navigation bar. The logo leads home; "Home" is only in the hamburger menu. */
 export function siteNav(locale: Locale): NavItem[] {
-  const { ui, categories: categoryCopy } = shopCopy[locale];
+  const { ui } = shopCopy[locale];
   return [
-    { label: ui.home, href: siteHref(locale) },
-    {
-      label: ui.services,
-      href: shopRouteHref(locale, { type: "home" }),
-      children: [
-        { label: ui.viewCatalog, href: shopRouteHref(locale, { type: "products" }) },
-        ...categories.map((c) => ({
-          label: categoryCopy[c.id].name,
-          href: shopRouteHref(locale, { type: "category", id: c.id }),
-        })),
-      ],
-    },
+    { label: ui.services, href: shopRouteHref(locale, { type: "home" }) },
     industriesItem(locale),
     casesItem(locale),
     aboutItem(locale),
@@ -52,7 +72,7 @@ export function siteNav(locale: Locale): NavItem[] {
 
 /** Hamburger menu (mobile): main sections; services and blog list their sub-pages (collapsed). */
 export function mainMenu(locale: Locale): NavItem[] {
-  const { ui, categories: categoryCopy } = shopCopy[locale];
+  const { ui } = shopCopy[locale];
   const blog = blogUi[locale];
   return [
     { label: ui.home, href: siteHref(locale) },
@@ -61,10 +81,16 @@ export function mainMenu(locale: Locale): NavItem[] {
       label: ui.services,
       href: shopRouteHref(locale, { type: "home" }),
       children: [
-        { label: ui.products, href: shopRouteHref(locale, { type: "products" }) },
-        ...categories.map((c) => ({
-          label: categoryCopy[c.id].name,
-          href: shopRouteHref(locale, { type: "category", id: c.id }),
+        { label: ui.viewAllServices, href: shopRouteHref(locale, { type: "home" }) },
+        { label: ui.viewCatalog, href: shopRouteHref(locale, { type: "products" }) },
+        // Four collapsed groups: each category followed by its services.
+        ...menuGroups.map((g) => ({
+          label: ui.menu.groups[g.id],
+          href: `#${g.id}`,
+          children: g.categories.flatMap((id) => {
+            const { children = [], ...category } = categoryItem(locale, id);
+            return [{ ...category, highlight: true }, ...children];
+          }),
         })),
       ],
     },

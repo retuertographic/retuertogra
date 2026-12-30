@@ -1,4 +1,3 @@
-import { shopHref } from "../routing";
 import { legalFooterLinks } from "@/legal/registry";
 import type { Dictionary } from "./types";
 
@@ -16,7 +15,7 @@ export const de: Dictionary = {
     slogan: "Erlebnisse verbinden",
     about:
       "Wir verbinden das Erlebnis des Verkaufens, Informierens, Unterstützens und Kommunizierens mit den Menschen, von denen Sie gehört werden möchten. Wir kennen verschiedene Branchen, denken wie Ihre Kunden und achten auf das Visuelle: Was nicht ins Auge fällt, verbindet nicht.",
-    shop: { label: "Shop", href: shopHref("de") },
+    shop: { label: "Shop" },
     information: "Informationen",
     infoLinks: legalFooterLinks("de"),
     esPhone: "Telefon ES: 0034 922971723 (WhatsApp)",

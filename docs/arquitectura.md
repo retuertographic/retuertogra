@@ -4,14 +4,17 @@ Web principal y tienda en un único proyecto Next.js (exportación estática a G
 
 ## Rutas
 
-| Idioma | Web principal | Tienda |
-|---|---|---|
-| Inglés (base) | `/` | `/shop/…` |
-| Español | `/es/` | `/tienda/…` |
-| Alemán | `/de/` | `/laden/…` |
+| Idioma | Web principal | Servicios | Contacto | Catálogo (Tienda) |
+|---|---|---|---|---|
+| Inglés (base) | `/` | `/services/…` | `/contact/` | `/shop/catalogue/` |
+| Español | `/es/` | `/servicios/…` | `/contacto/` | `/tienda/catalogo/` |
+| Alemán | `/de/` | `/leistungen/…` | `/kontakt/` | `/laden/katalog/` |
+
+Cada servicio tiene una sola página, en Servicios; el catálogo de Tienda enlaza a ella. Un producto que no sea un
+servicio iría solo en Tienda. Las direcciones anteriores (`/tienda/<categoría>/…`) redirigen: `scripts/redirects.mjs`.
 
 Cada idioma tiene su propio `<html lang>`. `src/app/(en)` sirve `/` y `src/app/(i18n)/[segment]` el resto: el
-primer segmento de la URL (`es`, `tienda`, `laden`…) decide idioma y área según `src/i18n/config.ts`.
+primer segmento de la URL (`es`, `servicios`, `tienda`…) decide idioma y área según `src/i18n/config.ts`.
 
 ## Dónde se cambia cada cosa
 
@@ -19,7 +22,10 @@ primer segmento de la URL (`es`, `tienda`, `laden`…) decide idioma y área seg
 |---|---|
 | Menú, cabecera, pie y portada (textos) | `src/i18n/dictionaries/{en,es,de}.ts` |
 | Diseño de la cabecera / pie (todas las páginas) | `src/components/layout/site-header.tsx`, `site-footer.tsx` |
-| Menú de la tienda | `shopNav()` en `src/components/shop/shop-shell.tsx` (las categorías salen solas del catálogo) |
+| Menú y panel de Servicios (ordenador y móvil) | `src/components/layout/main-menu.ts`; columnas en `menuGroups` (`src/shop/catalog.ts`) |
+| Filtros y orden del catálogo | `src/components/shop/catalog-browser.tsx` |
+| Tiendas online: textos generales y grupos | `src/stores/copy.ts` |
+| Tiendas online: las 96 funciones | `src/stores/content/{es,en,de}.json` y `features.json` (grupo y página propia) |
 | Precios, imágenes, productos de WooCommerce | `src/shop/catalog.ts` |
 | Textos de la tienda (categorías, productos, botones) | `src/shop/i18n/{en,es,de}.ts` |
 | Email, teléfonos, WhatsApp, WooCommerce, formularios CRM, reservas | `src/config/site.ts` |
@@ -30,6 +36,9 @@ primer segmento de la URL (`es`, `tienda`, `laden`…) decide idioma y área seg
 
 - **Añadir un producto:** añade su id en `productIds` (`src/shop/types.ts`), su entrada en `src/shop/catalog.ts`
   y sus textos en los tres archivos de `src/shop/i18n/`. `npm run typecheck` avisa si falta alguno.
+- **Añadir una función de tienda online:** su id y grupo en `src/stores/content/features.json`, sus textos en los tres
+  JSON de idioma y su ilustración (1200×900) en `public/…/images/stores/<id>.webp`. Con `page` (slug por idioma) y los
+  textos `page` tiene página propia; sin ellos es una ficha desplegable. Las ilustraciones las suministra Rick y se usan tal cual.
 - **Visor 3D / realidad aumentada en un producto:** guarda el modelo (`.glb`, en metros y a tamaño real) en
   `public/sites/retuertographicdesign/models/` y añade `model: "…"` al producto en `catalog.ts` (ejemplo: `viewer-3d`).
   Con `modelDownloads` aparece el botón «Descargar modelo 3D» (GLB, USDZ, OBJ en ZIP, STL); sin él no se muestra.

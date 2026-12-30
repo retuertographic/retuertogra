@@ -11,13 +11,14 @@ import { dictionaries } from "@/i18n/dictionaries";
 import { type Alternates, siteHref } from "@/i18n/routing";
 import { shopCopy } from "@/shop/i18n";
 import { shopRouteHref } from "@/shop/routes";
+import { storesCopy } from "@/stores/copy";
 import { BookingDialog } from "@/components/contact/booking-dialog";
 import { QuoteDialog } from "@/components/contact/quote-dialog";
 import { consentCopy } from "@/consent/copy";
 import { CookieConsent } from "./cookie-consent";
 import { BackToTop } from "./back-to-top";
 import { LiveChat } from "./live-chat";
-import { blogMenu, mainMenu, siteNav } from "./main-menu";
+import { blogMenu, mainMenu, servicesMenu, siteNav } from "./main-menu";
 
 const backToTopLabel: Record<Locale, string> = { es: "Volver arriba", en: "Back to top", de: "Nach oben" };
 
@@ -59,6 +60,7 @@ export function PageShell({
         searchHref={activeHref === siteHref(locale) ? `${siteHref(locale)}#buscar` : shopRouteHref(locale, { type: "home" }, "#buscar")}
         strings={{ ...dict.header, shop: dict.footer.shop.label, quote: ui.quoteShort, search: ui.search.open }}
         blogMenu={blogMenu(locale)}
+        servicesMenu={servicesMenu(locale)}
       />
       <main className="flex-1 overflow-x-clip">{children}</main>
       <ShopFooter locale={locale} alternates={alternates} />
@@ -68,7 +70,7 @@ export function PageShell({
       <BackToTop label={backToTopLabel[locale]} />
       <CookieConsent copy={consentCopy(locale)} />
       <BookingDialog locale={locale} />
-      <QuoteDialog locale={locale} ui={ui} whatsappText={whatsappText ?? ui.whatsappMessage} />
+      <QuoteDialog locale={locale} ui={ui} whatsappText={whatsappText ?? ui.whatsappMessage} chosenLabel={storesCopy[locale].chosen} />
       <JsonLd data={siteGraphJsonLd(locale)} />
     </div>
   );

@@ -5,6 +5,7 @@ import { aboutCopy } from "@/about/copy";
 import { aboutHref } from "@/about/routes";
 import { ASSET_BASE } from "@/config/site";
 import type { Locale } from "@/i18n/config";
+import { storesCardData } from "@/components/stores/cards";
 import { cn } from "@/lib/utils";
 import { categories, getProduct, products } from "@/shop/catalog";
 import { shopCopy } from "@/shop/i18n";
@@ -41,7 +42,7 @@ function Hero({ locale }: { locale: Locale }) {
           <p className={cn(text.body, "mt-5 max-w-[540px]")}>{t.intro}</p>
           <div className="mt-8 flex flex-col gap-3 min-[480px]:flex-row">
             <a href={shopRouteHref(locale, { type: "products" })} className={btn.primary}>
-              {ui.products}
+              {ui.viewCatalog}
               <ArrowRight className="size-[18px]" aria-hidden="true" />
             </a>
             <a href={quoteHref(locale)} className={btn.secondary}>
@@ -300,7 +301,7 @@ export function ShopHomePage({ locale, beforeCta }: { locale: Locale; beforeCta?
           image: c.image,
         }))}
         products={products.filter((p) => p.featured).map((p) => productCardData(locale, p))}
-        allProducts={products.map((p) => productCardData(locale, p))}
+        allProducts={[storesCardData(locale), ...products.map((p) => productCardData(locale, p))]}
         groups={solutionGroupsData(locale)}
         categories={<Categories locale={locale} />}
         steps={<Steps locale={locale} />}

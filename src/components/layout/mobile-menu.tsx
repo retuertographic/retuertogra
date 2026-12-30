@@ -5,6 +5,38 @@ import { useState } from "react";
 import type { NavItem } from "@/i18n/dictionaries";
 import { cn } from "@/lib/utils";
 
+/** "Try it" tag of services with a working tool on their page. */
+export function MenuBadge({ label }: { label: string }) {
+  return <span className="inline-block rounded-full bg-brand-soft px-2 py-0.5 align-middle font-figtree text-[11px] font-bold leading-none text-brand-dark">{label}</span>;
+}
+
+/** Collapsed group inside a section: categories in bold, each followed by its services. */
+function MobileGroup({ item, onNavigate }: { item: NavItem; onNavigate: () => void }) {
+  return (
+    <details className="group/sub">
+      <summary className="flex min-h-11 cursor-pointer list-none items-center justify-between py-2 pl-4 pr-1 font-figtree text-[15px] font-semibold text-ink [&::-webkit-details-marker]:hidden">
+        {item.label}
+        <ChevronDown className="size-4 transition-transform group-open/sub:rotate-180" aria-hidden="true" />
+      </summary>
+      <ul className="mb-2 ml-4 border-l border-line">
+        {item.children?.map((child) => (
+          <li key={child.href}>
+            <a
+              href={child.href}
+              onClick={onNavigate}
+              className={cn("block py-2 pl-4 font-figtree text-[15px] hover:text-brand-dark", child.highlight ? "font-semibold text-brand-dark" : "text-[#6b6f76]")}
+            >
+              {child.label}
+              {child.badge && " "}
+              {child.badge && <MenuBadge label={child.badge} />}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </details>
+  );
+}
+
 type MobileMenuProps = {
   items: NavItem[];
   /** href of the current section, highlighted in green. */
@@ -58,13 +90,17 @@ export function MobileMenu({ items, activeHref, quote, onNavigate }: MobileMenuP
               <ul id={panelId} hidden={!expanded} className="pb-3">
                 {item.children.map((child) => (
                   <li key={child.href}>
-                    <a
-                      href={child.href}
-                      onClick={onNavigate}
-                      className="block py-2 pl-4 font-figtree text-[15px] text-[#6b6f76] hover:text-brand-dark"
-                    >
-                      {child.label}
-                    </a>
+                    {child.children ? (
+                      <MobileGroup item={child} onNavigate={onNavigate} />
+                    ) : (
+                      <a
+                        href={child.href}
+                        onClick={onNavigate}
+                        className="block py-2 pl-4 font-figtree text-[15px] text-[#6b6f76] hover:text-brand-dark"
+                      >
+                        {child.label}
+                      </a>
+                    )}
                   </li>
                 ))}
               </ul>

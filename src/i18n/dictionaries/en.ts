@@ -1,4 +1,3 @@
-import { shopHref } from "../routing";
 import { legalFooterLinks } from "@/legal/registry";
 import type { Dictionary } from "./types";
 
@@ -14,7 +13,7 @@ export const en: Dictionary = {
     slogan: "Connecting experiences",
     about:
       "We connect the experience of selling, informing, supporting and communicating with the people you want listening. We know different sectors, we think like your customers and we care about the visuals: if it doesn't catch the eye, it doesn't connect.",
-    shop: { label: "Shop", href: shopHref("en") },
+    shop: { label: "Shop" },
     information: "Information",
     infoLinks: legalFooterLinks("en"),
     esPhone: "ES Phone: 0034 922971723 (whatsapp)",

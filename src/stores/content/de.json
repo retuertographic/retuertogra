@@ -1,0 +1,2358 @@
+{
+ "marketplace-multivendedor": {
+  "name": "Marktplatz mit mehreren Verkäufern",
+  "headline": "Ihre Website, viele Verkäufer und eine Provision bei jedem Verkauf",
+  "summary": "Wir machen aus Ihrem Shop einen Marktplatz, auf dem andere Unternehmen ihre Produkte anbieten und verkaufen. Sie bestimmen Regeln, Auftritt und Reichweite; jeder Verkäufer verwaltet seinen Teil.",
+  "benefits": [
+   "Größeres Sortiment ohne eigenen Wareneinkauf",
+   "Einnahmen aus Provision, Anmeldegebühr oder beidem",
+   "Jeder Verkäufer arbeitet selbstständig",
+   "Nur eine Zahlung für den Kunden, auch bei mehreren Verkäufern"
+  ],
+  "page": {
+   "features": [
+    {
+     "title": "Registrierung der Verkäufer",
+     "body": "Eigenes Formular mit den nötigen Daten und manueller oder automatischer Freigabe."
+    },
+    {
+     "title": "Schaufenster je Verkäufer",
+     "body": "Jeder hat eine Seite mit Logo, Vorstellung und Produkten."
+    },
+    {
+     "title": "Provisionen nach Ihren Regeln",
+     "body": "Ein allgemeiner Prozentsatz oder eigene Bedingungen je Verkäufer, Kategorie oder Produkt."
+    },
+    {
+     "title": "Geregelte Berechtigungen",
+     "body": "Sie entscheiden, ob Verkäufer direkt veröffentlichen, Gutscheine erstellen oder ihren Versand verwalten dürfen."
+    },
+    {
+     "title": "Klare Abrechnungen",
+     "body": "Sie und der Verkäufer sehen Verkauftes, Offenes und bereits Bezahltes."
+    },
+    {
+     "title": "Vorübergehende Pausen",
+     "body": "Ein Verkäufer kann in Urlaub gehen, ohne die anderen zu beeinträchtigen."
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Wer stellt dem Endkunden die Rechnung?",
+     "a": "Das hängt vom Modell ab: Sie oder jeder einzelne Verkäufer. Wir legen es vor dem Start gemeinsam mit Ihrer Steuerberatung fest."
+    },
+    {
+     "q": "Kann ich mit wenigen Verkäufern beginnen?",
+     "a": "Ja. Üblich ist der Start mit einer Pilotgruppe, danach wird die Registrierung geöffnet."
+    }
+   ],
+   "uses": [
+    "Markt für lokale Erzeuger oder Kunsthandwerker",
+    "Händlergemeinschaft mit gemeinsamem Shop",
+    "Verzeichnis von Fachleuten, die Dienstleistungen verkaufen"
+   ],
+   "connects": [
+    "Zahlungsanbieter mit geteilter Zahlung",
+    "Rechnungsprogramme",
+    "WhatsApp-Hinweise an Verkäufer"
+   ],
+   "pairs": [
+    {
+     "id": "reparto-automatico-de-pagos",
+     "why": "Jeder erhält seinen Anteil ohne manuelle Überweisungen."
+    },
+    {
+     "id": "panel-de-gestion-simplificado",
+     "why": "Verkäufer arbeiten mit einer einfachen Oberfläche."
+    },
+    {
+     "id": "tarifas-de-envio",
+     "why": "Jeder Verkäufer berechnet eigene Versandkosten."
+    }
+   ]
+  }
+ },
+ "suscripciones-y-pagos-recurrentes": {
+  "name": "Abonnements und wiederkehrende Zahlungen",
+  "headline": "Einnahmen, die sich wiederholen, ohne neu zu verkaufen",
+  "summary": "Verkaufen Sie Produkte, Dienstleistungen oder regelmäßige Boxen mit automatischer Abbuchung. Der Kunde wählt den Rhythmus und Sie wissen im Voraus, wie viel Sie abrechnen.",
+  "benefits": [
+   "Planbare Einnahmen Monat für Monat",
+   "Weniger Zahlungsausfälle dank automatischer Wiederholung",
+   "Kunden, die länger bleiben",
+   "Weniger Verwaltung bei jeder Verlängerung"
+  ],
+  "page": {
+   "features": [
+    {
+     "title": "Flexible Tarife",
+     "body": "Tägliche, wöchentliche, monatliche oder jährliche Abbuchung, mit oder ohne Enddatum."
+    },
+    {
+     "title": "Regelmäßige Boxen",
+     "body": "Der Kunde stellt seine Box innerhalb Ihrer Grenzen und Preise zusammen."
+    },
+    {
+     "title": "Kostenlose Testphase und Anmeldegebühr",
+     "body": "Senken Sie die Einstiegshürde oder decken Sie die Anfangskosten."
+    },
+    {
+     "title": "Selbstverwaltung",
+     "body": "Der Kunde pausiert, wechselt den Tarif oder kündigt in seinem Konto, nach Ihren Regeln."
+    },
+    {
+     "title": "Zahlung und Lieferung am festen Tag",
+     "body": "Bündeln Sie Zahlungen und Sendungen an einem Tag, um alles auf einmal vorzubereiten."
+    },
+    {
+     "title": "Umgang mit Zahlungsausfällen",
+     "body": "Kulanzfrist, Hinweise und automatische Aussetzung."
+    },
+    {
+     "title": "Ergebnisübersicht",
+     "body": "Neuanmeldungen, Kündigungen, wiederkehrende Einnahmen und Datenexport."
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Was passiert, wenn eine Zahlung fehlschlägt?",
+     "a": "Sie wird erneut versucht, der Kunde wird informiert und, wenn es innerhalb Ihrer Frist nicht gelöst ist, wird die Leistung pausiert."
+    },
+    {
+     "q": "Kann ich jemanden anlegen, der bar bezahlt?",
+     "a": "Ja, Sie können das Abonnement von Hand anlegen und die Zahlungen selbst eintragen."
+    }
+   ],
+   "uses": [
+    "Kaffee-, Obst- oder Weinboxen nach Hause",
+    "Beiträge für Fitnessstudios, Schulen und Vereine",
+    "Wartung und Dienstleistungen mit monatlicher Zahlung"
+   ],
+   "connects": [
+    "Zahlungsanbieter mit wiederkehrender Zahlung wie Stripe oder Redsys",
+    "Lastschrift",
+    "CRM und Rechnungsprogramme"
+   ],
+   "pairs": [
+    {
+     "id": "pago-con-tarjeta",
+     "why": "Jede Verlängerung über die gespeicherte Karte abbuchen."
+    },
+    {
+     "id": "membresias-y-contenido-privado",
+     "why": "Zugang zu Inhalten, solange der Beitrag bezahlt ist."
+    },
+    {
+     "id": "puntos-y-recompensas",
+     "why": "Belohnen Sie die Treue Ihrer Abonnenten."
+    }
+   ]
+  }
+ },
+ "reservas-y-citas": {
+  "name": "Online-Buchungen und Termine",
+  "headline": "Ihr Kalender, rund um die Uhr geöffnet",
+  "summary": "Der Kunde sieht die echte Verfügbarkeit, wählt ein Datum und bucht ohne Anruf. Geeignet für halbstündige Termine ebenso wie für mehrtägige Vermietungen.",
+  "benefits": [
+   "Weniger Anrufe und Nachrichten zur Terminabstimmung",
+   "Keine Doppelbuchungen",
+   "Gesamtbetrag oder Anzahlung bei der Buchung",
+   "Preise, die sich je nach Saison anpassen"
+  ],
+  "page": {
+   "features": [
+    {
+     "title": "Individuelle Dauer",
+     "body": "Nach Minuten, Stunden, Tagen oder Monaten, fest oder vom Kunden gewählt."
+    },
+    {
+     "title": "Verfügbarkeitskalender",
+     "body": "Öffnungszeiten, Feiertage und Schließungen je Leistung."
+    },
+    {
+     "title": "Saisonpreise",
+     "body": "Andere Preise am Wochenende, im Sommer oder in letzter Minute."
+    },
+    {
+     "title": "Personen und Ressourcen",
+     "body": "Kapazität, Erwachsene und Kinder, Räume, Geräte oder zugeteilte Fachkräfte."
+    },
+    {
+     "title": "Kostenpflichtige Extras",
+     "body": "Frühstück, Reinigung, Material oder Versicherung zur Buchung hinzufügen."
+    },
+    {
+     "title": "Synchronisierter Kalender",
+     "body": "Buchungen erscheinen auch in Ihrem gewohnten Kalender."
+    },
+    {
+     "title": "Vorherige Bestätigung",
+     "body": "Geben Sie jede Anfrage vor der Zahlung frei, wenn Sie möchten."
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Kann ich begrenzen, wie weit im Voraus gebucht wird?",
+     "a": "Ja, sowohl das Minimum als auch das Maximum, dazu die Stornofrist."
+    },
+    {
+     "q": "Eignet es sich für mehrere Fachkräfte gleichzeitig?",
+     "a": "Ja, jede mit eigenem Zeitplan und eigenen Leistungen."
+    }
+   ],
+   "uses": [
+    "Vermietung von Autos, Booten oder Maschinen",
+    "Praxen, Friseursalons und Beratungen",
+    "Unterkünfte und Ausflüge"
+   ],
+   "connects": [
+    "Google Calendar",
+    "Bestätigungen per WhatsApp",
+    "Vertriebskanäle für Unterkünfte und Aktivitäten"
+   ],
+   "pairs": [
+    {
+     "id": "depositos-y-senales",
+     "why": "Zur Bestätigung nur einen Teil berechnen."
+    },
+    {
+     "id": "avisos-por-sms",
+     "why": "An den Termin erinnern und Ausfälle verringern."
+    },
+    {
+     "id": "localizador-de-tiendas",
+     "why": "Der Kunde wählt zuerst den nächstgelegenen Standort."
+    }
+   ]
+  }
+ },
+ "subastas-online": {
+  "name": "Online-Auktionen",
+  "headline": "Lassen Sie den Markt den Preis bestimmen",
+  "summary": "Bieten Sie Artikel mit Enddatum, Live-Geboten und automatischem Zuschlag an. Ideal für Einzelstücke oder für Restbestände, die wirklich gefragt sind.",
+  "benefits": [
+   "Preis nach Nachfrage",
+   "Besucher, die für die Gebote wiederkommen",
+   "Schneller Absatz für Einzelstücke oder Restposten",
+   "Zuschlag und Zahlung ohne Handarbeit"
+  ]
+ },
+ "membresias-y-contenido-privado": {
+  "name": "Mitgliedschaften und geschützte Inhalte",
+  "headline": "Ein exklusiver Bereich für alle, die dazugehören",
+  "summary": "Erstellen Sie Mitgliedschaften, die Seiten, Produkte, Downloads oder Sonderpreise freischalten. Wer kein Mitglied ist, sieht genau das, was Sie zeigen möchten.",
+  "benefits": [
+   "Neue Einnahmen aus Ihrem Wissen",
+   "Eine Gemeinschaft mit Zugehörigkeitsgefühl",
+   "Volle Kontrolle darüber, wer was sieht",
+   "Vorteile, für die sich eine Verlängerung lohnt"
+  ],
+  "page": {
+   "features": [
+    {
+     "title": "Zugangsstufen",
+     "body": "Mehrere Tarife mit unterschiedlichen Inhalten und Vorteilen."
+    },
+    {
+     "title": "Automatische Aktivierung",
+     "body": "Beim Kauf eines Produkts oder bei der Registrierung."
+    },
+    {
+     "title": "Geschützte Inhalte",
+     "body": "Seiten, Videos, Dokumente und ganze Bereiche."
+    },
+    {
+     "title": "Öffentliche Vorschau",
+     "body": "Ein Auszug weckt das Interesse."
+    },
+    {
+     "title": "Schrittweise Freigabe",
+     "body": "Materialien nach Wochen oder Phasen freischalten."
+    },
+    {
+     "title": "Begrenzte Downloads",
+     "body": "Vergeben Sie Guthaben und bestimmen Sie, wie viele Dateien jedes Mitglied lädt."
+    },
+    {
+     "title": "Vorteile im Shop",
+     "body": "Rabatte oder kostenloser Versand nur für Mitglieder."
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Kann ich einzelnen Personen kostenlosen Zugang geben?",
+     "a": "Ja, von Hand oder mit einem Code."
+    },
+    {
+     "q": "Was passiert, wenn die Mitgliedschaft abläuft?",
+     "a": "Der Zugang schließt sich von selbst und die Person erhält eine Einladung zur Verlängerung."
+    }
+   ],
+   "uses": [
+    "Schulen und Online-Kurse",
+    "Berufsverbände und Vereine",
+    "Medien und Creator mit bezahlten Inhalten"
+   ],
+   "connects": [
+    "Private Videoplattformen",
+    "Videogespräche und Online-Seminare",
+    "E-Mail-Marketing"
+   ],
+   "pairs": [
+    {
+     "id": "suscripciones-y-pagos-recurrentes",
+     "why": "Mitgliedsbeiträge automatisch einziehen."
+    },
+    {
+     "id": "area-de-cliente-personalizada",
+     "why": "Jedem Mitglied einen eigenen Bereich geben."
+    },
+    {
+     "id": "descuentos-y-promociones",
+     "why": "Mitgliederpreise anwenden."
+    }
+   ]
+  }
+ },
+ "entradas-para-eventos": {
+  "name": "Ticketverkauf für Veranstaltungen",
+  "headline": "Vom Plakat bis zum Einlass, ohne Zwischenhändler",
+  "summary": "Verkaufen Sie Tickets auf Ihrer eigenen Website, erhalten Sie das Geld direkt und steuern Sie den Einlass mit einem Code auf jedem Ticket. Ohne Plattformen, die an Ihren Verkäufen mitverdienen.",
+  "benefits": [
+   "Die Teilnehmerdaten gehören Ihnen",
+   "Auslastung jederzeit im Griff",
+   "Schneller Einlass per Code-Scan",
+   "Preise, die frühes Kaufen belohnen"
+  ],
+  "page": {
+   "features": [
+    {
+     "title": "Digitales Ticket",
+     "body": "PDF-Ticket in eigenem Design mit einmaligem Code."
+    },
+    {
+     "title": "Ticketarten",
+     "body": "Standard, VIP, Gruppe oder Kind, jeweils mit eigenem Kontingent."
+    },
+    {
+     "title": "Dynamischer Preis",
+     "body": "Steigt, wenn Plätze knapp werden oder das Datum näher rückt."
+    },
+    {
+     "title": "Angaben je Teilnehmer",
+     "body": "Name, Größe, Allergien oder was Sie sonst wissen müssen."
+    },
+    {
+     "title": "Extras",
+     "body": "Parkplatz, Menü oder Material im selben Kauf."
+    },
+    {
+     "title": "Einlasskontrolle",
+     "body": "Prüfung am Eingang per Smartphone."
+    },
+    {
+     "title": "Veranstaltungsseite",
+     "body": "Zeiten, Karte, Programm und Teilnehmer."
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Lässt sich verhindern, dass ein Ticket zweimal genutzt wird?",
+     "a": "Ja, jeder Code wird bei der Prüfung als benutzt markiert."
+    },
+    {
+     "q": "Eignet es sich für Online-Veranstaltungen?",
+     "a": "Ja, das Ticket kann den Zugangslink enthalten."
+    }
+   ],
+   "uses": [
+    "Konzerte, Theater und Partys",
+    "Workshops, Kurse und Kongresse",
+    "Verkostungen und kulinarische Erlebnisse"
+   ],
+   "connects": [
+    "Google Maps",
+    "Digitale Kalender",
+    "Tickets in der Wallet des Smartphones"
+   ],
+   "pairs": [
+    {
+     "id": "codigos-de-barras-y-qr",
+     "why": "Jedes Ticket in Sekunden prüfen."
+    },
+    {
+     "id": "cuenta-atras-de-ofertas",
+     "why": "Das Ende des Frühbucherverkaufs anzeigen."
+    },
+    {
+     "id": "opciones-de-personalizacion",
+     "why": "Wünsche jedes Teilnehmers erfassen."
+    }
+   ]
+  }
+ },
+ "reparto-automatico-de-pagos": {
+  "name": "Automatische Zahlungsaufteilung",
+  "headline": "Ein Verkauf, mehrere Empfänger, keine manuellen Überweisungen",
+  "summary": "Geht eine Zahlung ein, wird der Betrag unter den festgelegten Beteiligten aufgeteilt. Partner, Verkäufer oder Mitwirkende erhalten ihren Anteil und Sie behalten Ihre Marge.",
+  "benefits": [
+   "Schluss mit Provisionstabellen",
+   "Weniger Fehler und Reklamationen",
+   "Pünktlich bezahlte Partner",
+   "Jede Aufteilung nachvollziehbar"
+  ]
+ },
+ "pagos-masivos-de-comisiones": {
+  "name": "Sammelauszahlung von Provisionen",
+  "headline": "Hundert Partner so einfach bezahlen wie einen",
+  "summary": "Sammeln Sie die Provisionen von Verkäufern, Affiliates oder Partnern und zahlen Sie sie gemeinsam am gewünschten Datum aus. Ein Vorgang statt Dutzender Überweisungen.",
+  "benefits": [
+   "Stunden an Verwaltung gespart",
+   "Fester, bekannter Zahlungskalender",
+   "Weniger Tippfehler bei Beträgen",
+   "Professionellere Beziehung zu Ihren Partnern"
+  ]
+ },
+ "panel-de-gestion-simplificado": {
+  "name": "Vereinfachte Verwaltungsoberfläche",
+  "headline": "Damit Ihr Team den Shop führt, ohne sich zu verlieren",
+  "summary": "Eine klare Oberfläche in Ihrem Design und nur mit den nötigen Bereichen, damit jeder Produkte pflegen oder Bestellungen bearbeiten kann, ohne die Technik zu berühren.",
+  "benefits": [
+   "Minimale Einarbeitung für das Team",
+   "Weniger Risiko, das Falsche zu ändern",
+   "Bequem auf Smartphone oder Tablet",
+   "Professioneller Eindruck bei Partnern"
+  ]
+ },
+ "pago-con-tarjeta": {
+  "name": "Sichere Kartenzahlung",
+  "headline": "Kartenzahlung, ohne dass der Kunde Ihre Website verlässt",
+  "summary": "Wir binden den Zahlungsanbieter ein, der am besten zu Ihrer Bank und Ihrem Umsatz passt. Bezahlt wird auf Ihrer Website, mit starker Authentifizierung und ohne dass Sie sensible Daten speichern.",
+  "benefits": [
+   "Weniger Abbrüche im letzten Schritt",
+   "Mehr Vertrauen beim Bezahlen",
+   "Erstattungen mit einem Klick",
+   "Schnellere Folgekäufe"
+  ],
+  "page": {
+   "features": [
+    {
+     "title": "Integriertes Formular",
+     "body": "Karteneingabe auf Ihrer eigenen Zahlungsseite."
+    },
+    {
+     "title": "Gespeicherte Karte",
+     "body": "Der Kunde kauft erneut, ohne sie neu einzugeben."
+    },
+    {
+     "title": "Starke Authentifizierung",
+     "body": "Prüfung des Karteninhabers, wenn der Vorgang es erfordert."
+    },
+    {
+     "title": "Abbuchen oder reservieren",
+     "body": "Sofort abbuchen oder den Betrag reservieren und beim Versand abbuchen."
+    },
+    {
+     "title": "Volle oder teilweise Erstattung",
+     "body": "Direkt aus der Bestellung."
+    },
+    {
+     "title": "Mehrere Währungen",
+     "body": "In der Währung des Kunden abrechnen, wenn Sie ins Ausland verkaufen."
+    },
+    {
+     "title": "Erkennbarer Verwendungszweck",
+     "body": "Ihr Name auf dem Kontoauszug beugt Reklamationen vor."
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Welcher Zahlungsanbieter passt zu mir?",
+     "a": "Das hängt von Ihrem Umsatz, Ihrer Bank und Ihren Verkaufsländern ab. Wir vergleichen die Gebühren mit Ihnen, bevor Sie entscheiden."
+    },
+    {
+     "q": "Speichern Sie Kartennummern?",
+     "a": "Nein. Sie liegen beim Zahlungsanbieter; Ihre Website erhält nur eine sichere Referenz."
+    }
+   ],
+   "uses": [
+    "Onlineshops jeder Größe",
+    "Dienstleistungen mit Vorauszahlung",
+    "Unternehmen, die ins Ausland verkaufen"
+   ],
+   "connects": [
+    "Stripe",
+    "Redsys und das virtuelle Terminal Ihrer Bank",
+    "Bizum"
+   ],
+   "pairs": [
+    {
+     "id": "pago-expres-con-monedero-digital",
+     "why": "Bieten Sie auch Zahlungen per Smartphone an."
+    },
+    {
+     "id": "prevencion-del-fraude",
+     "why": "Eine zusätzliche Kontrolle vor dem Versand."
+    },
+    {
+     "id": "suscripciones-y-pagos-recurrentes",
+     "why": "Verlängerungen ohne Handarbeit abbuchen."
+    }
+   ]
+  }
+ },
+ "pago-expres-con-monedero-digital": {
+  "name": "Express-Zahlung mit digitaler Geldbörse",
+  "headline": "Mit zwei Berührungen bezahlt, ohne Formulare",
+  "summary": "Fügen Sie Schnellzahlungs-Schaltflächen auf der Produktseite, im Warenkorb oder an der Kasse hinzu. Der Kunde nutzt die Daten, die in seiner Wallet gespeichert sind, und ist in Sekunden fertig.",
+  "benefits": [
+   "Bequemer Kauf am Smartphone",
+   "Weniger Felder, weniger Abbrüche",
+   "Bekannte Option für alle, die ihre Karte nicht angeben möchten",
+   "Schnellere Spontankäufe"
+  ]
+ },
+ "depositos-y-senales": {
+  "name": "Anzahlungen",
+  "headline": "Heute reservieren, den Rest später bezahlen",
+  "summary": "Bestellungen lassen sich mit einem Teilbetrag bestätigen, der Rest folgt später. Ideal für hochpreisige Produkte, Sonderanfertigungen oder frühzeitige Buchungen.",
+  "benefits": [
+   "Erleichtert die Entscheidung bei hohen Beträgen",
+   "Sichert die Verbindlichkeit des Kunden",
+   "Mehr Liquidität vor der Fertigung",
+   "Weniger Absagen in letzter Minute"
+  ],
+  "page": {
+   "features": [
+    {
+     "title": "Fester Betrag oder Prozentsatz",
+     "body": "Nach Produkt, Kategorie oder Kundentyp."
+    },
+    {
+     "title": "Verpflichtend oder freiwillig",
+     "body": "Der Kunde wählt, ob er alles oder nur einen Teil bezahlt."
+    },
+    {
+     "title": "Geplante zweite Zahlung",
+     "body": "Mit Frist und Erinnerungen."
+    },
+    {
+     "title": "Link zur Restzahlung",
+     "body": "Der Kunde bezahlt den Rest in seinem Konto."
+    },
+    {
+     "title": "Vorgehen bei Nichtzahlung",
+     "body": "Stornieren, Anzahlung einbehalten oder erstatten, je nach Ihren Bedingungen."
+    },
+    {
+     "title": "Klare Aufstellung",
+     "body": "Bezahlter und offener Betrag jederzeit sichtbar."
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Kann die zweite Zahlung automatisch erfolgen?",
+     "a": "Ja, wenn der Zahlungsanbieter das Speichern der Karte erlaubt und der Kunde zustimmt."
+    },
+    {
+     "q": "Ist die Anzahlung erstattbar?",
+     "a": "Das entscheiden Sie, und es steht in den Bedingungen, die der Kunde akzeptiert."
+    }
+   ],
+   "uses": [
+    "Möbel und Sonderanfertigungen",
+    "Reisen, Veranstaltungen und Vermietung",
+    "Renovierungen und Leistungen auf Angebot"
+   ],
+   "connects": [
+    "Zahlungsanbieter mit Zahlungslink",
+    "Verbraucherfinanzierung",
+    "Erinnerungen per WhatsApp"
+   ],
+   "pairs": [
+    {
+     "id": "reservas-y-citas",
+     "why": "Termine mit einer Teilzahlung bestätigen."
+    },
+    {
+     "id": "preventa-de-productos",
+     "why": "Eine Markteinführung finanzieren."
+    },
+    {
+     "id": "solicitud-de-presupuesto",
+     "why": "Die Anzahlung bei Annahme des Angebots einziehen."
+    }
+   ]
+  }
+ },
+ "punto-de-venta-tpv": {
+  "name": "Verbundene Kasse (POS)",
+  "headline": "Ladentheke und Website mit demselben Bestand",
+  "summary": "Eine einfache Kasse auf Tablet oder Computer, verbunden mit Ihrem Onlineshop. Was Sie im Laden verkaufen, wird online abgezogen, und umgekehrt.",
+  "benefits": [
+   "Ein einziger Katalog für alles",
+   "Kein Verkauf von Ausverkauftem",
+   "Schnellerer Kassenabschluss",
+   "Laden- und Onlineverkäufe im Überblick"
+  ],
+  "page": {
+   "features": [
+    {
+     "title": "Touchscreen",
+     "body": "Produkte mit Foto, Suche und Code-Scan."
+    },
+    {
+     "title": "Mehrere Filialen und Kassen",
+     "body": "Jede mit eigenem Personal und eigenen Schichten."
+    },
+    {
+     "title": "Gemischte Zahlung",
+     "body": "Bar, Karte oder eine Kombination."
+    },
+    {
+     "title": "Geparkte Bons",
+     "body": "Einen Verkauf speichern und später fortsetzen."
+    },
+    {
+     "title": "Rabatte und Notizen",
+     "body": "Sofort angewendet, mit Berechtigung je Rolle."
+    },
+    {
+     "title": "Belege in Ihrem Design",
+     "body": "Gedruckt oder per E-Mail."
+    },
+    {
+     "title": "Berichte je Kasse",
+     "body": "Verkäufe, Zahlungsarten und Differenzen."
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Erfüllt es die Vorschriften zur Rechnungsstellung?",
+     "a": "Die Lösung wird nach den für Sie geltenden Pflichten gewählt und eingerichtet, und wir prüfen sie vor dem Start mit Ihrer Steuerberatung."
+    },
+    {
+     "q": "Brauche ich neue Geräte?",
+     "a": "Nicht immer. Für den Anfang reicht meist ein Tablet."
+    }
+   ],
+   "uses": [
+    "Läden mit Ladengeschäft und Onlineverkauf",
+    "Messen, Märkte und Pop-up-Stores",
+    "Unternehmen mit mehreren Filialen"
+   ],
+   "connects": [
+    "Kartenterminals",
+    "Bondrucker und Kassenladen",
+    "Rechnungs- und Buchhaltungsprogramme"
+   ],
+   "pairs": [
+    {
+     "id": "codigos-de-barras-y-qr",
+     "why": "Per Scan kassieren."
+    },
+    {
+     "id": "tarjetas-regalo",
+     "why": "Online Gekauftes im Laden einlösen."
+    },
+    {
+     "id": "puntos-y-recompensas",
+     "why": "Auch an der Theke Treue belohnen."
+    }
+   ]
+  }
+ },
+ "prevencion-del-fraude": {
+  "name": "Betrugsprävention",
+  "headline": "Verdächtige Bestellungen vor dem Versand erkennen",
+  "summary": "Jeder Kauf erhält eine Risikobewertung nach Regeln, die wir an Ihr Unternehmen anpassen. Normale Bestellungen laufen weiter, zweifelhafte werden zur Prüfung angehalten.",
+  "benefits": [
+   "Weniger verlorene Ware",
+   "Weniger Rückbuchungen",
+   "Prüfung nur dort, wo sie nötig ist",
+   "Sicherheit beim Verkauf an neue Kunden"
+  ]
+ },
+ "metodos-de-pago-condicionados": {
+  "name": "Bedingte Zahlungsarten",
+  "headline": "Für jede Bestellung die passende Zahlungsart",
+  "summary": "Zeigen oder verbergen Sie Zahlungsarten je nach Produkt, Betrag, Land oder Kundentyp. So vermeiden Sie Kosten und Probleme, ohne allen Kunden Optionen zu nehmen.",
+  "benefits": [
+   "Weniger Gebühren bei kleinen Bestellungen",
+   "Weniger Risiko bei heiklen Produkten",
+   "Eigene Bedingungen für Firmen",
+   "Klare Erklärungen für den Kunden"
+  ]
+ },
+ "monedero-y-saldo-de-cliente": {
+  "name": "Kundenguthaben",
+  "headline": "Geld, das in Ihrem Shop bereitliegt",
+  "summary": "Der Kunde lädt Guthaben auf und nutzt es, wann er möchte. Sie erhalten das Geld im Voraus, sparen Gebühren pro Vorgang und können erstatten, ohne Geld zu bewegen.",
+  "benefits": [
+   "Liquidität im Voraus",
+   "Deutlich schnellere Folgekäufe",
+   "Erstattungen, die im Haus bleiben",
+   "Ein Grund wiederzukommen"
+  ]
+ },
+ "precios-segun-metodo-de-pago": {
+  "name": "Preise nach Zahlungsart",
+  "headline": "Belohnen Sie die Zahlungsart, die Ihnen am besten passt",
+  "summary": "Wenden Sie je nach Zahlungsart einen Rabatt oder eine Anpassung auf den Gesamtbetrag an. So lenken Sie die Wahl einfach auf Zahlungsarten, die Sie weniger kosten.",
+  "benefits": [
+   "Weniger Gebühren",
+   "Schnellere Zahlungseingänge",
+   "Bedingungen vor dem Bezahlen sichtbar",
+   "Einzelne Aktionen einfach zu aktivieren"
+  ]
+ },
+ "seguimiento-de-pedidos": {
+  "name": "Sendungsverfolgung",
+  "headline": "Weniger „Wo ist mein Paket?“",
+  "summary": "Der Kunde sieht auf Ihrer Website, wo seine Sendung gerade ist, mit Versanddienst und Sendungsnummer stets zur Hand.",
+  "benefits": [
+   "Weniger wiederholte Anfragen",
+   "Gute Betreuung nach dem Kauf",
+   "Mehr Besuche auf Ihrer Website",
+   "Verlässliche Informationen für Ihr Team"
+  ]
+ },
+ "facturas-y-albaranes": {
+  "name": "Automatische Rechnungen und Lieferscheine",
+  "headline": "Der Papierkram erledigt sich mit jeder Bestellung",
+  "summary": "Jeder Verkauf erzeugt Rechnung, Lieferschein oder Beleg als PDF, in Ihrem Design und mit fortlaufender Nummerierung. Der Kunde erhält sie per E-Mail, bei Ihnen ist sie archiviert.",
+  "benefits": [
+   "Stunden an Verwaltung gespart",
+   "Dokumente immer im gleichen Design",
+   "Nummerierung ohne Lücken und Dopplungen",
+   "Geordnetes Archiv für Ihre Steuerberatung"
+  ],
+  "page": {
+   "features": [
+    {
+     "title": "Automatische Ausstellung",
+     "body": "Bei Zahlung, bei Versand oder wann Sie es möchten."
+    },
+    {
+     "title": "Eigenes Design",
+     "body": "Logo, Farben und rechtliche Texte."
+    },
+    {
+     "title": "Mehrere Dokumente",
+     "body": "Rechnung, Proforma, Lieferschein, Beleg und Gutschrift."
+    },
+    {
+     "title": "Steuerdaten",
+     "body": "Felder für Steuernummer, Firmenname und Befreiungen."
+    },
+    {
+     "title": "Korrekturrechnungen",
+     "body": "Bei Retouren mit der Originalrechnung verknüpft."
+    },
+    {
+     "title": "Sicherungskopie",
+     "body": "Gespeichert in Ihrer Cloud."
+    },
+    {
+     "title": "Download nach Zeitraum",
+     "body": "Das ganze Quartal auf einmal."
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Berücksichtigt es IGIC und Mehrwertsteuer?",
+     "a": "Ja, es wird mit den Steuern eingerichtet, die in jeder Zone gelten."
+    },
+    {
+     "q": "Eignet es sich für die verpflichtende E-Rechnung?",
+     "a": "Wir prüfen Ihren Fall und verbinden es bei Bedarf mit einem Programm, das die Vorschrift erfüllt."
+    }
+   ],
+   "uses": [
+    "Shops, die an Unternehmen verkaufen",
+    "Unternehmen mit vielen kleinen Bestellungen",
+    "Lagerteams, die Sendungen vorbereiten"
+   ],
+   "connects": [
+    "Rechnungsprogramme",
+    "Google Drive und andere Cloud-Dienste",
+    "Direkter Versand an Ihre Steuerberatung"
+   ],
+   "pairs": [
+    {
+     "id": "numeracion-de-pedidos",
+     "why": "Geordnete Nummernkreise führen."
+    },
+    {
+     "id": "iva-europeo-y-fiscalidad",
+     "why": "Die richtige Steuer anwenden."
+    },
+    {
+     "id": "seguimiento-de-pedidos",
+     "why": "Die Sendung auf dem Lieferschein ergänzen."
+    }
+   ]
+  }
+ },
+ "estados-de-pedido-a-medida": {
+  "name": "Individuelle Bestellstatus",
+  "headline": "Bestellungen, die so laufen, wie Sie arbeiten",
+  "summary": "Legen Sie die echten Phasen Ihres Ablaufs fest, von „in Gestaltung“ bis „abholbereit“, und informieren Sie bei jeder Änderung die richtige Person.",
+  "benefits": [
+   "Das ganze Team weiß, was ansteht",
+   "Informierte Kunden ohne Nachfrage",
+   "Weniger vergessene Bestellungen",
+   "Messbarer Ablauf"
+  ]
+ },
+ "fecha-de-entrega": {
+  "name": "Wahl des Liefertermins",
+  "headline": "Der Kunde wählt den Tag, Sie die Grenzen",
+  "summary": "Zeigen Sie die wirklich verfügbaren Tage und Zeitfenster nach Vorbereitungszeit, Touren und Feiertagen. Die Bestellung kommt an, wenn jemand da ist.",
+  "benefits": [
+   "Weniger erfolglose Zustellungen",
+   "Besser organisierte Touren",
+   "Arbeitsspitzen im Griff",
+   "Ein Kaufgrund mehr"
+  ],
+  "page": {
+   "features": [
+    {
+     "title": "Echter Kalender",
+     "body": "Berücksichtigt Vorbereitungs- und Transporttage."
+    },
+    {
+     "title": "Zeitfenster",
+     "body": "Vormittag, Nachmittag oder genaue Uhrzeiten."
+    },
+    {
+     "title": "Kontingent je Zeitfenster",
+     "body": "Schließt, sobald es voll ist."
+    },
+    {
+     "title": "Expresszuschlag",
+     "body": "Eigener Preis für schnelle Lieferungen."
+    },
+    {
+     "title": "Feiertage und Urlaub",
+     "body": "Im Voraus gesperrt."
+    },
+    {
+     "title": "Dynamischer Hinweis",
+     "body": "„Vor 12 Uhr bestellen, morgen erhalten“."
+    },
+    {
+     "title": "Abholung im Laden",
+     "body": "Ebenfalls mit Tag und Uhrzeit."
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Sind je Zone unterschiedliche Kalender möglich?",
+     "a": "Ja, zum Beispiel einer für Ihre Insel und einer für alle anderen Gebiete."
+    },
+    {
+     "q": "Und wenn der Kunde den falschen Tag wählt?",
+     "a": "Sie können Änderungen bis zu einer von Ihnen gesetzten Frist erlauben."
+    }
+   ],
+   "uses": [
+    "Blumenläden, Konditoreien und Catering",
+    "Möbel und Haushaltsgeräte",
+    "Supermärkte und Lieferkisten"
+   ],
+   "connects": [
+    "Transportunternehmen",
+    "Google Calendar",
+    "Tourenplanung"
+   ],
+   "pairs": [
+    {
+     "id": "tarifas-de-envio",
+     "why": "Den Preis an Zone und Dringlichkeit anpassen."
+    },
+    {
+     "id": "avisos-por-sms",
+     "why": "Am selben Tag an die Lieferung erinnern."
+    },
+    {
+     "id": "reservas-y-citas",
+     "why": "Lieferung und Montage verbinden."
+    }
+   ]
+  }
+ },
+ "avisos-por-sms": {
+  "name": "SMS-Benachrichtigungen",
+  "headline": "Die Nachricht, die wirklich gelesen wird",
+  "summary": "Senden Sie kurze automatische Nachrichten, wenn sich der Status einer Bestellung, Buchung oder Lieferung ändert. Sie kommen ohne Internet und ohne Installation an.",
+  "benefits": [
+   "Informationen im richtigen Moment",
+   "Weniger eingehende Anrufe",
+   "Weniger verpasste Termine und Lieferungen",
+   "Direkter Kanal für wichtige Hinweise"
+  ]
+ },
+ "tarifas-de-envio": {
+  "name": "Individuelle Versandkosten",
+  "headline": "Für jeden Versand der faire Preis",
+  "summary": "Berechnen Sie die Kosten nach Produkt, Zone, Menge oder Kundentyp. Sie verlieren kein Geld bei großen Paketen und schrecken niemanden ab, der etwas Kleines kauft.",
+  "benefits": [
+   "Geschützte Marge bei schwierigen Sendungen",
+   "Fairer, verständlicher Preis",
+   "Eigene Tarife für Inseln und abgelegene Gebiete",
+   "Weniger Korrekturen nach dem Verkauf"
+  ]
+ },
+ "envio-a-varias-direcciones": {
+  "name": "Versand an mehrere Adressen",
+  "headline": "Eine Bestellung, viele Ziele",
+  "summary": "Der Kunde verteilt die Produkte eines Kaufs auf verschiedene Adressen, ohne den Vorgang jedes Mal zu wiederholen.",
+  "benefits": [
+   "Größere Bestellungen",
+   "Geschenke und Verteilung ohne Aufwand",
+   "Nur eine Rechnung für den Käufer",
+   "Weniger Adressfehler"
+  ]
+ },
+ "solicitud-de-presupuesto": {
+  "name": "Angebotsanfrage",
+  "headline": "Vom Besuch zum Angebot, ohne den Faden zu verlieren",
+  "summary": "Der Kunde sammelt die gewünschten Produkte und fragt auf der Website den Preis an. Sie antworten mit einem Angebot, das er dort annehmen und bezahlen kann.",
+  "benefits": [
+   "Mehr qualifizierte Anfragen",
+   "Geordnete Verhandlung mit Verlauf",
+   "Ideal bei mengenabhängigen Preisen",
+   "Schnellere Antwort als die Konkurrenz"
+  ],
+  "page": {
+   "features": [
+    {
+     "title": "Anfrageliste",
+     "body": "Mehrere Produkte in einer Anfrage."
+    },
+    {
+     "title": "Sichtbare oder verborgene Preise",
+     "body": "Für alle oder je nach Kundentyp."
+    },
+    {
+     "title": "Eigenes Formular",
+     "body": "Fristen, Maße, Dateien oder Anmerkungen."
+    },
+    {
+     "title": "Angebot als PDF",
+     "body": "Mit Ihrem Design, Bedingungen und Ablaufdatum."
+    },
+    {
+     "title": "Annehmen oder ablehnen",
+     "body": "Der Kunde antwortet mit einem Klick."
+    },
+    {
+     "title": "Vom Angebot zur Bestellung",
+     "body": "Das angenommene Angebot wird zum Kauf."
+    },
+    {
+     "title": "Manuelles Angebot",
+     "body": "Nach einem Anruf selbst erstellen und senden."
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Verträgt es sich mit dem normalen Verkauf?",
+     "a": "Ja. Manche Produkte werden direkt gekauft, andere angefragt."
+    },
+    {
+     "q": "Kann ich die Antwort automatisieren?",
+     "a": "Bei Produkten mit festem Preis kann das Angebot von selbst verschickt werden."
+    }
+   ],
+   "uses": [
+    "Druckereien, Beschriftung und Werbeartikel",
+    "Maschinen und Industriebedarf",
+    "Veranstaltungen und Catering"
+   ],
+   "connects": [
+    "CRM",
+    "WhatsApp Business",
+    "Elektronische Signatur"
+   ],
+   "pairs": [
+    {
+     "id": "modo-catalogo",
+     "why": "Produkte ohne Preis zeigen."
+    },
+    {
+     "id": "depositos-y-senales",
+     "why": "Bei Annahme einen Teil berechnen."
+    },
+    {
+     "id": "subida-de-archivos",
+     "why": "Pläne oder Entwürfe mit der Anfrage erhalten."
+    }
+   ]
+  }
+ },
+ "opciones-de-personalizacion": {
+  "name": "Produktoptionen und Extras",
+  "headline": "Jeder Kunde bestellt es, wie er möchte",
+  "summary": "Ergänzen Sie die Produktseite um Felder, Extras und Ausführungen, mit sofort aktualisiertem Preis. Sie erhalten eine vollständige Bestellung ohne offene Fragen.",
+  "benefits": [
+   "Höherer Wert pro Bestellung",
+   "Weniger Rückfragen zu Details",
+   "Ein Produkt, das einzigartig wirkt",
+   "Von Anfang an der richtige Preis"
+  ]
+ },
+ "selector-visual-de-variantes": {
+  "name": "Visuelle Variantenauswahl",
+  "headline": "Mit den Augen wählen, nicht im Dropdown",
+  "summary": "Ersetzen Sie Textlisten durch Farbmuster, Bilder oder Etiketten. Der Kunde sieht auf einen Blick, was verfügbar und was ausverkauft ist.",
+  "benefits": [
+   "Schnellere Auswahl",
+   "Weniger Fehler bei Farbe oder Ausführung",
+   "Besser auf dem Smartphone",
+   "Attraktiverer Katalog"
+  ]
+ },
+ "comparador-de-productos": {
+  "name": "Produktvergleich",
+  "headline": "Die Unterschiede nebeneinander",
+  "summary": "Eine klare Tabelle mit Preis, Eigenschaften und Verfügbarkeit. Sie hilft allen, die zwischen zwei oder drei Optionen schwanken.",
+  "benefits": [
+   "Entscheidung, ohne Ihre Website zu verlassen",
+   "Weniger technische Fragen",
+   "Zeigt den Wert höherer Modelle",
+   "Weniger Retouren durch Fehlkäufe"
+  ]
+ },
+ "pestanas-de-informacion": {
+  "name": "Informations-Tabs",
+  "headline": "Alle Informationen ohne endlose Seiten",
+  "summary": "Gliedern Sie die Produktseite in Beschreibung, Anwendung, Fragen, Downloads oder Video. Der Kunde findet, was er sucht, und Sie vermeiden endlose Texte.",
+  "benefits": [
+   "Saubere, vollständige Produktseite",
+   "Weniger Zweifel vor dem Kauf",
+   "Wiederverwendbare Inhalte",
+   "Bessere Grundlage für Suchmaschinen"
+  ]
+ },
+ "video-y-audio-de-producto": {
+  "name": "Video und Audio auf der Produktseite",
+  "headline": "Zeigen Sie es in Aktion",
+  "summary": "Platzieren Sie Video oder Audio anstelle des Hauptfotos oder in der Galerie. Was man im Einsatz sieht, versteht man besser und kauft es mit mehr Sicherheit.",
+  "benefits": [
+   "Leichter verständliches Produkt",
+   "Mehr Zeit auf der Seite",
+   "Weniger Retouren durch falsche Erwartungen",
+   "Inhalte, die auch in sozialen Medien passen"
+  ]
+ },
+ "lista-de-espera": {
+  "name": "Warteliste für Ausverkauftes",
+  "headline": "Ausverkauft heißt nicht verloren",
+  "summary": "Wer zu spät kommt, hinterlässt seine E-Mail und wird benachrichtigt, sobald das Produkt zurück ist. Außerdem wissen Sie, was Sie zuerst nachbestellen sollten.",
+  "benefits": [
+   "Zurückgewonnene Verkäufe",
+   "Echte Daten zur Nachfrage",
+   "Kunden, die nicht zu einem anderen Shop gehen",
+   "Besser geplante Nachbestellung"
+  ]
+ },
+ "subida-de-archivos": {
+  "name": "Datei-Upload durch Kunden",
+  "headline": "Entwurf, Plan oder Foto direkt bei der Bestellung",
+  "summary": "Kunden fügen ihre Dateien auf der Produktseite, im Warenkorb oder in der Bestellung bei. Sie prüfen, geben frei oder bitten um Änderungen, ohne im Postfach zu suchen.",
+  "benefits": [
+   "Dateien immer der Bestellung zugeordnet",
+   "Weniger E-Mail-Verkehr",
+   "Produktion ohne Verwechslungen",
+   "Klarer Freigabeprozess"
+  ]
+ },
+ "productos-configurables-por-piezas": {
+  "name": "Produktkonfigurator aus Einzelteilen",
+  "headline": "Der Kunde stellt es Schritt für Schritt zusammen",
+  "summary": "Produkte aus Komponenten, die der Kunde der Reihe nach wählt, mit geprüftem Preis und geprüfter Kompatibilität. Am Ende hat er genau das, was er wollte.",
+  "benefits": [
+   "Mehr Wert pro Verkauf",
+   "Immer gültige Kombinationen",
+   "Unterhaltsames Erlebnis",
+   "Bestand pro Komponente im Griff"
+  ],
+  "page": {
+   "features": [
+    {
+     "title": "Geführte Schritte",
+     "body": "Eine Komponente pro Schritt."
+    },
+    {
+     "title": "Laufender Preis",
+     "body": "Basis plus Teile, auf Wunsch mit Set-Rabatt."
+    },
+    {
+     "title": "Kompatibilität",
+     "body": "Eine Auswahl begrenzt die nächste."
+    },
+    {
+     "title": "Pflicht und Option",
+     "body": "Sie legen das Minimum fest."
+    },
+    {
+     "title": "Verschiedene Ansichten",
+     "body": "Vorschaubilder, Liste oder Dropdown."
+    },
+    {
+     "title": "Abschließende Übersicht",
+     "body": "Aufstellung vor dem Hinzufügen zum Warenkorb."
+    },
+    {
+     "title": "Versand zusammen oder in Teilen",
+     "body": "Je nach Fall."
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Was ist der Unterschied zu einem Paket?",
+     "a": "Ein Paket stellen Sie zusammen; hier entscheidet der Kunde."
+    },
+    {
+     "q": "Kann der Kunde seine Konfiguration speichern?",
+     "a": "Ja, diese Funktion lässt sich zusammen mit dem Kundenbereich ergänzen."
+    }
+   ],
+   "uses": [
+    "Computer und Fahrräder",
+    "Individuelle Körbe und Sets",
+    "Modulare Möbel"
+   ],
+   "connects": [
+    "3D-Viewer",
+    "Lagerverwaltung",
+    "Produktionsprogramme"
+   ],
+   "pairs": [
+    {
+     "id": "opciones-de-personalizacion",
+     "why": "Letzte Ausführungen ergänzen."
+    },
+    {
+     "id": "packs-de-productos",
+     "why": "Auch fertige Sets anbieten."
+    },
+    {
+     "id": "solicitud-de-presupuesto",
+     "why": "Anfragen bei großen Konfigurationen."
+    }
+   ]
+  }
+ },
+ "comprados-juntos": {
+  "name": "Häufig zusammen gekauft",
+  "headline": "Der passende Vorschlag im richtigen Moment",
+  "summary": "Schlagen Sie beim Produkt vor, was meist dazu gekauft wird, und lassen Sie alles mit einer Schaltfläche hinzufügen. Nützliches Cross-Selling, das nicht stört.",
+  "benefits": [
+   "Vollere Warenkörbe",
+   "Echte Hilfe für den Kunden",
+   "Mehr Absatz für Zubehör",
+   "Leicht zu messen und anzupassen"
+  ]
+ },
+ "cantidades-minimas-y-maximas": {
+  "name": "Mindest- und Höchstmengen",
+  "headline": "Verkaufen Sie in den Mengen, die Ihnen passen",
+  "summary": "Legen Sie Mindestmengen, Höchstmengen oder Vielfache pro Produkt, Kategorie oder Warenkorb fest. Nützlich für den Verkauf in Kartons, zum Schutz des Bestands oder für einen Mindestbestellwert.",
+  "benefits": [
+   "Rentable Bestellungen",
+   "Gerecht verteilter Bestand",
+   "Verkauf in Gebinden ohne Fehler",
+   "Hinweise, die Orientierung geben"
+  ]
+ },
+ "zoom-de-imagen": {
+  "name": "Zoom und große Galerie",
+  "headline": "So nah heran wie nötig",
+  "summary": "Vergrößern Sie das Foto per Mauszeiger oder Berührung und öffnen Sie die Galerie im Großformat. Das Detail überzeugt, wo Text nicht hinkommt.",
+  "benefits": [
+   "Mehr Sicherheit beim Kauf",
+   "Weniger Fragen zu Materialien",
+   "Gepflegter Auftritt",
+   "Weniger Retouren"
+  ]
+ },
+ "guia-de-tallas": {
+  "name": "Größen- und Maßtabelle",
+  "headline": "Auf Anhieb richtig",
+  "summary": "Klare Maßtabellen direkt auf der Produktseite, damit der Kunde richtig wählt. Weniger Umtausch, weniger Kosten und weniger Enttäuschungen.",
+  "benefits": [
+   "Weniger Größenumtausch",
+   "Entschlossenerer Kauf",
+   "Einheitliche Informationen im ganzen Katalog",
+   "Weniger Rückfragen"
+  ]
+ },
+ "cuenta-atras-de-ofertas": {
+  "name": "Countdown für Angebote",
+  "headline": "Eine Frist, die man sieht",
+  "summary": "Ergänzen Sie Ihre Aktionen um einen Countdown oder einen Balken mit verkauften Stückzahlen. Ist die Frist echt, hilft das, sich heute statt morgen zu entscheiden.",
+  "benefits": [
+   "Mehr Verkäufe bei kurzen Aktionen",
+   "Angebote, die von selbst starten und enden",
+   "Ehrliche Kommunikation von Fristen",
+   "Sofort sichtbar"
+  ]
+ },
+ "precio-libre": {
+  "name": "Freie Preiswahl",
+  "headline": "Zahlen Sie, was es Ihnen wert ist",
+  "summary": "Der Kunde gibt den Betrag ein, mit Mindest-, Höchst- oder Richtwert. Geeignet für soziale und kulturelle Projekte sowie für Markteinführungen.",
+  "benefits": [
+   "Zieht neues Publikum an",
+   "Zeigt, wie sehr Ihr Angebot geschätzt wird",
+   "Schafft Nähe",
+   "Pro Produkt aktivierbar"
+  ]
+ },
+ "proteccion-de-imagenes": {
+  "name": "Wasserzeichen für Bilder",
+  "headline": "Ihre Fotos arbeiten für Sie, nicht für andere",
+  "summary": "Versehen Sie die Fotos Ihres Katalogs automatisch mit Logo oder Text. Das schreckt vom Kopieren ab und hält Ihren Namen sichtbar, wo immer das Bild landet.",
+  "benefits": [
+   "Sichtbare Urheberschaft",
+   "Weniger Kopien in anderen Shops",
+   "Automatischer Ablauf",
+   "Originale bleiben unverändert"
+  ]
+ },
+ "etiqueta-energetica": {
+  "name": "Energielabel",
+  "headline": "Pflichtangaben an der richtigen Stelle",
+  "summary": "Zeigen Sie Energieklasse und Datenblatt bei allen Produkten, die sie benötigen, neben dem Preis und auch in Listen.",
+  "benefits": [
+   "Vollständigere, transparentere Produktseite",
+   "Einfacher Vergleich für Käufer",
+   "Weniger Handarbeit",
+   "Zentrale Aktualisierung"
+  ]
+ },
+ "marcas-y-fabricantes": {
+  "name": "Marken und Hersteller",
+  "headline": "Für alle, die nach Marke kaufen",
+  "summary": "Ordnen Sie jedes Produkt seinem Hersteller zu, mit Logo und eigener Seite. Wer einer Marke vertraut, findet sie sofort.",
+  "benefits": [
+   "Direktere Navigation",
+   "Vertrauen durch bekannte Namen",
+   "Nützliche Seiten für Suchmaschinen",
+   "Raum für Vereinbarungen mit Lieferanten"
+  ]
+ },
+ "codigos-de-barras-y-qr": {
+  "name": "Barcodes und QR-Codes",
+  "headline": "Scannen und fertig",
+  "summary": "Erstellen Sie Codes für Produkte und Bestellungen, drucken Sie sie aus und nutzen Sie sie zum Finden, Kassieren oder Anpassen des Bestands, mit Scanner oder Smartphone.",
+  "benefits": [
+   "Schnellere Inventuren",
+   "Weniger Fehler beim Packen",
+   "Laden und Website verbunden",
+   "Eigene Etikettierung"
+  ]
+ },
+ "etiquetas-destacadas": {
+  "name": "Etiketten und Kennzeichen",
+  "headline": "Wichtiges soll ins Auge fallen",
+  "summary": "Kennzeichen auf dem Foto für Angebote, Neuheiten, Bio-Produkte oder letzte Stücke. Sie erscheinen und verschwinden automatisch nach Ihren Regeln.",
+  "benefits": [
+   "Aufmerksamkeit, wo Sie sie wollen",
+   "Angebote in der Liste sichtbar",
+   "Einheitlicher Katalog",
+   "Aktionen, ohne Fotos zu ändern"
+  ]
+ },
+ "lista-de-deseos": {
+  "name": "Wunschliste",
+  "headline": "Heute gemerkt, morgen gekauft",
+  "summary": "Der Kunde merkt sich, was ihm gefällt, teilt die Liste oder kommt später wieder. Sie erfahren, was interessiert, und können den passenden Anstoß geben.",
+  "benefits": [
+   "Mehr wiederkehrende Besucher",
+   "Direkte Informationen zu Vorlieben",
+   "Treffsicherere Geschenke",
+   "Gezieltere Kampagnen"
+  ]
+ },
+ "tarjetas-regalo": {
+  "name": "Geschenkkarten",
+  "headline": "Das Geschenk, das nie zurückgegeben wird",
+  "summary": "Verkaufen Sie digitale oder gedruckte Karten mit dem Betrag, den der Käufer wählt. Das Geld kommt im Voraus und oft gewinnen Sie einen neuen Kunden.",
+  "benefits": [
+   "Sofortige Zahlung",
+   "Neue Kunden durch Empfehlung",
+   "Last-Minute-Verkäufe an wichtigen Tagen",
+   "Käufe, die den Kartenwert oft übersteigen"
+  ],
+  "page": {
+   "features": [
+    {
+     "title": "Feste oder freie Beträge",
+     "body": "Sie bestimmen die Optionen."
+    },
+    {
+     "title": "Designs je Anlass",
+     "body": "Geburtstag, Weihnachten oder eigene Motive."
+    },
+    {
+     "title": "Persönliche Nachricht",
+     "body": "Mit Name, Text und Bild."
+    },
+    {
+     "title": "Geplanter Versand",
+     "body": "Kommt am gewünschten Tag an."
+    },
+    {
+     "title": "Zum Ausdrucken oder als Karte",
+     "body": "Mit Code oder QR."
+    },
+    {
+     "title": "Restguthaben",
+     "body": "In mehreren Käufen einlösbar."
+    },
+    {
+     "title": "Geschenk für ein bestimmtes Produkt",
+     "body": "Schlagen Sie vor, was man damit kaufen kann."
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Kann ich ein Ablaufdatum festlegen?",
+     "a": "Ja, wenn es vor dem Kauf klar angegeben ist."
+    },
+    {
+     "q": "Lassen sich mehrere in einer Bestellung einlösen?",
+     "a": "Ja, wenn Ihre Bedingungen es erlauben."
+    }
+   ],
+   "uses": [
+    "Restaurants und Erlebnisse",
+    "Kosmetik- und Wellnesszentren",
+    "Geschäfte im Weihnachtsgeschäft"
+   ],
+   "connects": [
+    "Gestaltung und Druck von Karten",
+    "E-Mail-Marketing",
+    "Kartenterminals"
+   ],
+   "pairs": [
+    {
+     "id": "punto-de-venta-tpv",
+     "why": "Auch im Laden einlösen."
+    },
+    {
+     "id": "monedero-y-saldo-de-cliente",
+     "why": "Das Geschenk in Guthaben umwandeln."
+    },
+    {
+     "id": "codigos-de-barras-y-qr",
+     "why": "Per Smartphone prüfen."
+    }
+   ]
+  }
+ },
+ "modo-catalogo": {
+  "name": "Katalogmodus",
+  "headline": "Alles zeigen, verkaufen wie Sie möchten",
+  "summary": "Blenden Sie Preise oder die Kaufschaltfläche aus und ersetzen Sie sie durch Anfrage, Anruf oder Besuch. Ihr Katalog lebt, auch wenn Sie nicht online verkaufen.",
+  "benefits": [
+   "Online präsent ohne vollständigen Shop",
+   "Kontakte statt leerer Warenkörbe",
+   "Preise nur für die, die sie sehen sollen",
+   "Jederzeit umkehrbar"
+  ],
+  "page": {
+   "features": [
+    {
+     "title": "Ganz oder teilweise",
+     "body": "Der ganze Shop, eine Kategorie oder ein Produkt."
+    },
+    {
+     "title": "Nur für Gäste",
+     "body": "Der Preis erscheint nach der Anmeldung."
+    },
+    {
+     "title": "Eigene Schaltfläche",
+     "body": "„Fragen Sie uns“, „Besuch vereinbaren“ oder WhatsApp."
+    },
+    {
+     "title": "Formular auf der Produktseite",
+     "body": "Mit bereits zugeordnetem Produkt."
+    },
+    {
+     "title": "Verkaufszeiten",
+     "body": "Kauf außerhalb der Arbeitszeit oder im Urlaub deaktivieren."
+    },
+    {
+     "title": "Nach Land",
+     "body": "In einigen verkaufen, in anderen nur zeigen."
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Kann ich den Verkauf später aktivieren?",
+     "a": "Ja, der Katalog ist bereits darauf vorbereitet."
+    },
+    {
+     "q": "Werde ich über jede Anfrage informiert?",
+     "a": "Ja, per E-Mail und, wenn wir es verbinden, per WhatsApp oder in Ihrem CRM."
+    }
+   ],
+   "uses": [
+    "Vertriebe, die nur an Fachkunden verkaufen",
+    "Kunsthandwerker und Galerien",
+    "Saisonbetriebe"
+   ],
+   "connects": [
+    "WhatsApp Business",
+    "CRM",
+    "Katalog als PDF"
+   ],
+   "pairs": [
+    {
+     "id": "solicitud-de-presupuesto",
+     "why": "Aus der Anfrage ein Angebot machen."
+    },
+    {
+     "id": "tarifas-por-tipo-de-cliente",
+     "why": "Jedem seinen Preis zeigen."
+    },
+    {
+     "id": "marcas-y-fabricantes",
+     "why": "Den Katalog nach Marken ordnen."
+    }
+   ]
+  }
+ },
+ "puntos-y-recompensas": {
+  "name": "Punkte und Prämien",
+  "headline": "Wiederkommen wird belohnt",
+  "summary": "Ein eigenes Treueprogramm: Der Kunde sammelt Punkte für Käufe, Bewertungen oder Empfehlungen und tauscht sie gegen Vorteile. Leicht zu verstehen und anzupassen.",
+  "benefits": [
+   "Mehr Wiederholungskäufe",
+   "Kunden, die mitmachen",
+   "Weniger Abhängigkeit von Rabatten",
+   "Daten, um die besten Kunden kennenzulernen"
+  ],
+  "page": {
+   "features": [
+    {
+     "title": "Sammelregeln",
+     "body": "Pro Euro, Produkt, Kategorie oder Kundentyp."
+    },
+    {
+     "title": "Zusätzliche Aktionen",
+     "body": "Registrierung, Bewertung, Geburtstag oder Empfehlung."
+    },
+    {
+     "title": "Stufen",
+     "body": "Bronze, Silber, Gold oder eigene Namen."
+    },
+    {
+     "title": "Flexibles Einlösen",
+     "body": "Rabatt, kostenloser Versand oder Geschenk."
+    },
+    {
+     "title": "Hinweise im Shop",
+     "body": "„Mit diesem Kauf sammeln Sie 50 Punkte“."
+    },
+    {
+     "title": "Verfall",
+     "body": "Mit vorheriger Ankündigung."
+    },
+    {
+     "title": "Manuelle Anpassungen",
+     "body": "Punkte in der Verwaltung ergänzen oder korrigieren."
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Wie viel sollte ich geben?",
+     "a": "Wir berechnen es anhand Ihrer Marge, damit sich das Programm lohnt."
+    },
+    {
+     "q": "Gilt es auch im Laden?",
+     "a": "Ja, wenn wir die Kasse anbinden."
+    }
+   ],
+   "uses": [
+    "Geschäfte vor Ort mit Onlineshop",
+    "Gastronomie und Cafés",
+    "Kosmetik, Tierbedarf und Lebensmittel"
+   ],
+   "connects": [
+    "Karte in der Wallet des Smartphones",
+    "Kasse im Laden",
+    "E-Mail-Marketing"
+   ],
+   "pairs": [
+    {
+     "id": "resenas-y-valoraciones",
+     "why": "Jede Bewertung belohnen."
+    },
+    {
+     "id": "monedero-y-saldo-de-cliente",
+     "why": "Punkte in Guthaben umwandeln."
+    },
+    {
+     "id": "cambio-automatico-de-perfil",
+     "why": "Stufenaufstieg ohne Handarbeit."
+    }
+   ]
+  }
+ },
+ "descuentos-y-promociones": {
+  "name": "Automatische Rabatte und Aktionen",
+  "headline": "Das richtige Angebot wird von selbst angewendet",
+  "summary": "Richten Sie 3-für-2, Rabatte auf das zweite Stück, Mengenstaffeln oder Geschenke ein, ohne Codes anzulegen oder Preise von Hand zu ändern. Sie planen die Aktion, das System erledigt den Rest.",
+  "benefits": [
+   "Aktionen in Minuten startklar",
+   "Höherer Durchschnittsbon",
+   "Klare Regeln ohne Überschneidungen",
+   "Angebote vor dem Bezahlen sichtbar"
+  ]
+ },
+ "programa-de-afiliados": {
+  "name": "Affiliate-Programm",
+  "headline": "Für Werbung nur zahlen, wenn sie verkauft",
+  "summary": "Creator, Kunden oder Partner empfehlen Ihre Produkte mit einem eigenen Link und werden für jeden vermittelten Verkauf bezahlt.",
+  "benefits": [
+   "Ausgaben nach Ergebnis",
+   "Neue Zielgruppen",
+   "Empfehlung statt Anzeige",
+   "Transparente Auswertung"
+  ]
+ },
+ "packs-de-productos": {
+  "name": "Produktpakete",
+  "headline": "Gemeinsam mehr wert",
+  "summary": "Fassen Sie Artikel zu einem Paket mit eigenem Preis zusammen. Der Kunde spart Zeit und Geld; Sie verkaufen mehr pro Bestellung und bewegen langsame Ware.",
+  "benefits": [
+   "Höherer Durchschnittsbetrag",
+   "Fertige Geschenkideen",
+   "Bewegung bei Ladenhütern",
+   "Schwer vergleichbares Angebot"
+  ]
+ },
+ "tarifas-por-tipo-de-cliente": {
+  "name": "Preise nach Kundentyp",
+  "headline": "Ein Katalog, mehrere Preise",
+  "summary": "Zeigen Sie jedem seinen Preis: Endkunde, Großhandel, Vertriebspartner oder Mitglied. Ohne doppelte Shops oder lose Preislisten per E-Mail.",
+  "benefits": [
+   "Eine Website für alle Kanäle",
+   "Nicht öffentliche Preise für Geschäftskunden",
+   "Fehlerfrei angewendete Bedingungen",
+   "Weniger wiederkehrende Vertriebsarbeit"
+  ],
+  "page": {
+   "features": [
+    {
+     "title": "Preis je Gruppe",
+     "body": "Rabatt, Aufschlag oder Festpreis."
+    },
+    {
+     "title": "Einzelner Kunde",
+     "body": "Individuell vereinbarte Bedingungen."
+    },
+    {
+     "title": "Mit oder ohne Steuer",
+     "body": "Je nachdem, wer den Preis sieht."
+    },
+    {
+     "title": "Verborgene Preise",
+     "body": "Erst nach der Anmeldung sichtbar."
+    },
+    {
+     "title": "Nach Kategorie oder Produkt",
+     "body": "Verschiedene Regeln kombiniert."
+    },
+    {
+     "title": "Vergleichstabelle",
+     "body": "Zeigt, was jede Stufe spart."
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Wie wird ein Großhändler angelegt?",
+     "a": "Mit einem Formular, das Sie freigeben, oder von Hand."
+    },
+    {
+     "q": "Kann ein Kunde den Preis einer anderen Gruppe sehen?",
+     "a": "Nein, außer Sie möchten ihn zeigen."
+    }
+   ],
+   "uses": [
+    "Verkauf an Endkunden und Unternehmen",
+    "Vertriebsnetze",
+    "Clubs und Vereine"
+   ],
+   "connects": [
+    "Unternehmenssoftware (ERP)",
+    "CRM",
+    "Preislisten in Excel"
+   ],
+   "pairs": [
+    {
+     "id": "cantidades-minimas-y-maximas",
+     "why": "Mindestmengen für Großhändler verlangen."
+    },
+    {
+     "id": "hoja-de-pedido-rapido",
+     "why": "Regelmäßige Käufe beschleunigen."
+    },
+    {
+     "id": "cambio-automatico-de-perfil",
+     "why": "Preise nach Umsatz zuweisen."
+    }
+   ]
+  }
+ },
+ "recuperacion-de-carritos": {
+  "name": "Rückgewinnung abgebrochener Warenkörbe",
+  "headline": "Eine zweite Chance für jeden halbfertigen Kauf",
+  "summary": "Das System erkennt, wer den Kauf nicht abgeschlossen hat, und sendet zur richtigen Zeit Erinnerungen, mit einem Link, der den Warenkorb unverändert wiederherstellt.",
+  "benefits": [
+   "Verkäufe, die fast abgeschlossen waren",
+   "Automatischer Ablauf",
+   "Klare Zahlen zu den Ergebnissen",
+   "Hinweise darauf, wo Kunden abspringen"
+  ],
+  "page": {
+   "features": [
+    {
+     "title": "Wartezeit",
+     "body": "Legen Sie fest, wann ein Warenkorb als abgebrochen gilt."
+    },
+    {
+     "title": "Nachrichtenfolge",
+     "body": "Eine, zwei oder drei, jeweils in anderem Ton."
+    },
+    {
+     "title": "Wiederhergestellter Warenkorb",
+     "body": "Ein Klick und alles ist noch da."
+    },
+    {
+     "title": "Optionaler Anreiz",
+     "body": "Gutschein nur in der letzten Nachricht."
+    },
+    {
+     "title": "Auch für Gäste",
+     "body": "Wenn E-Mail und Einwilligung vorliegen."
+    },
+    {
+     "title": "Automatischer Stopp",
+     "body": "Keine Nachricht an alle, die bereits gekauft haben."
+    },
+    {
+     "title": "Bericht",
+     "body": "Gesendet, geöffnet, zurückgewonnen und Betrag."
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Ist es zulässig, diese E-Mails zu senden?",
+     "a": "Ja, mit passender Rechtsgrundlage und Information. Wir richten es unter Berücksichtigung der Datenschutzvorschriften ein."
+    },
+    {
+     "q": "Sollte ich immer einen Rabatt geben?",
+     "a": "Nein. Viele Verkäufe kommen allein durch die Erinnerung zurück."
+    }
+   ],
+   "uses": [
+    "Shops mit mittleren oder hohen Warenkörben",
+    "Buchungen und Reisen",
+    "Online-Kurse"
+   ],
+   "connects": [
+    "E-Mail-Marketing",
+    "WhatsApp Business",
+    "CRM"
+   ],
+   "pairs": [
+    {
+     "id": "encuestas-de-pedidos-sin-terminar",
+     "why": "Nachfragen, warum nicht gekauft wurde."
+    },
+    {
+     "id": "compra-en-un-clic",
+     "why": "Beim nächsten Mal Hürden abbauen."
+    },
+    {
+     "id": "cupones-automaticos-por-email",
+     "why": "Die Anreize verwalten."
+    }
+   ]
+  }
+ },
+ "cupones-automaticos-por-email": {
+  "name": "Automatische Gutscheine per E-Mail",
+  "headline": "Die passende Aufmerksamkeit am richtigen Tag",
+  "summary": "Senden Sie persönliche Gutscheine bei der Anmeldung, zum Geburtstag, nach dem ersten Kauf oder ab einem bestimmten Betrag. Eine Aufmerksamkeit, die von selbst läuft.",
+  "benefits": [
+   "Kunden, die sich wertgeschätzt fühlen",
+   "Reaktivierung inaktiver Käufer",
+   "Einmalige Codes, die nicht weitergereicht werden",
+   "Kein Aufwand nach der Einrichtung"
+  ]
+ },
+ "newsletter-segmentada": {
+  "name": "Newsletter mit Shop-Anbindung",
+  "headline": "Eine lebendige Liste statt einer vergessenen Tabelle",
+  "summary": "Verbinden Sie Ihre Website mit Ihrem Versandtool, damit jede Anmeldung und jeder Kauf die Liste aktualisiert. So schreiben Sie jeder Gruppe über das, was sie interessiert.",
+  "benefits": [
+   "Listen immer aktuell",
+   "Relevantere Nachrichten",
+   "Messbare Verkäufe pro Kampagne",
+   "Anmeldungen mit dokumentierter Einwilligung"
+  ]
+ },
+ "automatizacion-de-email-y-crm": {
+  "name": "E-Mail- und CRM-Automatisierung",
+  "headline": "Jeder Kontakt erhält zur richtigen Zeit das Richtige",
+  "summary": "Wir gestalten automatische Abläufe danach, was jede Person tut: sich anmelden, schauen, kaufen oder verschwinden. Ihr Team kümmert sich um alle, die bereit sind.",
+  "benefits": [
+   "Ständige Nachverfolgung ohne Aufwand",
+   "Nach Interesse geordnete Kontakte",
+   "Vertrieb und Marketing mit denselben Daten",
+   "Messbare Ergebnisse"
+  ]
+ },
+ "ventanas-emergentes": {
+  "name": "Intelligente Pop-ups",
+  "headline": "Sie erscheinen rechtzeitig und stören nicht",
+  "summary": "Nachrichten im passenden Moment: beim Verlassen, nach einigen Sekunden oder auf einer bestimmten Seite. Um Kontakte zu gewinnen, etwas anzukündigen oder zu verkaufen.",
+  "benefits": [
+   "Mehr Abonnenten",
+   "Sichtbare Aktionen ohne neues Webdesign",
+   "Botschaft passend zur Seite",
+   "Rücksichtsvolle Häufigkeit"
+  ]
+ },
+ "notificaciones-en-vivo": {
+  "name": "Live-Benachrichtigungen",
+  "headline": "Zeigen Sie, dass in Ihrem Shop Leben ist",
+  "summary": "Kleine Hinweise in der Ecke mit aktuellen Käufen, Bewertungen oder Neuigkeiten. Sie schaffen Vertrauen, weil sie echte Aktivität zeigen.",
+  "benefits": [
+   "Vertrauen bei Erstbesuchern",
+   "Sichtbare Angebote ohne Unterbrechung",
+   "Besucher, die mehr entdecken",
+   "Inhalte, die sich selbst aktualisieren"
+  ]
+ },
+ "mensajes-en-el-carrito": {
+  "name": "Hinweise im Warenkorb",
+  "headline": "Der Satz, der zum nächsten Schritt ermutigt",
+  "summary": "Hinweise, die sich nach dem Warenkorb richten: wie viel bis zum kostenlosen Versand fehlt, welches Angebot heute endet oder welche Ergänzung passt.",
+  "benefits": [
+   "Etwas höhere Bestellungen",
+   "Weniger Zweifel vor dem Bezahlen",
+   "Vorteile, die endlich gesehen werden",
+   "Hinweise, die sich selbst ändern"
+  ]
+ },
+ "aviso-de-anadido-al-carrito": {
+  "name": "Hinweis „In den Warenkorb gelegt“",
+  "headline": "Bestätigen, vorschlagen und weitermachen lassen",
+  "summary": "Wird ein Artikel hinzugefügt, bestätigt ein Fenster dies, zeigt die Summe und schlägt etwas Passendes vor. Der Kunde weiß, wo er steht, und entscheidet, ob er weitersucht oder bezahlt.",
+  "benefits": [
+   "Keine Unsicherheit, ob es geklappt hat",
+   "Natürliches Cross-Selling",
+   "Direkter Weg zur Kasse",
+   "Gut nutzbar am Smartphone"
+  ]
+ },
+ "vistos-recientemente": {
+  "name": "Zuletzt angesehene Produkte",
+  "headline": "Dort weitermachen, wo man aufgehört hat",
+  "summary": "Das System merkt sich, was jede Person angesehen hat, und zeigt es erneut, auf der Website oder per E-Mail. Das spart Suchen und weckt altes Interesse.",
+  "benefits": [
+   "Bequemeres Stöbern",
+   "Weniger vergessene Produkte",
+   "Empfehlungen nach echtem Interesse",
+   "Mehr Seiten pro Besuch"
+  ]
+ },
+ "resenas-y-valoraciones": {
+  "name": "Bewertungen",
+  "headline": "Lassen Sie Ihre Kunden sprechen",
+  "summary": "Meinungen mit Sternen, Fotos und konkreten Kriterien, geordnet und leicht zu filtern. Der Beleg, den viele vor der Entscheidung suchen.",
+  "benefits": [
+   "Vertrauen ab dem ersten Besuch",
+   "Neue Inhalte, ohne selbst zu schreiben",
+   "Hinweise für Verbesserungen",
+   "Bessere Präsenz in Suchmaschinen"
+  ]
+ },
+ "recordatorio-de-resenas": {
+  "name": "Erinnerung an Bewertungen",
+  "headline": "Fragen Sie nach der Meinung, solange sie frisch ist",
+  "summary": "Eine automatische E-Mail einige Tage nach der Lieferung lädt dazu ein, den Kauf zu bewerten. Freundlich, kurz und mit direktem Link.",
+  "benefits": [
+   "Deutlich mehr Bewertungen",
+   "Produkt für Produkt",
+   "Gleichbleibender Ablauf",
+   "Probleme früh erkannt"
+  ]
+ },
+ "devoluciones-y-reembolsos": {
+  "name": "Retouren und Erstattungen",
+  "headline": "Einfache Rückgabe verkauft auch",
+  "summary": "Der Kunde beantragt die Rückgabe in seinem Konto und Sie bearbeiten sie in einer Oberfläche, mit klaren Fristen, Gründen und Optionen.",
+  "benefits": [
+   "Weniger E-Mails und Anrufe",
+   "Vertrauen vor dem Kauf",
+   "Daten zu den Rückgabegründen",
+   "Alternativen, die den Verkauf erhalten"
+  ],
+  "page": {
+   "features": [
+    {
+     "title": "Geführter Antrag",
+     "body": "Ganze Bestellung, Artikel oder Stückzahl."
+    },
+    {
+     "title": "Automatische Frist",
+     "body": "Berücksichtigt die gesetzliche und Ihre eigene."
+    },
+    {
+     "title": "Grund und Fotos",
+     "body": "Informationen von Anfang an."
+    },
+    {
+     "title": "Manuelle oder direkte Freigabe",
+     "body": "Je nach Betrag oder Produkt."
+    },
+    {
+     "title": "Art der Erstattung",
+     "body": "Karte, Guthaben, Gutschein oder Umtausch."
+    },
+    {
+     "title": "Aktualisierter Bestand",
+     "body": "Geht gegebenenfalls zurück ins Lager."
+    },
+    {
+     "title": "Gespräch im Vorgang",
+     "body": "Nachrichten direkt beim Antrag."
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Kann ich Produkte ausschließen?",
+     "a": "Ja, soweit es das Gesetz erlaubt, etwa personalisierte oder verderbliche Artikel."
+    },
+    {
+     "q": "Wird das Geld automatisch erstattet?",
+     "a": "Das ist bei der Freigabe möglich, wenn der Zahlungsanbieter es unterstützt."
+    }
+   ],
+   "uses": [
+    "Mode und Schuhe",
+    "Elektronik",
+    "Shops mit vielen Sendungen"
+   ],
+   "connects": [
+    "Zahlungsanbieter mit integrierter Erstattung",
+    "Abholetiketten des Versanddienstes",
+    "Betreuung per WhatsApp"
+   ],
+   "pairs": [
+    {
+     "id": "monedero-y-saldo-de-cliente",
+     "why": "Sofortiges Guthaben anbieten."
+    },
+    {
+     "id": "guia-de-tallas",
+     "why": "Die nächste Retoure vermeiden."
+    },
+    {
+     "id": "facturas-y-albaranes",
+     "why": "Die Korrekturrechnung ausstellen."
+    }
+   ]
+  }
+ },
+ "preguntas-y-respuestas": {
+  "name": "Fragen und Antworten zum Produkt",
+  "headline": "Ein geklärter Zweifel, viele erleichterte Käufe",
+  "summary": "Besucher fragen direkt auf der Produktseite und Sie oder frühere Käufer antworten. Jede Antwort bleibt für die Nächsten stehen.",
+  "benefits": [
+   "Weniger wiederholte Anfragen",
+   "Ehrliche, nützliche Informationen",
+   "Inhalte, die in Suchmaschinen helfen",
+   "Gemeinschaft rund um das Produkt"
+  ]
+ },
+ "preguntas-frecuentes": {
+  "name": "FAQ-Bereich",
+  "headline": "Antworten zu jeder Zeit griffbereit",
+  "summary": "Ein geordneter Bereich, in dem Besucher ihre Fragen klären, ohne Ihnen zu schreiben. Nach Themen, mit Suche und genau dort, wo die Frage entsteht.",
+  "benefits": [
+   "Weniger Supportaufwand",
+   "Transparenter Eindruck",
+   "Schnellere Entscheidungen",
+   "Gute Grundlage für KI-Assistenten"
+  ]
+ },
+ "encuestas-de-pedidos-sin-terminar": {
+  "name": "Umfragen zu abgebrochenen Bestellungen",
+  "headline": "Fragen Sie, warum nicht gekauft wurde",
+  "summary": "Senden Sie eine kurze Umfrage an alle, die eine Bestellung abgebrochen haben. Sie erfahren, ob es am Versand, am Preis oder an einem Fehler lag, und gewinnen manchmal den Verkauf zurück.",
+  "benefits": [
+   "Echte Ursachen statt Vermutungen",
+   "Verbesserungen mit Wirkung",
+   "Persönlicher Kontakt",
+   "Der eine oder andere gerettete Verkauf"
+  ]
+ },
+ "acceso-con-redes-sociales": {
+  "name": "Anmeldung über soziale Netzwerke",
+  "headline": "Anmelden ohne ein weiteres Passwort",
+  "summary": "Der Kunde registriert sich oder meldet sich mit einem Konto an, das er bereits nutzt. Ein Schritt weniger zwischen Besuch und Kauf.",
+  "benefits": [
+   "Registrierung in Sekunden",
+   "Weniger vergessene Passwörter",
+   "Korrekte Kontaktdaten",
+   "Bequem am Smartphone"
+  ]
+ },
+ "acceso-y-registro-rapido": {
+  "name": "Schnelle Anmeldung und Registrierung",
+  "headline": "Anmelden, ohne den Kauf zu verlassen",
+  "summary": "Ein schlankes Fenster vereint Anmeldung, Registrierung und Passwort-Wiederherstellung. Der Kunde verliert weder den Warenkorb noch die aktuelle Seite.",
+  "benefits": [
+   "Weniger Abbrüche beim Bezahlen",
+   "Kürzere Registrierung",
+   "Einfache Passwort-Wiederherstellung",
+   "Zeitgemäßes Erlebnis"
+  ]
+ },
+ "area-de-cliente-personalizada": {
+  "name": "Persönlicher Kundenbereich",
+  "headline": "Ein eigener Bereich, den man gern besucht",
+  "summary": "Machen Sie aus dem Kundenkonto eine nützliche Übersicht: Bestellungen, Dokumente, Vorteile und Inhalte, je nach Kunde. In Ihrem Design und ohne überflüssige Bereiche.",
+  "benefits": [
+   "Weniger Anfragen per E-Mail",
+   "Mehr wiederkehrende Besuche",
+   "Individuelle Betreuung",
+   "Einheitliche Marke bis zum Schluss"
+  ]
+ },
+ "filtros-de-producto": {
+  "name": "Produktfilter",
+  "headline": "Von tausend Optionen zu den fünf passenden",
+  "summary": "Der Kunde grenzt nach Preis, Größe, Farbe, Marke oder dem ein, was in Ihrer Branche zählt, und die Liste ändert sich sofort.",
+  "benefits": [
+   "Schneller gefunden, schneller gekauft",
+   "Überschaubare große Kataloge",
+   "Weniger Suchen ohne Treffer",
+   "Bequem am Smartphone"
+  ]
+ },
+ "buscador-inteligente": {
+  "name": "Intelligente Suche",
+  "headline": "Findet auch bei Tippfehlern",
+  "summary": "Ergebnisse schon beim Tippen, mit Foto und Preis, tolerant bei Fehlern und Synonymen. Wer sucht, will meist kaufen und verdient eine gute Suche.",
+  "benefits": [
+   "Abkürzung zum Kauf",
+   "Weniger „keine Treffer“",
+   "Sie erfahren, was gefragt ist",
+   "Nützlich am Smartphone"
+  ]
+ },
+ "pago-por-pasos": {
+  "name": "Bezahlvorgang in Schritten",
+  "headline": "Ein langes Formular in kurzen Schritten",
+  "summary": "Daten, Versand und Zahlung auf kurzen Seiten, mit einem Balken, der den Fortschritt zeigt. Weniger Stress und weniger Fehler.",
+  "benefits": [
+   "Spürbarer Fortschritt",
+   "Fehler rechtzeitig erkannt",
+   "Weniger Abbrüche",
+   "Gut lesbar am Smartphone"
+  ]
+ },
+ "formulario-de-pago-a-medida": {
+  "name": "Individuelles Kassenformular",
+  "headline": "Nur abfragen, was nötig ist",
+  "summary": "Ergänzen, entfernen oder ordnen Sie die Felder an der Kasse und zeigen Sie sie je nach Situation. Nützliche Daten für Sie, ohne den Kunden zu ermüden.",
+  "benefits": [
+   "Weniger Felder, mehr Verkäufe",
+   "Vollständige Angaben beim ersten Mal",
+   "Bedingungen nach Kundentyp",
+   "Einheitliches Erscheinungsbild"
+  ]
+ },
+ "vista-rapida": {
+  "name": "Produkt-Schnellansicht",
+  "headline": "Ansehen, ohne die Liste zu verlassen",
+  "summary": "Ein Fenster zeigt Foto, Preis und Optionen, ohne die Produktseite zu öffnen. Der Kunde vergleicht mehrere Produkte, ohne die Stelle zu verlieren.",
+  "benefits": [
+   "Zügiges Stöbern",
+   "Mehr gesehene Produkte",
+   "Direktkauf aus der Liste",
+   "Weniger Hin und Her"
+  ]
+ },
+ "menu-de-categorias-desplegable": {
+  "name": "Aufklappbares Kategoriemenü",
+  "headline": "Ein großer Katalog auf wenig Raum",
+  "summary": "Kategorien und Unterkategorien, die sich sanft öffnen und schließen. Der Besucher versteht Ihr Angebot und ist mit zwei Berührungen am Ziel.",
+  "benefits": [
+   "Klare Struktur",
+   "Platzsparend",
+   "Weniger Schritte zum Produkt",
+   "Passend zu Ihrem Design"
+  ]
+ },
+ "carruseles-de-producto": {
+  "name": "Produktkarussells",
+  "headline": "Ihr bestes Schaufenster in Bewegung",
+  "summary": "Verschiebbare Reihen mit Neuheiten, Angeboten oder Kategorien. Viel Produkt auf wenig Raum, gut präsentiert und per Berührung bedienbar.",
+  "benefits": [
+   "Lebendigere Startseite",
+   "Sichtbarkeit für wichtige Produkte",
+   "Aktualisiert sich selbst",
+   "Passt auf jeden Bildschirm"
+  ]
+ },
+ "desplazamiento-infinito": {
+  "name": "Endloses Scrollen",
+  "headline": "Ohne Unterbrechung zwischen den Seiten",
+  "summary": "Produkte laden beim Scrollen nach, ohne Seitenschaltflächen. Flüssiges Stöbern, vor allem am Smartphone.",
+  "benefits": [
+   "Mehr gesehene Produkte",
+   "Durchgehendes Erlebnis",
+   "Weniger Klicks",
+   "Vertraut aus bekannten Apps"
+  ]
+ },
+ "pagina-de-gracias": {
+  "name": "Dankeseite",
+  "headline": "Der Kauf endet, die Beziehung beginnt",
+  "summary": "Nutzen Sie den Moment der größten Aufmerksamkeit mit einer eigenen Seite: Zusammenfassung, nächste Schritte und ein Vorschlag, um in Kontakt zu bleiben.",
+  "benefits": [
+   "Beruhigter, informierter Kunde",
+   "Der nächste Kauf rückt näher",
+   "Mehr Follower und Empfehlungen",
+   "Weniger Fragen nach dem Bezahlen"
+  ]
+ },
+ "compra-en-un-clic": {
+  "name": "Kauf mit einem Klick",
+  "headline": "Für alle, die schon wissen, was sie wollen",
+  "summary": "Stammkunden bestellen mit einer einzigen Schaltfläche erneut, mit gespeicherter Adresse und Zahlungsart. Ohne Warenkorb und ohne Formulare.",
+  "benefits": [
+   "Sofortige Folgekäufe",
+   "Weniger Zeit für Bedenken",
+   "Komfort, der bindet",
+   "Sehr nützlich am Smartphone"
+  ]
+ },
+ "guardar-para-despues": {
+  "name": "Für später speichern",
+  "headline": "Aus dem Warenkorb, nicht aus dem Blick",
+  "summary": "Der Kunde legt Produkte zur Seite, ohne sie zu verlieren, und schließt heute ab, was sicher ist. Der Rest wartet auf das nächste Mal.",
+  "benefits": [
+   "Warenkörbe, die abgeschlossen werden",
+   "Interesse, das erhalten bleibt",
+   "Grund zur Rückkehr",
+   "Entscheidungen ohne Druck"
+  ]
+ },
+ "compra-rapida-de-productos-digitales": {
+  "name": "Schnellkauf digitaler Produkte",
+  "headline": "Bezahlen und herunterladen, mehr nicht",
+  "summary": "Was nicht verschickt wird, braucht weder Adresse noch Telefonnummer. Der Kunde gibt seine E-Mail an, bezahlt und lädt herunter.",
+  "benefits": [
+   "Kauf in weniger als einer Minute",
+   "Minimale Daten",
+   "Sofortige Lieferung",
+   "Funktioniert auf jeder Seite"
+  ]
+ },
+ "localizador-de-tiendas": {
+  "name": "Filialfinder",
+  "headline": "Der kürzeste Weg zu Ihrer Tür",
+  "summary": "Eine Karte mit Ihren Filialen oder Verkaufsstellen, Umkreissuche und allen praktischen Informationen. Vom Bildschirm an die Theke.",
+  "benefits": [
+   "Mehr Besuche vor Ort",
+   "Weniger Anrufe zu Öffnungszeiten",
+   "Unterstützung für Vertriebspartner",
+   "Bessere lokale Suche"
+  ]
+ },
+ "hoja-de-pedido-rapido": {
+  "name": "Schnellbestellformular",
+  "headline": "Die ganze Bestellung auf einer Seite",
+  "summary": "Eine Liste mit Foto, Preis und Mengenfeld, um viele Artikel zu kaufen, ohne Produktseiten zu öffnen. Der Favorit aller, die jede Woche nachbestellen.",
+  "benefits": [
+   "Große Bestellungen in Minuten",
+   "Zufriedene Geschäftskunden",
+   "Weniger telefonische Bestellungen",
+   "Mengen ohne Fehler"
+  ]
+ },
+ "edicion-masiva-de-productos": {
+  "name": "Massenbearbeitung von Produkten",
+  "headline": "Tausend Preise in einer Kaffeepause ändern",
+  "summary": "Eine Tabelle, um Preise, Bestand, Kategorien oder Texte vieler Produkte gleichzeitig zu ändern, mit Filtern und vorheriger Sicherung.",
+  "benefits": [
+   "Aus Stunden werden Minuten",
+   "Einheitlicher Katalog",
+   "Weniger wiederholte Fehler",
+   "Rechtzeitig vorbereitete Aktionen"
+  ]
+ },
+ "preventa-de-productos": {
+  "name": "Vorverkauf von Produkten",
+  "headline": "Verkaufen, bevor es im Regal steht",
+  "summary": "Nehmen Sie Bestellungen für Produkte an, die noch unterwegs sind, mit voraussichtlichem Datum und gewünschter Zahlungsweise. Sie messen das Interesse und finanzieren den Einkauf.",
+  "benefits": [
+   "Einnahmen vor der Markteinführung",
+   "Produktion nach Nachfrage",
+   "Vorfreude",
+   "Seltener ausverkauft ohne Alternative"
+  ]
+ },
+ "emails-con-tu-marca": {
+  "name": "E-Mails in Ihrem Design",
+  "headline": "E-Mails, die nach Ihnen aussehen",
+  "summary": "Wir gestalten die automatischen Nachrichten zu Bestellungen, Buchungen und Konten neu, damit sie gut informieren und Ihr Design tragen.",
+  "benefits": [
+   "Bei jedem Kontakt erkennbare Marke",
+   "Klarere Nachrichten",
+   "Raum für Empfehlungen",
+   "Auf jedem Bildschirm gut lesbar"
+  ]
+ },
+ "donaciones-online": {
+  "name": "Online-Spenden",
+  "headline": "Machen Sie es leicht, Ihnen zu helfen",
+  "summary": "Ein einfaches Formular für Spenden, einzeln oder zusammen mit einem Kauf. Nahbar, transparent und mit Ihrem Anliegen im Vordergrund.",
+  "benefits": [
+   "Mehr Wege der Finanzierung",
+   "Spenden in weniger als einer Minute",
+   "Transparenz",
+   "Verbindung zu Ihrer Gemeinschaft"
+  ]
+ },
+ "publicacion-en-google-shopping": {
+  "name": "Katalog bei Google Shopping",
+  "headline": "Ihre Produkte dort, wo Menschen suchen",
+  "summary": "Wir erstellen und pflegen die Produktdatei, die Google braucht, um Ihre Produkte mit Foto, Preis und Verfügbarkeit zu zeigen.",
+  "benefits": [
+   "Sichtbar für alle, die kaufen möchten",
+   "Immer aktuelle Daten",
+   "Weniger abgelehnte Produkte",
+   "Grundlage für Anzeigen"
+  ],
+  "page": {
+   "features": [
+    {
+     "title": "Auswahl",
+     "body": "Der ganze Katalog oder nur, was sich lohnt."
+    },
+    {
+     "title": "Korrekte Daten",
+     "body": "Marke, Code, Zustand und Kategorie."
+    },
+    {
+     "title": "Geplante Aktualisierung",
+     "body": "Preis und Bestand aktuell."
+    },
+    {
+     "title": "Regeln",
+     "body": "Felder gesammelt ergänzen oder korrigieren."
+    },
+    {
+     "title": "Ausnahmen",
+     "body": "Anpassungen je Produkt."
+    },
+    {
+     "title": "Mehrere Dateien",
+     "body": "Nach Land, Sprache oder Kampagne."
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Ist die Anzeige kostenlos?",
+     "a": "Es gibt kostenlose Einträge und bezahlte Anzeigen; beides lässt sich kombinieren."
+    },
+    {
+     "q": "Was passiert, wenn Google ein Produkt ablehnt?",
+     "a": "Wir prüfen den Grund und korrigieren die Daten."
+    }
+   ],
+   "uses": [
+    "Shops, die Werbung schalten",
+    "Kataloge mit bekannten Marken",
+    "Verkauf in mehrere Länder"
+   ],
+   "connects": [
+    "Google Merchant Center und Google Ads",
+    "Meta-Katalog",
+    "Preisvergleiche"
+   ],
+   "pairs": [
+    {
+     "id": "edicion-masiva-de-productos",
+     "why": "Fehlende Daten ergänzen."
+    },
+    {
+     "id": "marcas-y-fabricantes",
+     "why": "Liefert die Markenangabe."
+    },
+    {
+     "id": "codigos-de-barras-y-qr",
+     "why": "Offizielle Codes hinzufügen."
+    }
+   ]
+  }
+ },
+ "cambio-automatico-de-perfil": {
+  "name": "Automatischer Kundenaufstieg",
+  "headline": "Bessere Bedingungen für treue Kunden",
+  "summary": "Der Kundentyp ändert sich von selbst, sobald eine Bedingung erfüllt ist: ein bestimmter Umsatz, ein gekauftes Produkt oder die Dauer der Kundenbeziehung. Damit ändern sich Preise und Zugänge.",
+  "benefits": [
+   "Vorzugsbehandlung ohne Handarbeit",
+   "Motivierende Ziele",
+   "Faire Regeln für alle",
+   "Weniger Fehler"
+  ]
+ },
+ "iva-europeo-y-fiscalidad": {
+  "name": "EU-Mehrwertsteuer und Steuerzonen",
+  "headline": "Die richtige Steuer bei jedem Verkauf",
+  "summary": "Der passende Steuersatz wird nach Zielort und Kundentyp angewendet, USt-IdNrn. werden geprüft und die Daten für Ihre Steuerberatung aufbereitet.",
+  "benefits": [
+   "Weniger Steuerfehler",
+   "Sicherer Verkauf in andere Länder",
+   "Fertige Berichte",
+   "Von Anfang an korrekte Rechnungen"
+  ],
+  "page": {
+   "features": [
+    {
+     "title": "Steuer nach Standort",
+     "body": "Je nach Zielort des Kunden."
+    },
+    {
+     "title": "Prüfung der USt-IdNr.",
+     "body": "Abfrage im europäischen Register."
+    },
+    {
+     "title": "Befreiung für Unternehmen",
+     "body": "Wenn die Voraussetzungen erfüllt sind."
+    },
+    {
+     "title": "Standortnachweis",
+     "body": "Daten werden mit dem Verkauf gespeichert."
+    },
+    {
+     "title": "One-Stop-Shop",
+     "body": "Aufschlüsselung nach Land für die Meldung."
+    },
+    {
+     "title": "Sondergebiete",
+     "body": "Kanarische Inseln, Ceuta und Melilla mit eigenen Regeln."
+    },
+    {
+     "title": "Berichte nach Zeitraum",
+     "body": "Monat, Quartal oder Jahr."
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Berücksichtigen Sie die IGIC?",
+     "a": "Ja, die Steuersätze der Kanaren und die Regeln für den Versand in andere Gebiete werden eingerichtet."
+    },
+    {
+     "q": "Ersetzt es meine Steuerberatung?",
+     "a": "Nein. Wir wenden die Kriterien an, die sie uns vorgibt."
+    }
+   ],
+   "uses": [
+    "Verkauf digitaler Produkte in Europa",
+    "Kanarische Shops mit Kunden auf dem spanischen Festland",
+    "Exporteure mit Geschäftskunden"
+   ],
+   "connects": [
+    "Buchhaltungsprogramme",
+    "Ihre Steuerberatung",
+    "Prüfung im VIES-Register"
+   ],
+   "pairs": [
+    {
+     "id": "facturas-y-albaranes",
+     "why": "Zeigt die angewendete Steuer."
+    },
+    {
+     "id": "multidivisa",
+     "why": "Preis und Steuer des jeweiligen Landes."
+    },
+    {
+     "id": "formulario-de-pago-a-medida",
+     "why": "Nur die nötigen Steuerdaten abfragen."
+    }
+   ]
+  }
+ },
+ "numeracion-de-pedidos": {
+  "name": "Geordnete Bestellnummern",
+  "headline": "Jede Bestellung an ihrem Platz",
+  "summary": "Fortlaufende Nummernkreise mit Präfix, Datum oder Standort, damit Sie jede Bestellung finden und sich mit Team und Steuerberatung verstehen.",
+  "benefits": [
+   "Ordnung ohne Lücken",
+   "Sofortige Suche",
+   "Getrennte Nummernkreise pro Kanal",
+   "Seriöserer Eindruck"
+  ]
+ },
+ "costes-y-margenes": {
+  "name": "Kosten und Margen",
+  "headline": "Wissen, was Sie verdienen, nicht nur, was Sie verkaufen",
+  "summary": "Erfassen Sie, was jedes Produkt Sie kostet, und sehen Sie den echten Gewinn pro Verkauf, Kategorie oder Zeitraum. So entscheiden Sie mit Daten.",
+  "benefits": [
+   "Fundierte Preise",
+   "Erkennt Produkte, die sich nicht lohnen",
+   "Angebote ohne Verlust",
+   "Verständliche Berichte"
+  ]
+ },
+ "avisos-de-escritorio": {
+  "name": "Desktop-Benachrichtigungen",
+  "headline": "Jeden Verkauf sofort mitbekommen",
+  "summary": "Ein Hinweis mit Ton auf Ihrem Computer, wenn eine Bestellung eingeht, sich ein Status ändert oder etwas ausverkauft ist. Ohne ständig das Postfach zu prüfen.",
+  "benefits": [
+   "Schnellere Reaktion",
+   "Weniger übersehene Bestellungen",
+   "Jeder erhält, was ihn betrifft",
+   "Einfache Installation"
+  ]
+ },
+ "multidivisa": {
+  "name": "Shop mit mehreren Währungen",
+  "headline": "Jeder Besucher in seiner Währung",
+  "summary": "Zeigen Sie Preise in der Währung des Kunden, mit aktuellem Kurs und sorgfältiger Rundung. Weniger Kopfrechnen und mehr Vertrauen beim Kauf.",
+  "benefits": [
+   "Natürlicherer internationaler Verkauf",
+   "Von Anfang an klarer Preis",
+   "Kontrolle über den Wechselkurs",
+   "Attraktiv für Touristen"
+  ]
+ },
+ "condiciones-legales-en-la-compra": {
+  "name": "Rechtliche Bedingungen beim Kauf",
+  "headline": "Akzeptiert, verstanden und dokumentiert",
+  "summary": "Zeigen Sie Ihre Bedingungen und Ihre Datenschutzerklärung in einem klaren Fenster, ohne den Kunden von der Kasse wegzuführen, und speichern Sie die Zustimmung.",
+  "benefits": [
+   "Absicherung bei Reklamationen",
+   "Kauf ohne Ablenkung",
+   "Immer aktuelle Texte",
+   "Transparenz"
+  ]
+ }
+}

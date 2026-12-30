@@ -7,7 +7,7 @@ import { allPosts, postAlternates } from "@/blog/content";
 import { blogHref, glossaryAlternates } from "@/blog/registry";
 import { cases } from "@/cases/catalog";
 import { industries } from "@/industries/catalog";
-import { getCategory, getProduct } from "@/shop/catalog";
+import { shopRouteImage } from "@/components/shop/structured-data";
 import { casesAlternates } from "@/cases/routes";
 import { industriesAlternates } from "@/industries/routes";
 import { legalAlternates, legalDocIds } from "@/legal/registry";
@@ -41,12 +41,6 @@ function postEntries(id: string): MetadataRoute.Sitemap {
   return entries(postAlternates(id), 0.6, { lastModified, image });
 }
 
-function shopImage(route: ReturnType<typeof allShopRoutes>[number]): string | undefined {
-  if (route.type === "product") return getProduct(route.id).image;
-  if (route.type === "category") return getCategory(route.id).image;
-  return undefined;
-}
-
 export default function sitemap(): MetadataRoute.Sitemap {
   const home = Object.fromEntries(locales.map((l) => [l, siteHref(l)])) as Record<Locale, string>;
   return [
@@ -61,8 +55,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...cases.flatMap((c) => entries(casesAlternates(c.id), 0.6, { image: c.image })),
     ...legalDocIds.flatMap((id) => entries(legalAlternates(id), id === "faq" ? 0.5 : 0.3)),
     ...allShopRoutes().flatMap((route) =>
-      entries(shopAlternates(route), route.type === "home" ? 0.9 : route.type === "product" ? 0.7 : 0.8, {
-        image: shopImage(route),
+      entries(shopAlternates(route), route.type === "home" ? 0.9 : route.type === "product" ? 0.7 : route.type === "feature" ? 0.6 : 0.8, {
+        image: shopRouteImage(route),
       }),
     ),
   ];

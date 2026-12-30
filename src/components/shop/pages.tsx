@@ -1,13 +1,15 @@
 import Image from "next/image";
 import { ArrowRight, CalendarDays, Check } from "lucide-react";
 import type { Locale } from "@/i18n/config";
+import { siteHref } from "@/i18n/routing";
 import { cn } from "@/lib/utils";
-import { categories, getCategory, getProduct, hasFixedPrice, products, productsInCategory } from "@/shop/catalog";
+import { categories, getCategory, getProduct, isTryable, products, productsInCategory } from "@/shop/catalog";
 import { shopCopy } from "@/shop/i18n";
-import { shopRouteHref } from "@/shop/routes";
+import { featureHref, shopRouteHref } from "@/shop/routes";
 import type { CategoryId, CategoryLanding, ProductId } from "@/shop/types";
 import { Breadcrumbs, type Crumb } from "./breadcrumbs";
-import { categoryCardData, productCardData } from "./card-data";
+import { type ProductCardData, categoryCardData, productCardData } from "./card-data";
+import { type CatalogItem, CatalogBrowser } from "./catalog-browser";
 import { ContactForm } from "@/components/contact/contact-form";
 import { JsonLd } from "./json-ld";
 import { DtfStudio } from "@/components/dtf/dtf-studio";
@@ -25,14 +27,21 @@ import { FaqSection } from "@/components/faq/faq-section";
 import { CaseCards } from "@/components/cases/case-pages";
 import { categoryFaqs, productFaqs } from "@/faq";
 import { itemListJsonLd, serviceJsonLd } from "./structured-data";
-import { btn, card, Container, Eyebrow, Icon, text, WhatsAppIcon } from "./ui";
+import { btn, card, Container, Eyebrow, Icon, PhotoThumb, text, WhatsAppIcon } from "./ui";
 import { photoAlt } from "@/content/image-alts";
-import { SITE_ORIGIN } from "@/config/site";
+import { SITE_ORIGIN, wooShopUrl } from "@/config/site";
+import { featureCards, storesCardData } from "@/components/stores/cards";
+import { industries } from "@/industries/catalog";
+import { industriesCopy } from "@/industries/i18n";
+import { featureCopy } from "@/stores/content";
+import { featureImage, storesCopy } from "@/stores/copy";
+import { featureGroupIds, featuresForService, storesCategory } from "@/stores/registry";
 import { qrSvg } from "@/lib/qr";
 import { viewerCopy } from "@/shop/viewer-copy";
 
+/** First breadcrumb of every service page. */
 const home = (locale: Locale): Crumb => ({
-  label: shopCopy[locale].ui.breadcrumbHome,
+  label: shopCopy[locale].ui.services,
   href: shopRouteHref(locale, { type: "home" }),
 });
 
@@ -59,9 +68,10 @@ export function productListJsonLd(locale: Locale, name: string, ids: ProductId[]
   );
 }
 
-function ProductGrid({ locale, ids }: { locale: Locale; ids: ProductId[] }) {
+function ProductGrid({ locale, ids, lead }: { locale: Locale; ids: ProductId[]; lead?: ProductCardData }) {
   return (
     <div className="grid gap-4 min-[640px]:grid-cols-2 min-[1025px]:grid-cols-3 min-[1025px]:gap-6">
+      {lead && <ProductCard data={lead} />}
       {ids.map((id) => (
         <ProductCard key={id} data={productCardData(locale, getProduct(id))} />
       ))}
@@ -197,7 +207,7 @@ export function CategoryPage({ locale, id }: { locale: Locale; id: CategoryId })
           <Container>
             <h2 className={text.h2}>{ui.sections.solutions}</h2>
             <div className="mt-8 min-[1025px]:mt-12">
-              <ProductGrid locale={locale} ids={items.map((p) => p.id)} />
+              <ProductGrid locale={locale} ids={items.map((p) => p.id)} lead={id === storesCategory ? storesCardData(locale) : undefined} />
             </div>
           </Container>
         </section>
@@ -238,6 +248,7 @@ export function ProductPage({ locale, id }: { locale: Locale; id: ProductId }) {
   const product = getProduct(id);
   const t = productCopy[id];
   const card = productCardData(locale, product);
+  const storeFeatures = featuresForService(id);
   const related = productsInCategory(product.category).filter((p) => p.id !== id).slice(0, 3);
   const whatsappText = ui.whatsappProductMessage.replace("{product}", t.name);
   return (
@@ -363,6 +374,22 @@ export function ProductPage({ locale, id }: { locale: Locale; id: ProductId }) {
         </section>
       )}
 
+      {storeFeatures.length > 0 && (
+        <section className="py-10 min-[1025px]:pt-16 min-[1025px]:pb-0">
+          <Container>
+            <h2 className={text.h3}>{storesCopy[locale].alsoInStores}</h2>
+            <div className="mt-4 grid gap-3 min-[640px]:grid-cols-2 min-[1025px]:grid-cols-3">
+              {storeFeatures.map((f) => (
+                <a key={f} href={featureHref(locale, f)} className="flex items-center gap-3 rounded-[20px] border border-line bg-white p-4 transition-colors hover:border-brand">
+                  <PhotoThumb src={featureImage(f)} />
+                  <span className="font-poppins text-[15px] font-semibold text-ink">{featureCopy[locale][f].name}</span>
+                </a>
+              ))}
+            </div>
+          </Container>
+        </section>
+      )}
+
       <FaqSection locale={locale} faqs={productFaqs[locale][id]} />
       <FormSection locale={locale} whatsappText={whatsappText} />
       <JsonLd data={serviceJsonLd(locale, { type: "product", id })} />
@@ -370,30 +397,49 @@ export function ProductPage({ locale, id }: { locale: Locale; id: ProductId }) {
   );
 }
 
+/** Full catalogue: every service (with online stores) and every store function. */
+function catalogItems(locale: Locale): CatalogItem[] {
+  const sectorsOf = (id: ProductId) => industries.filter((i) => i.products.includes(id)).map((i) => i.id);
+  const services: CatalogItem[] = products.map((p) => ({
+    ...productCardData(locale, p),
+    kind: "service",
+    section: p.category,
+    sectors: sectorsOf(p.id),
+    tryable: isTryable(p),
+  }));
+  // Online stores suit the same sectors as a custom website, and sit right before it.
+  const stores: CatalogItem = { ...storesCardData(locale), kind: "service", section: storesCategory, sectors: sectorsOf("custom-website"), tryable: false };
+  services.splice(services.findIndex((s) => s.id === "custom-website"), 0, stores);
+  return [...services, ...featureCards(locale).map(({ group, ...data }): CatalogItem => ({ ...data, kind: "feature", section: group, sectors: [], tryable: false }))];
+}
+
 export function ProductsPage({ locale }: { locale: Locale }) {
-  const { pages } = shopCopy[locale];
+  const { ui, pages, categories: categoryCopy } = shopCopy[locale];
   const t = pages.products;
-  const groups = [
-    { title: t.pricedTitle, ids: products.filter(hasFixedPrice).map((p) => p.id) },
-    { title: t.customTitle, ids: products.filter((p) => !hasFixedPrice(p)).map((p) => p.id) },
-  ];
+  const items = catalogItems(locale);
   return (
     <>
-      <PageIntro crumbs={[home(locale), { label: t.title, href: shopRouteHref(locale, { type: "products" }) }]} title={t.title} intro={t.intro} />
-      {groups.map((group, i) => (
-        <section key={group.title} className={cn("py-10 min-[1025px]:py-24", i % 2 === 1 && "bg-surface")}>
-          <Container>
-            <h2 className={text.h2}>{group.title}</h2>
-            <div className="mt-8 min-[1025px]:mt-12">
-              <ProductGrid locale={locale} ids={group.ids} />
-            </div>
-          </Container>
-        </section>
-      ))}
-      <div className="pt-10 min-[1025px]:pt-0">
+      <PageIntro
+        crumbs={[{ label: ui.breadcrumbShop, href: wooShopUrl(locale) }, { label: t.title, href: shopRouteHref(locale, { type: "products" }) }]}
+        title={t.title}
+        intro={t.intro}
+      />
+      <section className="py-8 min-[1025px]:py-14">
+        <Container>
+          <CatalogBrowser
+            locale={locale}
+            items={items}
+            copy={t.browser}
+            categories={categories.map((c) => ({ id: c.id, label: categoryCopy[c.id].shortName }))}
+            groups={featureGroupIds.map((id) => ({ id, label: storesCopy[locale].groups[id].name }))}
+            sectors={industries.map((i) => ({ id: i.id, label: industriesCopy[locale].industries[i.id].name }))}
+          />
+        </Container>
+      </section>
+      <div className="pt-4 min-[1025px]:pt-8">
         <ShopCta locale={locale} />
       </div>
-      <JsonLd data={productListJsonLd(locale, t.title, groups.flatMap((g) => g.ids))} />
+      <JsonLd data={itemListJsonLd(t.title, items.filter((i) => i.kind === "service").map((i) => ({ name: i.name, url: i.href, image: i.image })))} />
     </>
   );
 }
@@ -403,7 +449,7 @@ export function ContactPage({ locale }: { locale: Locale }) {
   const t = pages.contact;
   return (
     <>
-      <PageIntro crumbs={[home(locale), { label: t.title, href: shopRouteHref(locale, { type: "contact" }) }]} title={t.title} intro={t.intro} />
+      <PageIntro crumbs={[{ label: ui.home, href: siteHref(locale) }, { label: ui.contact, href: shopRouteHref(locale, { type: "contact" }) }]} title={t.title} intro={t.intro} />
       <section id="form" className="scroll-mt-24 py-10 min-[1025px]:py-24">
         <Container className="max-w-[900px]">
           <h2 className={text.h2}>{ui.form.title}</h2>
@@ -435,7 +481,7 @@ export function ContactPage({ locale }: { locale: Locale }) {
         </Container>
       </section>
       <a href={shopRouteHref(locale, { type: "home" })} className="sr-only">
-        {ui.breadcrumbHome}
+        {ui.services}
         <ArrowRight aria-hidden="true" />
       </a>
     </>

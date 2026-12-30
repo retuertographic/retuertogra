@@ -9,7 +9,8 @@ import type { IconKey } from "./ui";
 // Plain, serialisable view models shared by server pages and the client filter.
 
 export type ProductCardData = {
-  id: ProductId;
+  /** Service id, or the id of a store function. */
+  id: string;
   href: string;
   category: CategoryId;
   categoryLabel: string;

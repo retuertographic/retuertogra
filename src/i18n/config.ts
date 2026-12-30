@@ -8,8 +8,12 @@ export const defaultLocale: Locale = "en";
 export type LocaleConfig = {
   /** First URL segment of the main site (`null` = served from "/"). */
   siteSegment: string | null;
-  /** First URL segment of the shop (e.g. /shop, /tienda, /laden). */
+  /** First URL segment of the shop catalogue (/shop, /tienda, /laden). */
   shopSegment: string;
+  /** First URL segment of the service pages (/services, /servicios, /leistungen). */
+  servicesSegment: string;
+  /** First URL segment of the contact page (/contact, /contacto, /kontakt). */
+  contactSegment: string;
   nativeName: string;
   flag: string;
   /** Open Graph locale. */
@@ -22,6 +26,8 @@ export const localeConfig: Record<Locale, LocaleConfig> = {
   en: {
     siteSegment: null,
     shopSegment: "shop",
+    servicesSegment: "services",
+    contactSegment: "contact",
     nativeName: "English",
     flag: "flag-en.svg",
     ogLocale: "en_GB",
@@ -30,6 +36,8 @@ export const localeConfig: Record<Locale, LocaleConfig> = {
   es: {
     siteSegment: "es",
     shopSegment: "tienda",
+    servicesSegment: "servicios",
+    contactSegment: "contacto",
     nativeName: "Español",
     flag: "flag-es.svg",
     ogLocale: "es_ES",
@@ -38,6 +46,8 @@ export const localeConfig: Record<Locale, LocaleConfig> = {
   de: {
     siteSegment: "de",
     shopSegment: "laden",
+    servicesSegment: "leistungen",
+    contactSegment: "kontakt",
     nativeName: "Deutsch",
     flag: "flag-de.svg",
     ogLocale: "de_DE",

@@ -2,8 +2,8 @@ import type { ShopCopy } from "../types";
 
 export const es: ShopCopy = {
   ui: {
-    shopName: "Tienda Retuerto Graphic Design",
-    breadcrumbHome: "Tienda",
+    shopName: "Retuerto Graphic Design",
+    breadcrumbShop: "Tienda",
     services: "Servicios",
     products: "Productos",
     projects: "Proyectos",
@@ -68,6 +68,7 @@ export const es: ShopCopy = {
     viewServices: "Ver servicios",
     viewAllServices: "Ver todos los servicios",
     viewCatalog: "Ver catálogo completo",
+    menu: { groups: { web: "Web y mantenimiento", apps: "Aplicaciones", automation: "Automatización e IA", marketing: "Marketing y diseño" }, tryIt: "Pruébalo" },
     featuredEyebrow: "Más solicitados",
     ctaEyebrow: "Conectando experiencias · Hablemos",
     steps: {
@@ -90,7 +91,7 @@ export const es: ShopCopy = {
   },
   pages: {
     home: {
-      metaTitle: "Tienda de servicios digitales | Retuerto Graphic Design",
+      metaTitle: "Servicios digitales: web, apps, IA y marketing | Retuerto Graphic Design",
       metaDescription:
         "Automatizaciones con IA, aplicaciones web y móviles, desarrollo web, marketing, diseño gráfico y mantenimiento. Servicios listos para contratar y proyectos a medida.",
       eyebrow: "Conectando experiencias",
@@ -131,18 +132,35 @@ export const es: ShopCopy = {
       ctaBody: "Cuéntanos tu idea y a quiénes quieres que te escuchen: te ayudamos a definir la solución, el alcance y el presupuesto.",
     },
     products: {
-      slug: "productos",
-      metaTitle: "Productos y servicios | Tienda Retuerto Graphic Design",
+      slug: "catalogo",
+      metaTitle: "Catálogo completo de servicios | Retuerto Graphic Design",
       metaDescription:
-        "Todos los productos y servicios de Retuerto Graphic Design: servicios listos para contratar y soluciones a medida.",
-      title: "Productos y servicios",
-      intro: "Todo nuestro catálogo: servicios listos para contratar y soluciones personalizadas.",
-      pricedTitle: "Servicios listos para contratar",
-      customTitle: "Servicios personalizados",
+        "Todo el catálogo de Retuerto Graphic Design en una página: servicios y funciones para tiendas online, con buscador, filtros y orden.",
+      title: "Catálogo completo",
+      intro: "Todo lo que hacemos, en una sola página. Busca, filtra y ordena hasta dar con lo que necesitas.",
+      browser: {
+        search: "Buscar en el catálogo",
+        placeholder: "¿Qué necesita tu negocio?",
+        type: "Mostrar",
+        types: { services: "Servicios", features: "Funciones para tiendas online", all: "Todo" },
+        category: "Categoría",
+        sector: "Sector",
+        price: "Precio",
+        prices: { all: "Todos", priced: "Con precio", quote: "A presupuesto" },
+        sort: "Ordenar",
+        sorts: { recommended: "Recomendados", name: "Nombre, de la A a la Z", buy: "Primero, los que se compran online" },
+        any: "Todas",
+        anySector: "Todos",
+        tryable: "Se puede probar en la web",
+        results: "{n} resultados",
+        result: "1 resultado",
+        none: "Nada coincide con esos filtros.",
+        clear: "Quitar filtros",
+        featureBadge: "Función para tiendas",
+      },
     },
     contact: {
-      slug: "contacto",
-      metaTitle: "Contacto y presupuestos | Tienda Retuerto Graphic Design",
+      metaTitle: "Contacto y presupuestos | Retuerto Graphic Design",
       metaDescription:
         "Solicita un presupuesto, reserva una reunión o escríbenos por WhatsApp. Retuerto Graphic Design, Santa Cruz de Tenerife.",
       title: "Contacto y presupuestos",

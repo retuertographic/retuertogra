@@ -1,5 +1,5 @@
 import { ASSET_BASE } from "@/config/site";
-import type { Category, CategoryId, Product, ProductId, SolutionGroupId } from "./types";
+import type { Category, CategoryId, MenuGroupId, Product, ProductId, SolutionGroupId } from "./types";
 
 // Locale-independent catalog: order, prices, WooCommerce links. Every category
 // and product has its own stock photo (see `stock`).
@@ -53,6 +53,7 @@ const productList: Omit<Product, "image">[] = [
       { format: "stl", url: model3d("rollup-rgd.stl") },
     ],
   },
+  { id: "product-customiser", category: "web", price: { kind: "quote" }, primaryCta: "quote", demo: "customiser" },
   // Geolocation & tourism
   { id: "video-guide", category: "geo", price: { kind: "quote" }, primaryCta: "meeting" },
   { id: "canarygps", category: "geo", price: { kind: "quote" }, primaryCta: "quote" },
@@ -76,7 +77,6 @@ const productList: Omit<Product, "image">[] = [
   { id: "video-production", category: "marketing", price: { kind: "quote" }, primaryCta: "availability" },
   { id: "ad-campaigns", category: "marketing", price: { kind: "quote" }, primaryCta: "quote" },
   // Graphic design
-  { id: "product-customiser", category: "design", price: { kind: "quote" }, primaryCta: "quote", demo: "customiser" },
   { id: "brand-identity", category: "design", price: { kind: "quote" }, primaryCta: "quote" },
   // Maintenance & support
   { id: "web-maintenance", category: "maintenance", price: { kind: "from", amount: 99, period: "month" }, primaryCta: "buy", featured: true },
@@ -95,8 +95,8 @@ export const products: Product[] = productList.map((p) => ({ ...p, image: stock(
 export const solutionGroups: { id: SolutionGroupId; icon: Category["icon"]; products: ProductId[] }[] = [
   { id: "automation", icon: "bot", products: ["chat-crm", "voice-agent", "invoice-automation", "system-integrations", "menu-pos-sync"] },
   { id: "apps", icon: "smartphone", products: ["bodyshop-app", "citizen-incidents", "oidococina", "dtf-builder", "custom-apps"] },
-  { id: "web-geo", icon: "code", products: ["custom-website", "viewer-3d", "video-guide", "canarygps"] },
-  { id: "marketing-design", icon: "megaphone", products: ["seo-geo-llmo", "social-content", "video-production", "ad-campaigns", "product-customiser", "brand-identity"] },
+  { id: "web-geo", icon: "code", products: ["custom-website", "viewer-3d", "product-customiser", "video-guide", "canarygps"] },
+  { id: "marketing-design", icon: "megaphone", products: ["seo-geo-llmo", "social-content", "video-production", "ad-campaigns", "brand-identity"] },
 ];
 
 /** "Subscription" badge for monthly plans, "Custom" for quote-based services. */
@@ -110,3 +110,14 @@ export const getCategory = (id: CategoryId) => categories.find((c) => c.id === i
 export const getProduct = (id: ProductId) => products.find((p) => p.id === id)!;
 export const productsInCategory = (id: CategoryId) => products.filter((p) => p.category === id);
 export const hasFixedPrice = (p: Product) => p.price.kind !== "quote";
+
+/** The product page has something to try: a working tool or a 3D model. */
+export const isTryable = (p: Product) => Boolean(p.demo || p.model);
+
+/** Menu blocks: every category appears once, two per column on desktop. */
+export const menuGroups: { id: MenuGroupId; categories: CategoryId[] }[] = [
+  { id: "web", categories: ["web", "maintenance"] },
+  { id: "apps", categories: ["apps", "geo"] },
+  { id: "automation", categories: ["automation", "pos"] },
+  { id: "marketing", categories: ["marketing", "design"] },
+];

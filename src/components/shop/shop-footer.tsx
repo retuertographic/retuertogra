@@ -15,6 +15,7 @@ import { cn } from "@/lib/utils";
 import { categories } from "@/shop/catalog";
 import { shopCopy } from "@/shop/i18n";
 import { shopRouteHref } from "@/shop/routes";
+import { storesCopy } from "@/stores/copy";
 import { ManageConsentLink } from "@/components/layout/cookie-consent";
 import { consentCopy } from "@/consent/copy";
 import { Container } from "./ui";
@@ -69,6 +70,9 @@ export function ShopFooter({ locale, alternates }: { locale: Locale; alternates:
         <div>
           <h2 className={heading}>{ui.services}</h2>
           <ul className="mt-4 space-y-2">
+            <li>
+              <a href={shopRouteHref(locale, { type: "stores" })} className={link}>{storesCopy[locale].name}</a>
+            </li>
             {categories.map((c) => (
               <li key={c.id}>
                 <a href={shopRouteHref(locale, { type: "category", id: c.id })} className={link}>
@@ -76,6 +80,9 @@ export function ShopFooter({ locale, alternates }: { locale: Locale; alternates:
                 </a>
               </li>
             ))}
+            <li>
+              <a href={shopRouteHref(locale, { type: "products" })} className={cn(link, "font-semibold text-brand-dark")}>{ui.viewCatalog}</a>
+            </li>
           </ul>
         </div>
 
