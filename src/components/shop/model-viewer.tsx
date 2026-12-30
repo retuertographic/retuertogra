@@ -99,6 +99,7 @@ export function ModelViewer({ src, poster, alt, qrSvg, copy }: { src: string; po
           className={cn("object-cover transition-opacity duration-300", ready && "opacity-0")}
         />
         {active &&
+          // eslint-disable-next-line react-hooks/refs -- the ref is only handed over, not read
           createElement("model-viewer", {
             ref: viewer,
             src,

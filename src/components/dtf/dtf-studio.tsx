@@ -2,6 +2,7 @@
 
 import { useRef, useState } from "react";
 import { Copy, Download, FolderOpen, LayoutGrid, RotateCw, Save, Trash2, Upload } from "lucide-react";
+import { openImage, safeName } from "@/lib/image-file";
 import { cn } from "@/lib/utils";
 import { btn } from "@/components/shop/ui";
 import type { DtfCopy } from "@/dtf/copy";
@@ -90,14 +91,50 @@ function check({ pieces, designs, sheet }: State) {
 }
 
 async function readDesign(file: Blob, name: string, given?: { w: number; h: number; effects: Effects }): Promise<Design> {
-  if (!/^image\/(png|jpeg|webp)$/.test(file.type) || file.size > 40 * 1024 * 1024) throw new Error("file");
-  const source = await createImageBitmap(file);
-  if (source.width * source.height > 50_000_000) throw new Error("size");
+  const source = await openImage(file, ["png", "jpeg", "webp"]);
   const effects: Effects = given?.effects ?? { knockout: "none", halftone: false };
   // Real size at 300 dpi, up to 28 cm wide (a usual chest print).
   const w = given?.w ?? round(clamp((source.width / DPI) * 2.54, 1, 28));
   const h = given?.h ?? round((w * source.height) / source.width);
   return { id: uid(), name, file, source, w, h, effects, url: await previewUrl(source, w, effects) };
+}
+
+const MAX_PROJECT = 400 * 1024 * 1024;
+const MAX_DESIGNS = 40;
+
+/** A project is a file that could come from anyone: every value is checked and nothing else is kept. */
+async function readProject(file: File) {
+  if (file.size > MAX_PROJECT) throw new Error("size");
+  const data = JSON.parse(await file.text()) as Record<string, unknown>;
+  const object = (v: unknown) => (v && typeof v === "object" ? (v as Record<string, unknown>) : {});
+  const number = (v: unknown, min: number, max: number) => {
+    if (typeof v !== "number" || !Number.isFinite(v)) throw new Error("number");
+    return clamp(v, min, max);
+  };
+  const text = (v: unknown) => {
+    if (typeof v !== "string") throw new Error("text");
+    return v.slice(0, 40);
+  };
+  if (data.kind !== "dtf-sheet" || !Array.isArray(data.designs) || !Array.isArray(data.pieces)) throw new Error("kind");
+  if (data.designs.length > MAX_DESIGNS || data.pieces.length > MAX_DESIGNS * MAX_COPIES) throw new Error("amount");
+  const sheet = object(data.sheet);
+  return {
+    sheet: { w: number(sheet.w, 20, 120), l: number(sheet.l, LENGTH.min, LENGTH.max), margin: number(sheet.margin, 0, 5), gap: number(sheet.gap, 0, 5), auto: sheet.auto === true },
+    manual: data.manual !== false,
+    pieces: data.pieces.map(object).map((p): Piece => ({ id: text(p.id), design: text(p.design), x: number(p.x, 0, 120), y: number(p.y, 0, LENGTH.max * 2), rotated: p.rotated === true })),
+    designs: data.designs.map(object).map((d) => {
+      const effects = object(d.effects);
+      if (typeof d.image !== "string" || !/^data:image\/(png|jpeg|webp);base64,/.test(d.image)) throw new Error("image");
+      return {
+        id: text(d.id),
+        name: safeName(String(d.name ?? "")),
+        w: number(d.w, 0.1, LENGTH.max),
+        h: number(d.h, 0.1, LENGTH.max),
+        effects: { knockout: effects.knockout === "white" || effects.knockout === "black" ? effects.knockout : "none", halftone: effects.halftone === true } as Effects,
+        image: d.image,
+      };
+    }),
+  };
 }
 
 const field =
@@ -153,10 +190,10 @@ export function DtfStudio({ copy }: { copy: DtfCopy }) {
     setLoading(true);
     for (const file of files) {
       try {
-        const design = await readDesign(file, file.name);
+        const design = await readDesign(file, safeName(file.name));
         setState((s) => addPieces({ ...s, designs: [...s.designs, design] }, design.id, copies));
       } catch {
-        setNotice({ text: fill(copy.badFile, { name: file.name }), error: true });
+        setNotice({ text: fill(copy.badFile, { name: safeName(file.name) }), error: true });
       }
     }
     setLoading(false);
@@ -302,18 +339,13 @@ export function DtfStudio({ copy }: { copy: DtfCopy }) {
     setNotice(null);
     setLoading(true);
     try {
-      const data = JSON.parse(await file.text()) as { kind: string; sheet: Sheet; pieces: Piece[]; manual: boolean; designs: { id: string; name: string; w: number; h: number; effects: Effects; image: string }[] };
-      if (data.kind !== "dtf-sheet") throw new Error("kind");
-      const loaded = await Promise.all(
-        data.designs.map(async (d) => {
-          if (!d.image.startsWith("data:image/")) throw new Error("image");
-          return { ...(await readDesign(await (await fetch(d.image)).blob(), d.name, d)), id: d.id };
-        }),
-      );
+      const data = await readProject(file);
+      const loaded: Design[] = [];
+      for (const d of data.designs) loaded.push({ ...(await readDesign(await (await fetch(d.image)).blob(), d.name, d)), id: d.id });
       const known = new Set(loaded.map((d) => d.id));
       designs.forEach((d) => URL.revokeObjectURL(d.url));
       setSelected(null);
-      setState({ designs: loaded, pieces: data.pieces.filter((p) => known.has(p.design)), sheet: data.sheet, manual: data.manual !== false });
+      setState({ designs: loaded, pieces: data.pieces.filter((p) => known.has(p.design)), sheet: data.sheet, manual: data.manual });
     } catch {
       setNotice({ text: copy.badProject, error: true });
     }

@@ -40,6 +40,7 @@ primer segmento de la URL (`es`, `tienda`, `laden`…) decide idioma y área seg
   Lo carga `src/components/shop/product-customiser.tsx` y se muestra en la ficha con `demo: "customiser"`.
 - **Dónde pueden funcionar las herramientas** (DTF, visor 3D y personalizador): lista `HOSTS` en
   `src/components/shop/tool-guard.tsx`. Al instalar una a un cliente, añade su dominio. El personalizador lleva su propia copia, ya compilada.
+- **Archivos de los visitantes:** se validan en `src/lib/image-file.ts` (formato real, peso y píxeles antes de abrirlos).
 - **Maquetador DTF (`dtf-builder`):** herramienta propia, hecha desde cero. Interfaz en `src/components/dtf/dtf-studio.tsx`;
   distribución, imagen, exportación PNG y textos en `src/dtf/`. Se muestra en la ficha con `demo: "dtf"` en `catalog.ts`.
   Todo se procesa en el navegador; no hay servidor ni subida de archivos.
