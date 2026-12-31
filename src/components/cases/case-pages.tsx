@@ -17,6 +17,7 @@ import { Breadcrumbs } from "@/components/shop/breadcrumbs";
 import { JsonLd } from "@/components/shop/json-ld";
 import { authorRef, itemListJsonLd, orgRef, previewImage } from "@/components/shop/structured-data";
 import { ShopCta } from "@/components/shop/shop-home";
+import { PageShare } from "@/components/contact/page-share";
 import { ContactShareBlock } from "@/components/contact/contact-share-block";
 import { card, Container, Eyebrow, PhotoThumb, text } from "@/components/shop/ui";
 import { photoAlt } from "@/content/image-alts";
@@ -189,6 +190,7 @@ export function CasePage({ locale, id }: { locale: Locale; id: string }) {
                   <ExternalLink className="size-4" aria-hidden="true" />
                 </a>
               )}
+              <PageShare locale={locale} path={casesHref(locale, id)} title={`${c.client}: ${c.title}`} className="mt-6" />
             </div>
             <figure>
               <div className="relative aspect-[4/3] overflow-hidden rounded-[24px]">

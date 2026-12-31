@@ -16,6 +16,7 @@ import { Breadcrumbs } from "@/components/shop/breadcrumbs";
 import { JsonLd } from "@/components/shop/json-ld";
 import { itemListJsonLd, orgRef, previewImage } from "@/components/shop/structured-data";
 import { ShopCta } from "@/components/shop/shop-home";
+import { PageShare } from "@/components/contact/page-share";
 import { ContactShareBlock } from "@/components/contact/contact-share-block";
 import { FaqSection } from "@/components/faq/faq-section";
 import { isPublishedCase } from "@/cases/status";
@@ -167,6 +168,7 @@ export function IndustryPage({ locale, id }: { locale: Locale; id: IndustryId })
               <Eyebrow>{ui.eyebrow}</Eyebrow>
               <h1 className={cn(text.h1, "mt-3 min-[1025px]:text-[48px]")}>{c.name}</h1>
               <p className={cn(text.body, "mt-5")}>{c.intro}</p>
+              <PageShare locale={locale} path={industriesHref(locale, id)} title={c.name} className="mt-6" />
             </div>
             <div className="relative aspect-[4/3] overflow-hidden rounded-[24px]">
               <Image src={industry.image} alt={photoAlt(industry.image, locale)} fill priority sizes="(min-width: 1025px) 480px, 100vw" className="object-cover" />

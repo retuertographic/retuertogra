@@ -141,27 +141,31 @@ export async function generateMetadata({ params }: PageProps<"/[segment]/[[...sl
 export default async function SegmentPage({ params }: PageProps<"/[segment]/[[...slug]]">) {
   const resolved = resolve(await params);
   if (!resolved) notFound();
+  // Articles, cases and sectors already close with a ContactShareBlock, and the
+  // thank-you page is private to each visitor, so those get no share strip.
+  const { title } = await generateMetadata({ params } as PageProps<"/[segment]/[[...slug]]">);
+  const shareTitle = typeof title === "string" ? title : undefined;
   if (resolved.kind === "home") return <HomePage locale={resolved.locale} />;
   if (resolved.kind === "legal") return <LegalPage locale={resolved.locale} id={resolved.doc} />;
   if (resolved.kind === "blog") {
     const { locale, slug } = resolved;
     const post = slug ? allPosts(locale).find((p) => p.slug === slug)! : null;
     return (
-      <PageShell locale={locale} alternates={post ? postAlternates(post.id) : blogAlternates()} activeHref={blogHref(locale)}>
+      <PageShell locale={locale} alternates={post ? postAlternates(post.id) : blogAlternates()} activeHref={blogHref(locale)} shareTitle={post ? undefined : shareTitle}>
         {post ? <ArticlePage locale={locale} slug={post.slug} /> : <BlogIndexPage locale={locale} />}
       </PageShell>
     );
   }
   if (resolved.kind === "glossary") {
     return (
-      <PageShell locale={resolved.locale} alternates={glossaryAlternates()} activeHref={blogHref(resolved.locale)}>
+      <PageShell locale={resolved.locale} alternates={glossaryAlternates()} activeHref={blogHref(resolved.locale)} shareTitle={shareTitle}>
         <GlossaryPage locale={resolved.locale} />
       </PageShell>
     );
   }
   if (resolved.kind === "about") {
     return (
-      <PageShell locale={resolved.locale} alternates={aboutAlternates()} activeHref={aboutHref(resolved.locale)}>
+      <PageShell locale={resolved.locale} alternates={aboutAlternates()} activeHref={aboutHref(resolved.locale)} shareTitle={shareTitle}>
         <AboutPage locale={resolved.locale} />
       </PageShell>
     );
@@ -176,7 +180,7 @@ export default async function SegmentPage({ params }: PageProps<"/[segment]/[[..
   if (resolved.kind === "industries") {
     const { locale, id } = resolved;
     return (
-      <PageShell locale={locale} alternates={industriesAlternates(id)} activeHref={industriesHref(locale)}>
+      <PageShell locale={locale} alternates={industriesAlternates(id)} activeHref={industriesHref(locale)} shareTitle={id ? undefined : shareTitle}>
         {id ? <IndustryPage locale={locale} id={id} /> : <IndustriesIndexPage locale={locale} />}
       </PageShell>
     );
@@ -184,7 +188,7 @@ export default async function SegmentPage({ params }: PageProps<"/[segment]/[[..
   if (resolved.kind === "cases") {
     const { locale, id } = resolved;
     return (
-      <PageShell locale={locale} alternates={casesAlternates(id)} activeHref={casesHref(locale)}>
+      <PageShell locale={locale} alternates={casesAlternates(id)} activeHref={casesHref(locale)} shareTitle={id ? undefined : shareTitle}>
         {id ? <CasePage locale={locale} id={id} /> : <CasesIndexPage locale={locale} />}
       </PageShell>
     );
@@ -194,7 +198,7 @@ export default async function SegmentPage({ params }: PageProps<"/[segment]/[[..
   const whatsappText = pageWhatsappText(locale, route);
 
   return (
-    <PageShell locale={locale} alternates={shopAlternates(route)} activeHref={activeNavHref(locale, route)} whatsappText={whatsappText} service={pageService(locale, route)}>
+    <PageShell locale={locale} alternates={shopAlternates(route)} activeHref={activeNavHref(locale, route)} whatsappText={whatsappText} service={pageService(locale, route)} shareTitle={shareTitle}>
       {route.type === "home" && (
         <ShopHomePage locale={locale} />
       )}

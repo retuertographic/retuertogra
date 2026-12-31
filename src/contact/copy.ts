@@ -42,6 +42,7 @@ export type ShareBlockCopy = {
   title: string;
   intro: string;
   share: string;
+  sharePage: string;
   copyLink: string;
   copied: string;
   more: string;
@@ -88,6 +89,7 @@ const copy: Record<Locale, ContactCopy> = {
       title: "¿Hablamos de tu proyecto?",
       intro: "Déjanos tus datos y te respondemos por WhatsApp. Sin compromiso.",
       share: "Compartir",
+      sharePage: "Comparte esta página",
       copyLink: "Copiar enlace",
       copied: "Enlace copiado",
       more: "Más opciones",
@@ -131,6 +133,7 @@ const copy: Record<Locale, ContactCopy> = {
       title: "Shall we talk about your project?",
       intro: "Leave your details and we will reply on WhatsApp. No obligation.",
       share: "Share",
+      sharePage: "Share this page",
       copyLink: "Copy link",
       copied: "Link copied",
       more: "More options",
@@ -174,6 +177,7 @@ const copy: Record<Locale, ContactCopy> = {
       title: "Sprechen wir über Ihr Projekt?",
       intro: "Hinterlassen Sie Ihre Daten, wir antworten per WhatsApp. Unverbindlich.",
       share: "Teilen",
+      sharePage: "Diese Seite teilen",
       copyLink: "Link kopieren",
       copied: "Link kopiert",
       more: "Weitere Optionen",

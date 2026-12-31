@@ -16,6 +16,7 @@ import { JsonLd } from "@/components/shop/json-ld";
 import { authorRef, orgRef, previewImage } from "@/components/shop/structured-data";
 import { priceLine } from "@/components/shop/price";
 import { ShopCta } from "@/components/shop/shop-home";
+import { PageShare } from "@/components/contact/page-share";
 import { ContactShareBlock } from "@/components/contact/contact-share-block";
 import { btn, Container, Eyebrow, Icon, text } from "@/components/shop/ui";
 import { AskAi } from "./ask-ai";
@@ -205,6 +206,7 @@ export function ArticlePage({ locale, slug }: { locale: Locale; slug: string }) 
             </p>
             <div className="mt-6 flex flex-wrap items-center gap-3">
               <AskAi locale={locale} url={absolute(post.href)} />
+              <PageShare locale={locale} path={post.href} title={post.title} />
             </div>
           </div>
         </Container>

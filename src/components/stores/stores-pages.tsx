@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { ArrowRight, CalendarDays, Check, FileText } from "lucide-react";
+import { PageShare } from "@/components/contact/page-share";
 import { FaqSection } from "@/components/faq/faq-section";
 import { Breadcrumbs, type Crumb } from "@/components/shop/breadcrumbs";
 import { JsonLd } from "@/components/shop/json-ld";
@@ -67,6 +68,7 @@ export function StoresPage({ locale }: { locale: Locale }) {
               <p className={cn(text.body, "mt-5")}>{t.summary}</p>
               <p className={cn(text.body, "mt-3")}>{t.intro}</p>
               <Actions locale={locale} whatsappText={t.whatsapp.replace("{name}", t.name)} />
+              <PageShare locale={locale} path={shopRouteHref(locale, { type: "stores" })} title={t.name} className="mt-6" />
             </div>
             <Image src={storesImage} alt="" width={1200} height={900} priority sizes="(min-width: 1025px) 480px, 100vw" className="h-auto w-full rounded-[28px]" />
           </div>
@@ -125,6 +127,7 @@ export function FeaturePage({ locale, id }: { locale: Locale; id: string }) {
               <p className="mt-4 font-poppins text-[19px] font-semibold leading-snug text-brand-dark min-[1025px]:text-[22px]">{f.headline}</p>
               <p className={cn(text.body, "mt-4")}>{f.summary}</p>
               <Actions locale={locale} whatsappText={t.whatsapp.replace("{name}", f.name)} />
+              <PageShare locale={locale} path={featureHref(locale, id)} title={f.name} className="mt-6" />
             </div>
             <Image src={featureImage(id)} alt="" width={1200} height={900} priority sizes="(min-width: 1025px) 480px, 100vw" className="h-auto w-full rounded-[28px]" />
           </div>

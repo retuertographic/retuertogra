@@ -40,7 +40,7 @@ export function homeMetadata(locale: Locale): Metadata {
 /** Home: the shop home layout plus the blog / glossary block before the final CTA. */
 export function HomePage({ locale }: { locale: Locale }) {
   return (
-    <PageShell locale={locale} alternates={homeAlternates()} activeHref={siteHref(locale)}>
+    <PageShell locale={locale} alternates={homeAlternates()} activeHref={siteHref(locale)} shareTitle={dictionaries[locale].meta.title}>
       <ShopHomePage
         locale={locale}
         beforeCta={

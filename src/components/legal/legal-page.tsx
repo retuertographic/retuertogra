@@ -57,7 +57,7 @@ export function LegalPage({ locale, id }: { locale: Locale; id: LegalDocId }) {
   const showToc = headings.length >= 6 && id !== "faq";
 
   return (
-    <PageShell locale={locale} alternates={alternates}>
+    <PageShell locale={locale} alternates={alternates} shareTitle={meta.title}>
         <section className="bg-surface py-10 min-[1025px]:py-16">
           <Container>
             <Breadcrumbs items={[{ label: homeLabel[locale], href: homeHref }, { label: meta.title, href: legalHref(locale, id) }]} />

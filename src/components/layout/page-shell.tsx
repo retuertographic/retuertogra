@@ -13,6 +13,7 @@ import { shopCopy } from "@/shop/i18n";
 import { shopRouteHref } from "@/shop/routes";
 import { storesCopy } from "@/stores/copy";
 import { BookingDialog } from "@/components/contact/booking-dialog";
+import { ShareStrip } from "@/components/contact/page-share";
 import { QuoteDialog } from "@/components/contact/quote-dialog";
 import { consentCopy } from "@/consent/copy";
 import { CookieConsent } from "./cookie-consent";
@@ -34,6 +35,7 @@ export function PageShell({
   activeHref,
   whatsappText,
   service,
+  shareTitle,
   children,
 }: {
   locale: Locale;
@@ -44,6 +46,8 @@ export function PageShell({
   whatsappText?: string;
   /** Name of the page's service, shown in the quote pop-up. */
   service?: string;
+  /** Shows the "Share this page" strip above the footer, with this title. */
+  shareTitle?: string;
   children: React.ReactNode;
 }) {
   const dict = dictionaries[locale];
@@ -66,6 +70,7 @@ export function PageShell({
         servicesMenu={servicesMenu(locale)}
       />
       <main className="flex-1 overflow-x-clip">{children}</main>
+      {shareTitle && <ShareStrip locale={locale} path={alternates[locale]} title={shareTitle} />}
       <ShopFooter locale={locale} alternates={alternates} />
       <MobileCtaBar quoteHref={quoteHref(locale)} quoteLabel={ui.quoteShort} whatsappHref={whatsappHref(whatsappText ?? ui.whatsappMessage)} />
       <GlossaryPopover labels={{ see: blogUi[locale].glossary.seeInGlossary, close: blogUi[locale].glossary.close }} />

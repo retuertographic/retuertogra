@@ -32,6 +32,7 @@ import { photoAlt } from "@/content/image-alts";
 import { SITE_ORIGIN, wooShopUrl } from "@/config/site";
 import { featureCards, storesCardData } from "@/components/stores/cards";
 import { industries } from "@/industries/catalog";
+import { PageShare } from "@/components/contact/page-share";
 import { industriesCopy } from "@/industries/i18n";
 import { featureCopy } from "@/stores/content";
 import { featureImage, storesCopy } from "@/stores/copy";
@@ -174,6 +175,7 @@ export function CategoryPage({ locale, id }: { locale: Locale; id: CategoryId })
                 <a href={quoteHref(locale)} className={btn.primary}>{ui.cta.quote}</a>
                 <a href={meetingHref(locale)} data-booking className={btn.secondary}>{ui.cta.meeting}</a>
               </div>
+              <PageShare locale={locale} path={shopRouteHref(locale, { type: "category", id })} title={t.name} className="mt-6" />
             </div>
             {category.image && (
               <div className="relative mx-auto aspect-square w-full max-w-[440px] overflow-hidden rounded-full ring-[10px] ring-white">
@@ -268,6 +270,7 @@ export function ProductPage({ locale, id }: { locale: Locale; id: ProductId }) {
               <Eyebrow>{categoryCopy[product.category].shortName}</Eyebrow>
               <h1 className={cn(text.h1, "mt-3 hyphens-auto break-words min-[1025px]:text-[48px]")}>{t.name}</h1>
               <p className={cn(text.body, "mt-5")}>{t.summary}</p>
+              <PageShare locale={locale} path={shopRouteHref(locale, { type: "product", id })} title={t.name} className="mt-6" />
             </div>
             <ProductActions locale={locale} product={product} />
           </div>

@@ -66,7 +66,7 @@ else if(a.hasAttribute("data-booking"))ev="booking_open";
 else if(a.hasAttribute("data-quote")||/#form$/.test(h))ev="quote_open";
 else if(/\\/\\/shop\\.|\\/product\\/|\\/cart\\/|\\/checkout\\//.test(h))ev="shop_click";
 else if(h.indexOf("tel:")===0)ev="phone_click";
-else if(h.indexOf("mailto:")===0)ev="email_click";
+else if(h.indexOf("mailto:")===0&&h.indexOf("mailto:?")!==0)ev="email_click";
 if(ev)w.rgdTrack(ev,{link_url:h.split("?")[0]||undefined,link_text:(a.textContent||"").trim().slice(0,80)});
 },true);
 })(window,document);`;
