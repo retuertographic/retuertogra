@@ -104,7 +104,7 @@ export async function sampleFiles(): Promise<File[]> {
       c.fillText("TEAM", 1200, 560, 2300);
       c.fillStyle = "#4a7322";
       c.font = font(480);
-      c.fillText("2027", 1200, 1020, 2300);
+      c.fillText("SURF", 1200, 1020, 2300);
     }),
     toFile("olas.png", 1800, 1200, (c) => {
       ["#032e82", "#1d6fd1", "#5cc3e8"].forEach((color, n) => {
