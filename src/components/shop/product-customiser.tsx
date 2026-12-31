@@ -9,7 +9,7 @@ const { useEffect, useState } = React;
 
 // The tool arrives compiled: its source is kept outside this public repository.
 const ASSETS = ASSET_BASE.replace(/images$/, "mockups");
-const CUSTOMISER_FILE = "customiser.911c4da7cf.js";
+const CUSTOMISER_FILE = "customiser.c02aabf55e.js";
 
 type CustomiserProps = { locale: Locale; assets: string };
 type CustomiserModule = { Customiser: React.ComponentType<CustomiserProps> };

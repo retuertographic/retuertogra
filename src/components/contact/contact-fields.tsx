@@ -5,6 +5,7 @@ import { useEffect, useMemo, useState } from "react";
 import type { Locale } from "@/i18n/config";
 import { defaultCountry, dialCodes, flag, pinnedCountries } from "@/contact/dial-codes";
 import type { ContactData, FieldsCopy } from "@/contact/copy";
+import { legalHref } from "@/legal/registry";
 import { cn } from "@/lib/utils";
 import { btn, WhatsAppIcon } from "@/components/shop/ui";
 import { LAST_WHATSAPP_KEY, PENDING_SUBMIT_KEY, thanksHref } from "@/thanks/routes";
@@ -12,9 +13,9 @@ import { LAST_WHATSAPP_KEY, PENDING_SUBMIT_KEY, thanksHref } from "@/thanks/rout
 const input =
   "h-12 w-full rounded-[14px] border border-line bg-white px-4 font-figtree text-[15px] text-ink outline-none transition-colors placeholder:text-muted focus:border-brand aria-[invalid=true]:border-[#d64545]";
 
-type Errors = Partial<Record<keyof ContactData, string>>;
+type Errors = Partial<Record<keyof ContactData | "privacy", string>>;
 
-function validate(d: ContactData, t: FieldsCopy): Errors {
+function validate(d: ContactData, accepted: boolean, t: FieldsCopy): Errors {
   const e: Errors = {};
   if (!d.name.trim()) e.name = t.required;
   if (!d.phone.trim()) e.phone = t.required;
@@ -22,12 +23,14 @@ function validate(d: ContactData, t: FieldsCopy): Errors {
   if (!d.email.trim()) e.email = t.required;
   else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(d.email.trim())) e.email = t.invalidEmail;
   if (!d.message.trim()) e.message = t.required;
+  if (!accepted) e.privacy = t.privacyRequired;
   return e;
 }
 
 /**
- * Name, phone (with country code), email and message, then "Send via WhatsApp":
- * the only way the site sends requests. Shared by the contact form, the quote
+ * Name, phone (with country code), email, message and the mandatory privacy
+ * policy checkbox (never pre-ticked), then "Send via WhatsApp": the only way the
+ * site sends requests. Shared by the contact form, the quote
  * pop-up and the booking pop-up.
  */
 export function ContactFields({
@@ -45,6 +48,7 @@ export function ContactFields({
 }) {
   const [data, setData] = useState<ContactData>({ name: "", phone: "", email: "", message: "" });
   const [errors, setErrors] = useState<Errors>({});
+  const [accepted, setAccepted] = useState(false);
   const [sent, setSent] = useState(false);
   const [country, setCountry] = useState(defaultCountry[locale]);
   const dial = dialCodes.find((c) => c.iso === country)?.dial ?? "+34";
@@ -54,7 +58,7 @@ export function ContactFields({
   };
   const submit = (e: React.FormEvent) => {
     e.preventDefault();
-    const found = validate(data, copy);
+    const found = validate(data, accepted, copy);
     setErrors(found);
     if (Object.keys(found).length) return;
     onWhatsapp({ ...data, phone: `${dial} ${data.phone.trim()}` });
@@ -115,6 +119,31 @@ export function ContactFields({
           className={cn(input, "h-auto py-3")}
         />
         {errors.message && <p id={`${idPrefix}-message-error`} className="mt-1 font-figtree text-[13px] text-[#d64545]">{errors.message}</p>}
+      </div>
+      <div>
+        <div className="flex items-start gap-3">
+          <input
+            id={`${idPrefix}-privacy`}
+            type="checkbox"
+            required
+            checked={accepted}
+            onChange={(e) => {
+              setAccepted(e.target.checked);
+              if (errors.privacy) setErrors((x) => ({ ...x, privacy: undefined }));
+            }}
+            aria-invalid={!!errors.privacy}
+            aria-describedby={errors.privacy ? `${idPrefix}-privacy-error` : undefined}
+            className="size-5 shrink-0 accent-brand-dark"
+          />
+          <label htmlFor={`${idPrefix}-privacy`} className="font-figtree text-sm leading-[1.5] text-ink">
+            {copy.privacyBefore}
+            <a href={legalHref(locale, "privacy")} target="_blank" rel="noopener" className="font-semibold underline underline-offset-2 hover:text-brand-dark">
+              {copy.privacyLink}
+            </a>
+            {copy.privacyAfter}
+          </label>
+        </div>
+        {errors.privacy && <p id={`${idPrefix}-privacy-error`} role="alert" className="mt-1 font-figtree text-[13px] text-[#d64545]">{errors.privacy}</p>}
       </div>
       <button type="submit" className={cn(btn.primary, "w-full min-[480px]:w-auto")}>
         <WhatsAppIcon className="size-5" />

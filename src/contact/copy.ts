@@ -13,6 +13,11 @@ export type FieldsCopy = {
   required: string;
   invalidEmail: string;
   invalidPhone: string;
+  /** Mandatory consent checkbox: text before the link, link to the privacy policy, text after. */
+  privacyBefore: string;
+  privacyLink: string;
+  privacyAfter: string;
+  privacyRequired: string;
   sendWhatsapp: string;
   sent: string;
 };
@@ -62,6 +67,10 @@ const copy: Record<Locale, ContactCopy> = {
       required: "Este campo es obligatorio.",
       invalidEmail: "Revisa el email.",
       invalidPhone: "Revisa el teléfono.",
+      privacyBefore: "He leído y acepto la ",
+      privacyLink: "política de privacidad",
+      privacyAfter: ".",
+      privacyRequired: "Para enviar la solicitud tienes que aceptar la política de privacidad.",
       sendWhatsapp: "Enviar por WhatsApp",
       sent: "Se ha abierto WhatsApp con tu mensaje. Pulsa enviar en WhatsApp para completarlo.",
     },
@@ -106,6 +115,10 @@ const copy: Record<Locale, ContactCopy> = {
       required: "This field is required.",
       invalidEmail: "Please check the email.",
       invalidPhone: "Please check the phone number.",
+      privacyBefore: "I have read and accept the ",
+      privacyLink: "privacy policy",
+      privacyAfter: ".",
+      privacyRequired: "Please accept the privacy policy to send your request.",
       sendWhatsapp: "Send via WhatsApp",
       sent: "WhatsApp has opened with your message. Tap send in WhatsApp to complete it.",
     },
@@ -150,6 +163,10 @@ const copy: Record<Locale, ContactCopy> = {
       required: "Dieses Feld ist erforderlich.",
       invalidEmail: "Bitte prüfen Sie die E-Mail-Adresse.",
       invalidPhone: "Bitte prüfen Sie die Telefonnummer.",
+      privacyBefore: "Ich habe die ",
+      privacyLink: "Datenschutzerklärung",
+      privacyAfter: " gelesen und akzeptiere sie.",
+      privacyRequired: "Bitte akzeptieren Sie die Datenschutzerklärung, um die Anfrage zu senden.",
       sendWhatsapp: "Per WhatsApp senden",
       sent: "WhatsApp wurde mit Ihrer Nachricht geöffnet. Tippen Sie in WhatsApp auf Senden, um sie abzuschließen.",
     },
