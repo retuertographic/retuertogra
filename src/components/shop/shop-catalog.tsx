@@ -43,8 +43,9 @@ type Props = {
 };
 
 /**
- * Search bar + category chips (spec #4) that filter the product grid and the
- * custom solutions on the client.
+ * Search bar + category chips (spec #4). They only drive the block right below
+ * the bar (category grid, service summary or search results); the featured
+ * products and the custom solutions always stay complete.
  */
 export function ShopCatalog({ copy, chips, products, allProducts, groups, categories, steps }: Props) {
   const [category, setCategory] = useState<CategoryId | "all">("all");
@@ -72,9 +73,6 @@ export function ShopCatalog({ copy, chips, products, allProducts, groups, catego
   const matches = (item: { category: CategoryId; search: string }) =>
     (category === "all" || item.category === category) && words.every((w) => item.search.includes(w));
 
-  const visibleProducts = products.filter(matches);
-  const visibleGroups = groups.map((g) => ({ ...g, items: g.items.filter(matches) })).filter((g) => g.items.length > 0);
-  const filtering = category !== "all" || q !== "";
   const selected = chips.find((c) => c.id === category);
   const results = q ? allProducts.filter(matches) : [];
 
@@ -149,8 +147,8 @@ export function ShopCatalog({ copy, chips, products, allProducts, groups, catego
         categories
       )}
 
-      {/* 5 · Products (hidden while searching: the results above cover them) */}
-      <section className={cn("bg-surface py-10 min-[1025px]:py-24", q && "hidden")}>
+      {/* 5 · Products (never filtered) */}
+      <section className="bg-surface py-10 min-[1025px]:py-24">
         <Container>
           <div className="flex flex-col gap-4 min-[1025px]:flex-row min-[1025px]:items-end min-[1025px]:justify-between">
             <div className="max-w-[640px]">
@@ -163,16 +161,10 @@ export function ShopCatalog({ copy, chips, products, allProducts, groups, catego
               <ArrowRight className="size-4" aria-hidden="true" />
             </a>
           </div>
-          <div className="mt-8 min-[1025px]:mt-12" aria-live="polite">
-            {visibleProducts.length ? (
-              <div className="grid gap-4 min-[640px]:grid-cols-2 min-[1025px]:grid-cols-3 min-[1025px]:gap-6">
-                {visibleProducts.map((p, i) => (
-                  <ProductCard key={p.id} data={p} priority={i < 3} />
-                ))}
-              </div>
-            ) : (
-              empty
-            )}
+          <div className="mt-8 grid gap-4 min-[640px]:grid-cols-2 min-[1025px]:mt-12 min-[1025px]:grid-cols-3 min-[1025px]:gap-6">
+            {products.map((p, i) => (
+              <ProductCard key={p.id} data={p} priority={i < 3} />
+            ))}
           </div>
         </Container>
       </section>
@@ -188,42 +180,36 @@ export function ShopCatalog({ copy, chips, products, allProducts, groups, catego
             <p className={cn(text.small, "max-w-[360px]")}>{copy.solutions.note}</p>
           </div>
 
-          <div className="mt-8 min-[1025px]:mt-12" aria-live="polite">
-            {visibleGroups.length ? (
-              <div className="grid gap-3 min-[1025px]:grid-cols-4 min-[1025px]:gap-6">
-                {visibleGroups.map((group) => {
-                  const open = filtering || openGroup === group.id;
-                  return (
-                    <div key={group.id} className={cn(card, "overflow-hidden hover:shadow-none min-[1025px]:p-5")}>
-                      <button
-                        type="button"
-                        aria-expanded={open}
-                        onClick={() => setOpenGroup(openGroup === group.id ? undefined : group.id)}
-                        className="flex w-full items-center gap-3 p-4 text-left min-[1025px]:pointer-events-none min-[1025px]:p-0"
-                      >
-                        <PhotoThumb src={group.image} size="sm" />
-                        <span className="flex-1 font-poppins text-[17px] font-semibold text-ink">{group.title}</span>
-                        <span className="text-muted min-[1025px]:hidden" aria-hidden="true">
-                          {open ? <Minus className="size-5" /> : <Plus className="size-5" />}
-                        </span>
-                      </button>
-                      <ul className={cn("border-t border-line min-[1025px]:mt-4 min-[1025px]:block min-[1025px]:border-0", open ? "block" : "hidden")}>
-                        {group.items.map((item) => (
-                          <li key={item.id} className="border-b border-dashed border-line last:border-0 min-[1025px]:border-0">
-                            <a href={item.href} className="group/item flex items-center justify-between gap-3 px-4 py-3 font-figtree text-[15px] text-ink transition-colors hover:text-brand-dark min-[1025px]:px-0 min-[1025px]:py-2">
-                              {item.name}
-                              <ArrowRight className="size-4 shrink-0 text-muted transition-transform group-hover/item:translate-x-0.5 group-hover/item:text-brand-dark" strokeWidth={1.8} aria-hidden="true" />
-                            </a>
-                          </li>
-                        ))}
-                      </ul>
-                    </div>
-                  );
-                })}
-              </div>
-            ) : (
-              empty
-            )}
+          <div className="mt-8 grid gap-3 min-[1025px]:mt-12 min-[1025px]:grid-cols-4 min-[1025px]:gap-6">
+            {groups.map((group) => {
+              const open = openGroup === group.id;
+              return (
+                <div key={group.id} className={cn(card, "overflow-hidden hover:shadow-none min-[1025px]:p-5")}>
+                  <button
+                    type="button"
+                    aria-expanded={open}
+                    onClick={() => setOpenGroup(openGroup === group.id ? undefined : group.id)}
+                    className="flex w-full items-center gap-3 p-4 text-left min-[1025px]:pointer-events-none min-[1025px]:p-0"
+                  >
+                    <PhotoThumb src={group.image} size="sm" />
+                    <span className="flex-1 font-poppins text-[17px] font-semibold text-ink">{group.title}</span>
+                    <span className="text-muted min-[1025px]:hidden" aria-hidden="true">
+                      {open ? <Minus className="size-5" /> : <Plus className="size-5" />}
+                    </span>
+                  </button>
+                  <ul className={cn("border-t border-line min-[1025px]:mt-4 min-[1025px]:block min-[1025px]:border-0", open ? "block" : "hidden")}>
+                    {group.items.map((item) => (
+                      <li key={item.id} className="border-b border-dashed border-line last:border-0 min-[1025px]:border-0">
+                        <a href={item.href} className="group/item flex items-center justify-between gap-3 px-4 py-3 font-figtree text-[15px] text-ink transition-colors hover:text-brand-dark min-[1025px]:px-0 min-[1025px]:py-2">
+                          {item.name}
+                          <ArrowRight className="size-4 shrink-0 text-muted transition-transform group-hover/item:translate-x-0.5 group-hover/item:text-brand-dark" strokeWidth={1.8} aria-hidden="true" />
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              );
+            })}
           </div>
 
           {steps}
