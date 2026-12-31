@@ -12,6 +12,8 @@ import { BUSINESS } from "@/config/site";
 // - Contact and purchase actions are sent as GA4 events and pushed to the
 //   dataLayer for GTM triggers: whatsapp_click, whatsapp_form_submit,
 //   quote_open, booking_open, shop_click, phone_click, email_click.
+// - "Summarise or ask with AI" in articles (blog/ask-ai.tsx) sends
+//   ai_click_chatgpt and ai_click_claude.
 // - link_url never carries the query string: WhatsApp links hold the visitor's
 //   message there (name, phone, email). The "open WhatsApp again" button
 //   (data-wa-reopen) and the article share links are not counted as messages.

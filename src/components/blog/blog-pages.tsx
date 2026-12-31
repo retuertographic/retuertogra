@@ -18,6 +18,7 @@ import { priceLine } from "@/components/shop/price";
 import { ShopCta } from "@/components/shop/shop-home";
 import { ContactShareBlock } from "@/components/contact/contact-share-block";
 import { btn, Container, Eyebrow, Icon, text } from "@/components/shop/ui";
+import { AskAi } from "./ask-ai";
 import { BlogBrowser } from "./blog-browser";
 import { formatDate, postCardData } from "./card-data";
 import { GlossaryBrowser } from "./glossary-browser";
@@ -202,6 +203,9 @@ export function ArticlePage({ locale, slug }: { locale: Locale; slug: string }) 
               <br />
               {ui.updated} <time dateTime={post.date}>{formatDate(locale, post.date)}</time> · {card.minutesLabel}
             </p>
+            <div className="mt-6 flex flex-wrap items-center gap-3">
+              <AskAi locale={locale} url={absolute(post.href)} />
+            </div>
           </div>
         </Container>
       </section>
