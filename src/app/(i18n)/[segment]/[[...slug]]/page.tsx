@@ -194,7 +194,7 @@ export default async function SegmentPage({ params }: PageProps<"/[segment]/[[..
   const whatsappText = pageWhatsappText(locale, route);
 
   return (
-    <PageShell locale={locale} alternates={shopAlternates(route)} activeHref={activeNavHref(locale, route)} whatsappText={whatsappText}>
+    <PageShell locale={locale} alternates={shopAlternates(route)} activeHref={activeNavHref(locale, route)} whatsappText={whatsappText} service={pageService(locale, route)}>
       {route.type === "home" && (
         <ShopHomePage locale={locale} />
       )}
@@ -208,12 +208,20 @@ export default async function SegmentPage({ params }: PageProps<"/[segment]/[[..
   );
 }
 
+/** Service a page is about, named in the quote pop-up and the WhatsApp message. */
+function pageService(locale: Locale, route: ShopRoute): string | undefined {
+  if (route.type === "product") return shopCopy[locale].products[route.id].name;
+  if (route.type === "stores") return storesCopy[locale].name;
+  if (route.type === "feature") return featureCopy[locale][route.id].name;
+  return undefined;
+}
+
 /** Prefilled WhatsApp text that names the page's service. */
 function pageWhatsappText(locale: Locale, route: ShopRoute): string | undefined {
-  if (route.type === "product") return shopCopy[locale].ui.whatsappProductMessage.replace("{product}", shopCopy[locale].products[route.id].name);
-  if (route.type === "stores") return storesCopy[locale].whatsapp.replace("{name}", storesCopy[locale].name);
-  if (route.type === "feature") return storesCopy[locale].whatsapp.replace("{name}", featureCopy[locale][route.id].name);
-  return undefined;
+  const service = pageService(locale, route);
+  if (!service) return undefined;
+  if (route.type === "product") return shopCopy[locale].ui.whatsappProductMessage.replace("{product}", service);
+  return storesCopy[locale].whatsapp.replace("{name}", service);
 }
 
 /** Nav item to underline: Contact or Services; the catalogue belongs to the shop, outside the menu. */

@@ -262,10 +262,14 @@ export function ProductPage({ locale, id }: { locale: Locale; id: ProductId }) {
               { label: t.name, href: shopRouteHref(locale, { type: "product", id }) },
             ]}
           />
-          <div className="mt-8 max-w-[860px]">
-            <Eyebrow>{categoryCopy[product.category].shortName}</Eyebrow>
-            <h1 className={cn(text.h1, "mt-3")}>{t.name}</h1>
-            <p className={cn(text.body, "mt-5")}>{t.summary}</p>
+          {/* Price and buttons beside the title, before any demo. */}
+          <div className="mt-8 grid items-start gap-8 min-[1025px]:grid-cols-[1fr_380px] min-[1025px]:gap-16">
+            <div>
+              <Eyebrow>{categoryCopy[product.category].shortName}</Eyebrow>
+              <h1 className={cn(text.h1, "mt-3 hyphens-auto break-words min-[1025px]:text-[48px]")}>{t.name}</h1>
+              <p className={cn(text.body, "mt-5")}>{t.summary}</p>
+            </div>
+            <ProductActions locale={locale} product={product} />
           </div>
         </Container>
       </section>
@@ -294,8 +298,8 @@ export function ProductPage({ locale, id }: { locale: Locale; id: ProductId }) {
 
       <section className="py-10 min-[1025px]:py-16">
         <Container>
-          <div className="grid items-start gap-10 min-[1025px]:grid-cols-[1fr_380px] min-[1025px]:gap-16">
-            <div>
+          <div className="grid items-start gap-10 min-[1025px]:grid-cols-2 min-[1025px]:gap-16">
+            <div id={product.model ? "demo" : undefined} className="scroll-mt-28">
               {product.model && product.image ? (
                 <ToolGuard locale={locale}>
                   <ModelViewer
@@ -309,7 +313,7 @@ export function ProductPage({ locale, id }: { locale: Locale; id: ProductId }) {
               ) : (
                 <div className="relative aspect-[16/9] overflow-hidden rounded-[20px] border border-line">
                   {product.image ? (
-                    <Image src={product.image} alt={photoAlt(product.image, locale)} fill className="object-cover" sizes="(min-width: 1025px) 760px, 100vw" />
+                    <Image src={product.image} alt={photoAlt(product.image, locale)} fill className="object-cover" sizes="(min-width: 1025px) 560px, 100vw" />
                   ) : (
                     <div
                       className={cn(
@@ -327,39 +331,35 @@ export function ProductPage({ locale, id }: { locale: Locale; id: ProductId }) {
                 </div>
               )}
               {product.modelDownloads && <ModelDownloads files={product.modelDownloads} copy={viewerCopy[locale]} />}
-
-              <h2 className={cn(text.h2, "mt-12")}>{ui.sections.problem}</h2>
+            </div>
+            <div>
+              <h2 className={text.h2}>{ui.sections.problem}</h2>
               <p className={cn(text.body, "mt-4")}>{t.problem}</p>
+              <h2 className={cn(text.h2, "mt-10")}>{ui.sections.audience}</h2>
+              <p className={cn(text.body, "mt-4")}>{t.audience}</p>
+            </div>
+          </div>
 
-              <h2 className={cn(text.h2, "mt-12")}>{ui.sections.features}</h2>
-              <ul className="mt-6 grid gap-x-8 gap-y-3 min-[640px]:grid-cols-2">
-                {t.features.map((f) => (
-                  <li key={f} className="flex gap-3 font-figtree text-[15px] leading-[1.55] text-muted min-[1025px]:text-[17px]">
-                    <Check className="mt-0.5 size-5 shrink-0 text-brand" strokeWidth={1.8} aria-hidden="true" />
-                    {f}
-                  </li>
+          <h2 className={cn(text.h2, "mt-12 min-[1025px]:mt-16")}>{ui.sections.features}</h2>
+          <ul className="mt-6 grid gap-x-10 gap-y-3 min-[640px]:grid-cols-2">
+            {t.features.map((f) => (
+              <li key={f} className="flex gap-3 font-figtree text-[15px] leading-[1.55] text-muted min-[1025px]:text-[17px]">
+                <Check className="mt-0.5 size-5 shrink-0 text-brand" strokeWidth={1.8} aria-hidden="true" />
+                {f}
+              </li>
+            ))}
+          </ul>
+
+          {t.notes && (
+            <>
+              <h2 className={cn(text.h2, "mt-12")}>{ui.sections.notes}</h2>
+              <ul className="mt-4 max-w-[860px] space-y-2">
+                {t.notes.map((n) => (
+                  <li key={n} className={text.body}>{n}</li>
                 ))}
               </ul>
-
-              <h2 className={cn(text.h2, "mt-12")}>{ui.sections.audience}</h2>
-              <p className={cn(text.body, "mt-4")}>{t.audience}</p>
-
-              {t.notes && (
-                <>
-                  <h2 className={cn(text.h2, "mt-12")}>{ui.sections.notes}</h2>
-                  <ul className="mt-4 space-y-2">
-                    {t.notes.map((n) => (
-                      <li key={n} className={text.body}>{n}</li>
-                    ))}
-                  </ul>
-                </>
-              )}
-            </div>
-            {/* Price and CTAs right under the title on mobile; sticky sidebar on desktop. */}
-            <aside className="order-first min-[1025px]:sticky min-[1025px]:top-28 min-[1025px]:order-none">
-              <ProductActions locale={locale} product={product} />
-            </aside>
-          </div>
+            </>
+          )}
         </Container>
       </section>
 

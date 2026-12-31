@@ -33,6 +33,7 @@ export function PageShell({
   alternates,
   activeHref,
   whatsappText,
+  service,
   children,
 }: {
   locale: Locale;
@@ -41,6 +42,8 @@ export function PageShell({
   /** href of the highlighted nav item. */
   activeHref?: string;
   whatsappText?: string;
+  /** Name of the page's service, shown in the quote pop-up. */
+  service?: string;
   children: React.ReactNode;
 }) {
   const dict = dictionaries[locale];
@@ -70,7 +73,7 @@ export function PageShell({
       <BackToTop label={backToTopLabel[locale]} />
       <CookieConsent copy={consentCopy(locale)} />
       <BookingDialog locale={locale} />
-      <QuoteDialog locale={locale} ui={ui} whatsappText={whatsappText ?? ui.whatsappMessage} chosenLabel={storesCopy[locale].chosen} />
+      <QuoteDialog locale={locale} ui={ui} whatsappText={whatsappText ?? ui.whatsappMessage} chosenLabel={storesCopy[locale].chosen} service={service} />
       <JsonLd data={siteGraphJsonLd(locale)} />
     </div>
   );

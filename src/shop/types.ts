@@ -143,6 +143,8 @@ export type ShopUi = {
     quote: string;
     meeting: string;
     details: string;
+    /** Jumps to the working tool or 3D model of the page. */
+    demo: string;
     availability: string;
     whatsapp: string;
     inquiry: string;
@@ -170,6 +172,8 @@ export type ShopUi = {
     relatedProducts: string;
   };
   form: {
+    /** Before the service name in the quote pop-up. */
+    service: string;
     title: string;
     intro: string;
     fallback: string;

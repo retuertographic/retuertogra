@@ -12,7 +12,7 @@ import { ContactForm } from "./contact-form";
 // JavaScript the link still goes to the form on the contact page.
 const QUOTE_LINKS = "a[data-quote], a[href$='#form']:not([data-booking])";
 
-export function QuoteDialog({ locale, ui, whatsappText, chosenLabel }: { locale: Locale; ui: ShopUi; whatsappText: string; chosenLabel: string }) {
+export function QuoteDialog({ locale, ui, whatsappText, chosenLabel, service }: { locale: Locale; ui: ShopUi; whatsappText: string; chosenLabel: string; service?: string }) {
   const close = contactCopy(locale).booking.close;
   const [open, setOpen] = useState(false);
   /** Store functions picked on the "Online stores" page (data-quote-items). */
@@ -51,6 +51,7 @@ export function QuoteDialog({ locale, ui, whatsappText, chosenLabel }: { locale:
 
   if (!open) return null;
 
+  // The service name already travels in whatsappText; here the visitor sees it.
   const chosen = items.length ? `${chosenLabel}: ${items.join(", ")}` : "";
 
   return (
@@ -74,7 +75,7 @@ export function QuoteDialog({ locale, ui, whatsappText, chosenLabel }: { locale:
           </button>
         </div>
         <div className="overflow-y-auto px-5 pb-6 pt-5 min-[640px]:px-7">
-          {chosen && <p className="mb-5 rounded-xl bg-brand-soft px-4 py-3 font-figtree text-sm leading-[1.5] text-ink">{chosen}</p>}
+          {(chosen || service) && <p className="mb-5 rounded-xl bg-brand-soft px-4 py-3 font-figtree text-sm leading-[1.5] text-ink">{chosen || `${ui.form.service}: ${service}`}</p>}
           <ContactForm locale={locale} intro={chosen ? `${whatsappText}\n${chosen}` : whatsappText} idPrefix="quote" />
         </div>
       </div>

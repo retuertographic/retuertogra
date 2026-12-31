@@ -15,6 +15,7 @@ export const es: ShopCopy = {
       quote: "Solicitar presupuesto",
       meeting: "Reservar una reunión",
       details: "Ver detalles",
+      demo: "Probar la demo",
       availability: "Consultar disponibilidad",
       whatsapp: "Hablar por WhatsApp",
       inquiry: "Enviar una consulta",
@@ -41,6 +42,7 @@ export const es: ShopCopy = {
       relatedProducts: "También te puede interesar",
     },
     form: {
+      service: "Servicio",
       title: "Solicita tu presupuesto",
       intro: "Cuéntanos qué necesitas y te respondemos en menos de 24 horas laborables.",
       fallback: "Escríbenos y te preparamos una propuesta a medida:",

@@ -16,6 +16,7 @@ export const de: ShopCopy = {
       quote: "Angebot anfordern",
       meeting: "Termin vereinbaren",
       details: "Details ansehen",
+      demo: "Demo ausprobieren",
       availability: "Verfügbarkeit anfragen",
       whatsapp: "Per WhatsApp schreiben",
       inquiry: "Anfrage senden",
@@ -42,6 +43,7 @@ export const de: ShopCopy = {
       relatedProducts: "Das könnte Sie auch interessieren",
     },
     form: {
+      service: "Leistung",
       title: "Angebot anfordern",
       intro: "Erzählen Sie uns, was Sie brauchen – wir melden uns innerhalb von 24 Arbeitsstunden.",
       fallback: "Schreiben Sie uns und wir erstellen Ihnen ein individuelles Angebot:",

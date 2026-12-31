@@ -15,6 +15,7 @@ export const en: ShopCopy = {
       quote: "Request a quote",
       meeting: "Book a meeting",
       details: "See details",
+      demo: "Try the demo",
       availability: "Check availability",
       whatsapp: "Chat on WhatsApp",
       inquiry: "Send an inquiry",
@@ -41,6 +42,7 @@ export const en: ShopCopy = {
       relatedProducts: "You may also like",
     },
     form: {
+      service: "Service",
       title: "Request your quote",
       intro: "Tell us what you need and we'll get back to you within 24 working hours.",
       fallback: "Write to us and we'll prepare a tailored proposal:",

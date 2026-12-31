@@ -1,7 +1,8 @@
-import { CalendarDays, FileText, ShoppingCart } from "lucide-react";
+import { CalendarDays, FileText, MousePointerClick, ShoppingCart } from "lucide-react";
 import { customPaymentUrl, wooProductUrl } from "@/config/site";
 import type { Locale } from "@/i18n/config";
 import { cn } from "@/lib/utils";
+import { isTryable } from "@/shop/catalog";
 import { shopCopy } from "@/shop/i18n";
 import type { Product } from "@/shop/types";
 import { meetingHref, quoteHref, whatsappHref } from "./links";
@@ -74,19 +75,24 @@ export function ProductActions({ locale, product }: { locale: Locale; product: P
             <ShoppingCart className="size-[18px] shrink-0" strokeWidth={1.8} aria-hidden="true" />
             {ui.cta.buy}
           </a>
-        ) : (
-          <a href={quoteHref(locale)} className={product.woo ? btn.secondary : btn.primary}>
+        ) : product.woo ? null : (
+          <a href={quoteHref(locale)} className={btn.primary}>
             <FileText className="size-[18px]" strokeWidth={1.8} aria-hidden="true" />
             {product.primaryCta === "availability" ? ui.cta.availability : ui.cta.quote}
           </a>
         )}
 
-        {(product.primaryCta === "meeting" || price.kind === "quote") && (
-          <a href={meetingHref(locale)} data-booking className={btn.secondary}>
-            <CalendarDays className="size-[18px]" strokeWidth={1.8} aria-hidden="true" />
-            {ui.cta.meeting}
+        {isTryable(product) && (
+          <a href="#demo" className={btn.secondary}>
+            <MousePointerClick className="size-[18px]" strokeWidth={1.8} aria-hidden="true" />
+            {ui.cta.demo}
           </a>
         )}
+
+        <a href={meetingHref(locale)} data-booking className={btn.secondary}>
+          <CalendarDays className="size-[18px]" strokeWidth={1.8} aria-hidden="true" />
+          {ui.cta.meeting}
+        </a>
 
         <a href={whatsappHref(whatsappText)} target="_blank" rel="noopener noreferrer" className={cn(btn.secondary, "border-line")}>
           <WhatsAppIcon className="size-[18px] text-wa" />
