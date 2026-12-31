@@ -20,3 +20,9 @@ Edita solo el contenido con Elementor. Si guardas las condiciones del header, ha
 En WooCommerce apunta a la tienda. Para llevarlo a la web principal, añade `migas-home.php` en Code Snippets y actívalo.
 
 Para regenerar los archivos: `node scripts/elementor-header.mjs`.
+
+## Menú de Servicios
+El panel de cuatro columnas sale del menú de la web. Tras cambiar los servicios: compila la web y ejecuta
+`python3 scripts/elementor-header-servicios.py <carpeta out>`. Luego pega `1-logo-menu` y `4-boton-movil` en los dos
+widgets HTML de cada header (288 en inglés, 1192 en español). `elementor-header.mjs` regenera el menú antiguo: ejecuta
+siempre después el de Servicios.
